@@ -1,0 +1,272 @@
+======================================================================
+REPORTE DE EXTRACCIÓN ASÍNCRONA DE IMÁGENES DESDE WEB
+======================================================================
+
+Fecha: 2026-01-31 16:37:27
+Total de imágenes extraídas: 37
+
+
+======================================================================
+URL: https://www.tiendascorripio.com.do
+======================================================================
+Imágenes extraídas: 37
+
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.72
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvh-75a6nv_001_1_18gaj3ijwmhkbi0b.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Hisense 75" Uhd, 4K Flat Smart, 3840×2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.72
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvh-58a6nv_001_1_w9h1oh4ptiwsnqlm.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Hisense 58" Uhd, 4K Flat Smart, 3840X2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 82.48
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/neveras.png
+  Alt Text: Refrigeración
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 79.12
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/coccion.png
+  Alt Text: Cocción
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.78
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/category/climatizacion_1.png
+  Alt Text: Climatización
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 79.26
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/audio.png
+  Alt Text: Audio
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.72
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvh-65a6nv_001_1_jmuuwhfdb4cv9xfk.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Hisense 65" Uhd, 4K Flat Smart, 3840×2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.72
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvh-43a6nv_001_1_s7bfjupvrrjpiao5.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Hisense 43" Uhd, 4K Flat Smart, 3840X2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.99
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/pequenos-electrodomesticos.png
+  Alt Text: Pequeños electrodomésticos
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.88
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/w/lw-wwi14awhls_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Carga Superior Whirlpool, 31Lb-14Kg
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.7
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/s/ls-wd26fb8690be_001_1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240&format=jpeg
+  Alt Text: Lavadora/Secadora Eléctrica Samsung, 57Lbs-26Kg Lavado, 33Lbs-15Kg Secado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.23
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/w/lw-8mwtw1713mjq_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Carga Superior Whirlpool, 37Lbs-17Kg
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.43
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/s/ls-150wss_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora/Secadora Nedoca, 33 Libras Lavado, 18 Libras Secado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 82.9
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/s/ls-wd11fg6b34bb_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora/Secadora Eléctrica Samsung, 24Lbs-11Kg Lavado, 13Lbs-6Kg De Secado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.88
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/tecnologia.png
+  Alt Text: Tecnología
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.79
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/h/lh-wt5i2223db_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Carga Superior Hisense, 48Lbs-22Kg, Inverter
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.88
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/n/ln-mtg150bfp_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Nedoca, 13Kg-29 Libras, Twin Tub
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.26
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/s/w/sw-7mwed6605mw_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Secadora Electrica Carga Frontal,Whirlpool, 51Lbs-23Kg
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 81.23
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/w/lw-1cwtw4845ew_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Carga Superior Whirlpool, 42Lbs-19Kg
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.35
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/catalog/category/hogar_1.png
+  Alt Text: Hogar
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.69
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/l/h/lh-tta1307n_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Lavadora Twin Tub Hisense, 28Lbs-13Kg
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.49
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvk-kdl32ve684l_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Konka 32" Led Hd, 1366X768, Flat Smart
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.78
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvk-udl55vb684l.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Konka 55" Uhd 4K, 3840×2160, Flat Smart
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 78.78
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvk-udl65vb684l.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Konka 65" Uhd 4K, 3840×2160, Flat Smart
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 85.09
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/b/t/btva-argbr1566_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Base De Tv Argom,Full Motion, Un Brazo, 32"-55"
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.4
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvk-kdl43ve684l.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Konka 43" Led Fhd, 1920X1080, Flat Smart
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 82.93
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvs-un70u8000_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Samsung 70", Crystal Uhd, 4K Flat Smart, 3840×2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 79.26
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvs-un85u8000_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Samsung 85" Uhd, 4K Flat Smart, 3840×2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 79.26
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvs-un98du9000_001_1.png?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240&format=jpeg
+  Alt Text: Televisor Samsung 98" Uhd, 4K Flat Smart, 3840×2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 79.23
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvs-qn77s85fa_001_1.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Samsung 77" Oled, 4K Flat Smart, 3840X2160
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 80.4
+  URL de Imagen: https://www.tiendascorripio.com.do/media/catalog/product/t/v/tvk-kdl50ve684l.jpg?optimize=medium&bg-color=255,255,255&fit=bounds&height=240&width=240&canvas=240:240
+  Alt Text: Televisor Konka 50" Led Fhd, 1920X1080, Flat Smart
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 86.48
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/wysiwyg/corripio/home/audio.jpg
+  Alt Text: Oferta en televisores
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 86.48
+  URL de Imagen: https://www.tiendascorripio.com.do/media/.renditions/wysiwyg/corripio/home/peaq.jpg
+  Alt Text: Ofertas en tecnología
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.03
+  URL de Imagen: https://www.tiendascorripio.com.do/media/wysiwyg/LOGOS_1_.png
+  Alt Text: Distribuidor autorizado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.03
+  URL de Imagen: https://www.tiendascorripio.com.do/media/wysiwyg/LOGOS_3_.png
+  Alt Text: Distribuidor autorizado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.03
+  URL de Imagen: https://www.tiendascorripio.com.do/media/wysiwyg/LOGOS_4_.png
+  Alt Text: Distribuidor autorizado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Score de Match: 83.03
+  URL de Imagen: https://www.tiendascorripio.com.do/media/wysiwyg/LOGOS_6_.png
+  Alt Text: Distribuidor autorizado
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------

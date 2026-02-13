@@ -1,0 +1,975 @@
+[
+  {
+    "sku": "4663",
+    "description": "Lavadora American 6KG",
+    "brand": "American",
+    "category": "Lavadoras",
+    "additional_info": "6KG"
+  },
+  {
+    "sku": "3677",
+    "description": "Lavadora Aut. 37LB Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "37LB"
+  },
+  {
+    "sku": "4383",
+    "description": "Lavadora Cetron 13KL",
+    "brand": "Cetron",
+    "category": "Lavadoras",
+    "additional_info": "13KL"
+  },
+  {
+    "sku": "4838",
+    "description": "Lavadora Cetron Aut 22KG Jan-65 Lavadora Daewoo Mod.DW1501",
+    "brand": "Cetron",
+    "category": "Lavadoras",
+    "additional_info": "DW1501"
+  },
+  {
+    "sku": "3764",
+    "description": "Lavadora Daiwa 20LB/9KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "9KG"
+  },
+  {
+    "sku": "3762",
+    "description": "Lavadora Daiwa 12LBS/5KL",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "5KL"
+  },
+  {
+    "sku": "3763",
+    "description": "Lavadora Daiwa 14LB/6KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "6KG"
+  },
+  {
+    "sku": "3765",
+    "description": "Lavadora Daiwa 24LB/11KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "3766",
+    "description": "Lavadora Daiwa 28LB/12KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "12KG"
+  },
+  {
+    "sku": "3768",
+    "description": "Lavadora Daiwa 45LB/20KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "20KG"
+  },
+  {
+    "sku": "4402",
+    "description": "Lavadora Danilux 11KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "4405",
+    "description": "Lavadora Danilux 17KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "17KG"
+  },
+  {
+    "sku": "2035",
+    "description": "Lavadora Discovery 20 LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4908",
+    "description": "Lavadora Discovery Home 14000B 32LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "32LBS"
+  },
+  {
+    "sku": "4116",
+    "description": "Lavadora Discovery Home 14000W 32LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "32LBS"
+  },
+  {
+    "sku": "4909",
+    "description": "Lavadora Discovery Home 20KG 44LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "44LBS"
+  },
+  {
+    "sku": "4906",
+    "description": "Lavadora Discovery Home Aut",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3855",
+    "description": "Lavadora Frigidaire Semiaut. 29 LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5504",
+    "description": "Lavadora Frigidaire Semiaut.",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4142",
+    "description": "Lavadora Jef",
+    "brand": "Jef",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4143",
+    "description": "Lavadora Jef",
+    "brand": "Jef",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3358",
+    "description": "Lavadora LG Semi-Auto 12KL",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "12KL"
+  },
+  {
+    "sku": "3728",
+    "description": "Lavadora LG Semiauto 18KG",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "18KG"
+  },
+  {
+    "sku": "4248",
+    "description": "Lavadora Master Chef 16LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16LBS"
+  },
+  {
+    "sku": "5171",
+    "description": "Lavadora Master Cheff Aut. 26LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "26LB"
+  },
+  {
+    "sku": "2535",
+    "description": "Lavadora Midea",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3840",
+    "description": "Lavadora Premier 14KG 31LBS",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "31LBS"
+  },
+  {
+    "sku": "4096",
+    "description": "Lavadora Premier 7KL",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "7KL"
+  },
+  {
+    "sku": "4978",
+    "description": "Lavadora Premier Aut 11KG",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "4947",
+    "description": "Lavadora Premium 12KG 27LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "27LBS"
+  },
+  {
+    "sku": "4948",
+    "description": "Lavadora Premium 14KG 31LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "31LBS"
+  },
+  {
+    "sku": "4946",
+    "description": "Lavadora Premium 9KG 20LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "20LBS"
+  },
+  {
+    "sku": "5128",
+    "description": "Lavadora Secadora TCL Gris",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4648",
+    "description": "Lavadora Secadora Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3929",
+    "description": "Lavadora Tecnomaster 31 LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3363",
+    "description": "Lavadora Tecnomaster 16LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16LB"
+  },
+  {
+    "sku": "4823",
+    "description": "Lavadora Tecnomaster 25LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "25LBS"
+  },
+  {
+    "sku": "4825",
+    "description": "Lavadora Tecnomaster 46 LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5489",
+    "description": "Licuadora 54OZ Plast",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": "54OZ"
+  },
+  {
+    "sku": "4420",
+    "description": "Licuadora Daiwa",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4421",
+    "description": "Licuadora Daiwa",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5027",
+    "description": "Licuadora FKK Vaso Pl�stico",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5502",
+    "description": "Licuadora Frigidaire 500W 1-553 Licuadora Makna",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": "500W"
+  },
+  {
+    "sku": "660",
+    "description": "Mecedora con Coj�n de Rattan",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5068",
+    "description": "Mesa Auxiliar Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5592",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5593",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5594",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5272",
+    "description": "Mesa Centro JB",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5273",
+    "description": "Mesa Centro Natural",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4568",
+    "description": "Mesa Centro T/C",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1706",
+    "description": "Mesa Cuadrada Rat c/Cristal Irak",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5024",
+    "description": "Mesa de Centro 3/1 Cuad. Cemento 1-911 Mesa de Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5257",
+    "description": "Mesa de Centro Azul 2 Pisos",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5259",
+    "description": "Mesa de Centro Azul 3 Compart.",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5251",
+    "description": "Mesa de Centro Cl�sica 393",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5252",
+    "description": "Mesa de Centro Cl�sica 862",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4994",
+    "description": "Mesa de Centro Beech",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4993",
+    "description": "Mesa de Centro Beech",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4326",
+    "description": "Mesa de Centro Madera",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5411",
+    "description": "Mesa de Centro Madri Roble 1 Gav",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4985",
+    "description": "Mesa de Centro MI-5323 CFF",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MI-5323"
+  },
+  {
+    "sku": "4987",
+    "description": "Mesa de Centro MI-5323 End",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MI-5323"
+  },
+  {
+    "sku": "4020",
+    "description": "Mesa de Centro Ref F51",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "F51"
+  },
+  {
+    "sku": "4244",
+    "description": "Mesa de Centro RTR 150434",
+    "brand": "RTR",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5589",
+    "description": "Mesa de Centro ST-3053A",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "ST-3053A"
+  },
+  {
+    "sku": "5174",
+    "description": "Mesa de Centro TB8070",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "TB8070"
+  },
+  {
+    "sku": "1778",
+    "description": "Mesa de Comedor 959-S RTR",
+    "brand": "RTR",
+    "category": "Mesas",
+    "additional_info": "959-S"
+  },
+  {
+    "sku": "4620",
+    "description": "Mesa de Comedor AD-DT1032-NP",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "AD-DT1032-NP"
+  },
+  {
+    "sku": "5051",
+    "description": "Mesa de Comedor Eucalipto",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2482",
+    "description": "Mesa de Comedor P/6 Sillas en Cinta",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5089",
+    "description": "Mesa de Exterior Cuadrada Christy S",
+    "brand": "Christy S",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4216",
+    "description": "Mesa de Noche 2 Gavetas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5213",
+    "description": "Mesa de Noche 2/G",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4459",
+    "description": "Mesa de Noche 3/G",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4806",
+    "description": "Mesa de Noche 3/G Pir�mide",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5070",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5209",
+    "description": "Mesa de Noche Brighton",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4223",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4212",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5200",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4362",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3641",
+    "description": "Mesa de Noche Colonial Contempor�neo",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5136",
+    "description": "Mesa de Noche Contempor�neo",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5131",
+    "description": "Mesa de Noche Denver",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3588",
+    "description": "Mesa de Noche Domino",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5295",
+    "description": "Mesa de Noche Porto",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5600",
+    "description": "Mesa de Noche Prata-2800",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4298",
+    "description": "Mesa de Noche Premium",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5294",
+    "description": "Mesa de Noche Sorrento",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5604",
+    "description": "Mesa de Noche Topazio-9130",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5064",
+    "description": "Mesa de Noche USB",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5468",
+    "description": "Mesa de TV-146",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "TV-146"
+  },
+  {
+    "sku": "4809",
+    "description": "Mesa en Madera 4/S",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5095",
+    "description": "Mesa en Mimbre en Acero",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5410",
+    "description": "Mesa Lateral Madri",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3442",
+    "description": "Mesa Lateral Plateada",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4329",
+    "description": "Mesa Madera MIT3192",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MIT3192"
+  },
+  {
+    "sku": "4331",
+    "description": "Mesa Madera MIT5319",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MIT5319"
+  },
+  {
+    "sku": "3695",
+    "description": "Mesa P/Sof�",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3901",
+    "description": "Mesa TV con 1 Puerta",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4652",
+    "description": "Microonda Frigidaire 1.1",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4261",
+    "description": "Microonda Frigidaire 0.7 1-1415 Microonda Oster",
+    "brand": "Oster",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1238",
+    "description": "Microonda Samsung",
+    "brand": "Samsung",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3383",
+    "description": "Microonda Whirlpool 0.7 Platinado",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5498",
+    "description": "Microonda Whirlpool 1.1 Acero Inox",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4262",
+    "description": "Microonda Whirlpool Inox 1.7 Ext",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4957",
+    "description": "Microondas Acros 0.7",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4917",
+    "description": "Microondas Discovery Home",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5087",
+    "description": "Mueble de Computador Tipo L",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4320",
+    "description": "Mueble de TV Gabriela Peque�o",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5409",
+    "description": "Mueble de TV Madri Roble 2 Ptas",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5391",
+    "description": "Mueble Firso 3/1",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4510",
+    "description": "Mueble Firso 3/1 T/Cristal Cuadrado",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "5204",
+    "description": "Mueble para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5067",
+    "description": "Mueble para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5038",
+    "description": "Mueble para TV Panel Londres",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5608",
+    "description": "Mueble TV 2Gav 2Pta",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5611",
+    "description": "Mueble TV Barcelona 2Pta 1Gav",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1673",
+    "description": "Nevera 10 NF Gold Pre",
+    "brand": "Gold Premium",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3623",
+    "description": "Nevera 12 Frigidaire",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2608",
+    "description": "Nevera 14 Top Mount Gris",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3686",
+    "description": "Nevera 15 NF Frigidaire",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2430",
+    "description": "Nevera 16 NF Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2297",
+    "description": "Nevera 16 NF Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2939",
+    "description": "Nevera Acros",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1415",
+    "description": "Nevera Cetron 11 Eco",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4832",
+    "description": "Nevera Cetron 11 Silver",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3305",
+    "description": "Nevera Cetron 11 Negro",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1417",
+    "description": "Nevera Cetron 14 Inox",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4558",
+    "description": "Nevera Chiq 15.2 S/S Black",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4561",
+    "description": "Nevera Chiq 19.1 Black",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4111",
+    "description": "Nevera Discovery Home 8/P",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4895",
+    "description": "Nevera Discovery Home 8P Black",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5361",
+    "description": "Nevera Frigidaire 15 Inox",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4853",
+    "description": "Nevera Gold Premium Negra",
+    "brand": "Gold Premium",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4839",
+    "description": "Nevera GRS 5.5 2Pta",
+    "brand": "GRS",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2499",
+    "description": "Nevera Haier 10/P",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5352",
+    "description": "Nevera Jef 10",
+    "brand": "Jef",
+    "category": "Neveras",
+    "additional_info": ""
+  }
+]

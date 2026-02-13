@@ -1,0 +1,975 @@
+[
+  {
+    "sku": "4926",
+    "description": "SMART TV DISCOVERY 43 VIDAA DHDH43VS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH43VS"
+  },
+  {
+    "sku": "4897",
+    "description": "SMART TV DISCOVERY HOME 32 VIDAA DHDH32VS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH32VS"
+  },
+  {
+    "sku": "4893",
+    "description": "SMART TV DISCOVERY HOME 50 4K DHDH50UVS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH50UVS"
+  },
+  {
+    "sku": "4949",
+    "description": "SMART TV PREMIER 50 4K VIDAA 7965/7966",
+    "brand": "Premier",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1403",
+    "description": "SOMBRILLA DE PLAYA 80",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4540",
+    "description": "SOFA CAMA ESTUDIO AZUL BRICKTOWN HOLDING 1.00",
+    "brand": "Bricktown Holding",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "4541",
+    "description": "SOFA CAMA ESTUDIO GRIS BRICKTOWN HOLDING 1.00",
+    "brand": "Bricktown Holding",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5403",
+    "description": "TANQUE DE GAS DE 2.5 LB",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2362",
+    "description": "TANQUE DE GAS DE 50LB PREMIUM",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "50LB"
+  },
+  {
+    "sku": "5205",
+    "description": "TANQUE DE GAS FAMILY 50LB CINCO C",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "50LB"
+  },
+  {
+    "sku": "4503",
+    "description": "TELEVISOR AIWA 32 SMART ANDROID 11 AWS3200",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS3200"
+  },
+  {
+    "sku": "5250",
+    "description": "TELEVISOR AIWA 43 4K GOOGLE TV AWS4304",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS4304"
+  },
+  {
+    "sku": "5347",
+    "description": "TELEVISOR AIWA 50 4K GOOGLE TV AWS5004",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5004"
+  },
+  {
+    "sku": "5348",
+    "description": "TELEVISOR AIWA 55 4K GOOGLE TV AWS5504",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5504"
+  },
+  {
+    "sku": "5349",
+    "description": "TELEVISOR AIWA 58 4K GOOGLE TV AWS5804",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5804"
+  },
+  {
+    "sku": "5350",
+    "description": "TELEVISOR AIWA 65 4K GOOGLE TV AWS6504",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS6504"
+  },
+  {
+    "sku": "5523",
+    "description": "TELEVISOR DAIWA 32 SMART VIDDA DWTV32D1",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTV32D1"
+  },
+  {
+    "sku": "5526",
+    "description": "TELEVISOR DAIWA DWTVF22 22",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTVF22"
+  },
+  {
+    "sku": "5518",
+    "description": "TELEVISOR DAIWA DWTVF23GLS65",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTVF23GLS65"
+  },
+  {
+    "sku": "4312",
+    "description": "TELEVISOR DISCOVERY HOME SMART 32/P TDHASM-32",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "TDHASM-32"
+  },
+  {
+    "sku": "5080",
+    "description": "2 Seater Accent Chair C23",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "C23"
+  },
+  {
+    "sku": "5149",
+    "description": "Abanico Daiwa Helios 52 Brushed",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5150",
+    "description": "Abanico Daiwa Techo 56 1-396 Abanico Daiwa Orbital 18",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4914",
+    "description": "Abanico Discovery Home 10",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4885",
+    "description": "Abanico Discovery Home de Piso 20",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4913",
+    "description": "Abanico Discovery Home Tipo Torre 1-1058 Abanico Firso de Pared 18 1-942 Abanico Firso de Pedestal Mod.18",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4426",
+    "description": "Abanico Gold Premium 18 Pared 1-413 Abanico KDK Techo Blanco",
+    "brand": "Gold Premium",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5153",
+    "description": "Abanico KDK Techo Gris/Negro 1-1056 Abanico Universal de Pared 1-208 Abanico Universal Pared 16",
+    "brand": "KDK",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "2806",
+    "description": "Abanico Universal Pedestal 1-1781 Aire Acondicionado Cetron Inverter 18000 BTU",
+    "brand": "Universal",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5114",
+    "description": "Alfombra Redonda 60",
+    "brand": "NAN",
+    "category": "Alfombras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5107",
+    "description": "Almohada Christy S King Premium",
+    "brand": "Christy S",
+    "category": "Almohadas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5108",
+    "description": "Almohada Christy S Queen Premium",
+    "brand": "Christy S",
+    "category": "Almohadas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4870",
+    "description": "Aplique de Pared Plateado",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5079",
+    "description": "Arm Chair Beige C21",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "C21"
+  },
+  {
+    "sku": "4204",
+    "description": "Barbecue Char-Broil Gas 4Q Inox 1-1325 Base Local 60 1-841 Base Local 60X80",
+    "brand": "NAN",
+    "category": "BBQ",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "5222",
+    "description": "Base Local de 60 1-797 Bebedero Daiwa",
+    "brand": "Daiwa",
+    "category": "Bebederos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5503",
+    "description": "Bebedero Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Bebederos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4364",
+    "description": "Biuro BS-N2241",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "BS-N2241"
+  },
+  {
+    "sku": "4363",
+    "description": "Biuro BS-N2242",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "BS-N2242"
+  },
+  {
+    "sku": "5379",
+    "description": "Biuro Venus",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1367",
+    "description": "Bocina Amplificada 15",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4795",
+    "description": "Botellero American",
+    "brand": "American",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5256",
+    "description": "Bufetera Azul 2 Puertas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5581",
+    "description": "Butaca Acuarela",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4982",
+    "description": "Butaca MI-1201",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": "MI-1201"
+  },
+  {
+    "sku": "3494",
+    "description": "Butaca Rossy",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5137",
+    "description": "Calentador Drija de L�nea 1 Gas 13 Digital",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5584",
+    "description": "Cama Barcelona Twin",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2619",
+    "description": "Cama Diamante de 60",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5599",
+    "description": "Cama Full Prata-2808",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3935",
+    "description": "Cama Hanna de 39",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4245",
+    "description": "Cama King",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5207",
+    "description": "Cama Queen Blanca 60X75",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "60X75"
+  },
+  {
+    "sku": "4222",
+    "description": "Cama Queen",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5253",
+    "description": "Cama Queen Iris",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5597",
+    "description": "Cama Queen Prata-2819",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4931",
+    "description": "Cama Queen Ref. LIF-9434A-Q1P",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "LIF-9434A-Q1P"
+  },
+  {
+    "sku": "5292",
+    "description": "Cama Queen Sorrento",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5603",
+    "description": "Cama Queen Topazio-9142 1-549 Cama Sandwich de 30",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5598",
+    "description": "Cama Twin Prata-2817",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3504",
+    "description": "Cama Valeria Queen 60",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4382",
+    "description": "Camarote Convertible BK-01",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "BK-01"
+  },
+  {
+    "sku": "2053",
+    "description": "Camarote Firso 54X54",
+    "brand": "Firso",
+    "category": "Camas",
+    "additional_info": "54X54"
+  },
+  {
+    "sku": "5254",
+    "description": "Camarote Leticia",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5474",
+    "description": "Camarote Twim Twim",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4666",
+    "description": "Chaise Longue Marina Resol",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5418",
+    "description": "Chaise Lounge Ciprian",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5199",
+    "description": "Colch�n B.Rest Harmony Back Support Fit Ful",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5009",
+    "description": "Colch�n B.Rest Harmony Millennium P/T King 1-1851 Colch�n B/Sleep-Premier 60X74 P/T N/F T/C 1-1324 Colch�n Cl�sico 60X74",
+    "brand": "Premier",
+    "category": "",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "3143",
+    "description": "Colch�n Don Sue�o Euro Cl�sico Top de 60",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5062",
+    "description": "Colch�n Full 54 PMF-3225",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMF-3225"
+  },
+  {
+    "sku": "839",
+    "description": "Colch�n Nac B/Sleep Smart P/T 60X74",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "5313",
+    "description": "Colch�n Nac Euro P/T de 60 US",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4155",
+    "description": "Colch�n Nac Euro Pillow P/T E/T 39X74",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "39X74"
+  },
+  {
+    "sku": "1399",
+    "description": "Colch�n Nac. Royal de 39 P/T 1/C 1-331 Colch�n Nac.Royal 60 P/T 1/C 1-698 Colch�n Nacinal Super P/T 60X74 1/Cara 1-1032 Colch�n Nacional Royal P/T 60X74 2/C 1-1404 Colch�n Nacional Super P/L 60X80",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "4792",
+    "description": "Colch�n Postop�dico Calix 60",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2190",
+    "description": "Colch�n PT Popular de 60 J&S",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5063",
+    "description": "Colch�n Queen 60 PMQ-3225",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMQ-3225"
+  },
+  {
+    "sku": "1466",
+    "description": "Colch�n Superpedico 60X80 La Nac.",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "5061",
+    "description": "Colch�n Twin 39 PMT-3223",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMT-3223"
+  },
+  {
+    "sku": "4833",
+    "description": "Congelador GRS V GFL-251PRO IP",
+    "brand": "GRS",
+    "category": "Freezers",
+    "additional_info": "GFL-251PRO"
+  },
+  {
+    "sku": "3228",
+    "description": "Congelador Superior PMF200 7.1 Pies",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": "PMF200"
+  },
+  {
+    "sku": "5607",
+    "description": "Consola Barcelona 2Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5226",
+    "description": "Cortina Blackaut",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5110",
+    "description": "Cortina Luxury Visillo en Hilos White Venecia",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "206",
+    "description": "Cortinas Enrrob/Satornino",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5423",
+    "description": "Cover de Coj�n Christy S",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5397",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5399",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5398",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1877",
+    "description": "Credenza 2Pts Coast 22571",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5612",
+    "description": "Credenza 4Ptas 1 Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4878",
+    "description": "Cuadro Abstracto 70044",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4876",
+    "description": "Cuadro Abstracto 70078",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "148",
+    "description": "Cuadro de Hierro Queen",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5580",
+    "description": "Cuadro Decorativo",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5337",
+    "description": "Cuadro Decorativo ZH7755",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH7755"
+  },
+  {
+    "sku": "5333",
+    "description": "Cuadro Decorativo ZH7795",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH7795"
+  },
+  {
+    "sku": "5332",
+    "description": "Cuadro Decorativo ZH8037",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH8037"
+  },
+  {
+    "sku": "5477",
+    "description": "Dicroica Brightly Frot 4W",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5210",
+    "description": "Div�n Gris Twin con 2 Gavetas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5179",
+    "description": "Escritorio Daughtrey",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3906",
+    "description": "Escritorio Natural/Color",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5583",
+    "description": "Espalda con Mesas de Noche Marilenny",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5286",
+    "description": "Espaldar de 60 Puerta Blanco",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "4600",
+    "description": "Espaldar Domino de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5415",
+    "description": "Espaldar en 54 Metal",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5627",
+    "description": "Espaldar en Metal King",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5424",
+    "description": "Espaldar Faraon de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5395",
+    "description": "Espaldar Queen Light Walnut",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5540",
+    "description": "Espaldar Queen + 2 Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5396",
+    "description": "Espaldar Queen + 2 Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4597",
+    "description": "Espaldar Jeremia Queen 60 Mas Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4684",
+    "description": "Espaldar Minimalista de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5300",
+    "description": "Espaldar Modelo P/Pared en 54",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5299",
+    "description": "Espaldar Modelo P/Pared en 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5619",
+    "description": "Espaldar Piramide de 54",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "4297",
+    "description": "Estante Flotante para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "2296",
+    "description": "Estufa 30 Frigidaire",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3532",
+    "description": "Estufa 30 Nedoca",
+    "brand": "Nedoca",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3489",
+    "description": "Estufa Cetron 30 6/H A-Inox",
+    "brand": "Cetron",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3488",
+    "description": "Estufa Cetron 30 6/H A-Inox Jan-12 Estufa Cetron Mod.EC3050BFIN N-Inox",
+    "brand": "Cetron",
+    "category": "Estufas",
+    "additional_info": "EC3050BFIN"
+  },
+  {
+    "sku": "2604",
+    "description": "Estufa con Horno de 20 Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3308",
+    "description": "Estufa de Mesa Discovery",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "868",
+    "description": "Estufa Discovery de 20",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3206",
+    "description": "Estufa Discovery de Mesa 4/H",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3716",
+    "description": "Estufa Discovery",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5139",
+    "description": "Estufa Drija Tope Alemania 30 El�ctrica 1-282 Estufa El�ctrica 1/H Daiwa",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4543",
+    "description": "Estufa El�ctrica Daiwa 2/H",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4010",
+    "description": "Estufa Gold Premium de 24 Negra",
+    "brand": "Gold Premium",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5002",
+    "description": "Estufa GRS 30 6H Silver",
+    "brand": "GRS",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3374",
+    "description": "Estufa Horno Acros 20 Inox",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2562",
+    "description": "Estufa Mabe",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1898",
+    "description": "Estufa Mabe",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3322",
+    "description": "Estufa Premier 2/H",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5387",
+    "description": "Estufa Premier con Horno 24",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4094",
+    "description": "Estufa Premium de 24",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4965",
+    "description": "Estufa Samsung de 24",
+    "brand": "Samsung",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4253",
+    "description": "Estufa Tope Drija Milano 60 24",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  }
+]

@@ -1,0 +1,33 @@
+# Archivo de URLs de catálogos web
+# Una URL por línea. Las líneas que empiezan con # son comentarios.
+#
+# Sistema de Curación de Imágenes - Catálogos de República Dominicana
+# Última actualización: 2026-01-31
+
+# Tiendas de Electrodomésticos en República Dominicana
+
+# Casa Cuesta - Catálogo general
+https://www.casacuesta.com.do
+
+# Electro Omega - Especialistas en electrodomésticos
+https://electroomega.com.do
+
+# Electrodomésticos.com.do
+https://www.electrodomesticos.com.do
+
+# Tiendas Corripio
+https://www.tiendascorripio.com.do
+
+# La Nacional
+https://www.lanacional.com.do
+
+# Notas:
+# - El scraper extraerá imágenes de productos de estas páginas
+# - Hará matching automático con tus productos usando SKU y descripción
+# - Las imágenes se guardarán en banco_imagenes/ si cumplen los estándares de calidad
+# - Puedes agregar más URLs específicas de categorías si conoces las rutas exactas
+#
+# Ejemplos de URLs específicas (descomenta y ajusta según necesites):
+# https://www.casacuesta.com.do/electrodomesticos/refrigeradores
+# https://www.casacuesta.com.do/electrodomesticos/televisores
+# https://electroomega.com.do/categoria/lavadoras

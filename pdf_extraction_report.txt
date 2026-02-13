@@ -1,0 +1,631 @@
+======================================================================
+REPORTE DE EXTRACCIÓN DE IMÁGENES DE CATÁLOGOS PDF
+======================================================================
+
+Fecha: 2026-01-31 16:36:48
+Total de imágenes extraídas: 100
+
+
+======================================================================
+PDF: Archivo PDF.pdf
+======================================================================
+Imágenes extraídas: 6
+
+  SKU: 2942
+  Descripción: ABANICO DAIWA WF-W18 PARED DAIWA WF-W18
+  Página: 1
+  Score de Match: 53.36
+  Archivo: 2942_ABANICO DAIWA WF-W18 PARED DAIWA WF-W18.jpg
+  --------------------------------------------------------------------
+  SKU: 2943
+  Descripción: ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880
+  Página: 2
+  Score de Match: 54.3
+  Archivo: 2943_ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Página: 14
+  Score de Match: 54.74
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 2029
+  Descripción: ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B
+  Página: 23
+  Score de Match: 52.74
+  Archivo: 2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg
+  --------------------------------------------------------------------
+  SKU: 2029
+  Descripción: ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B
+  Página: 25
+  Score de Match: 52.74
+  Archivo: 2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg
+  --------------------------------------------------------------------
+  SKU: 2034
+  Descripción: BOCINA AMP 6000W USB BB-6432 BB-6432
+  Página: 36
+  Score de Match: 53.26
+  Archivo: 2034_BOCINA AMP 6000W USB BB-6432 BB-6432.jpg
+  --------------------------------------------------------------------
+
+======================================================================
+PDF: Archivo PDF11.pdf
+======================================================================
+Imágenes extraídas: 6
+
+  SKU: 2942
+  Descripción: ABANICO DAIWA WF-W18 PARED DAIWA WF-W18
+  Página: 1
+  Score de Match: 53.36
+  Archivo: 2942_ABANICO DAIWA WF-W18 PARED DAIWA WF-W18.jpg
+  --------------------------------------------------------------------
+  SKU: 2943
+  Descripción: ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880
+  Página: 2
+  Score de Match: 54.3
+  Archivo: 2943_ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880.jpg
+  --------------------------------------------------------------------
+  SKU: 826
+  Descripción: ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL
+  Página: 14
+  Score de Match: 54.74
+  Archivo: 826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg
+  --------------------------------------------------------------------
+  SKU: 2029
+  Descripción: ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B
+  Página: 23
+  Score de Match: 52.74
+  Archivo: 2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg
+  --------------------------------------------------------------------
+  SKU: 2029
+  Descripción: ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B
+  Página: 25
+  Score de Match: 52.74
+  Archivo: 2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg
+  --------------------------------------------------------------------
+  SKU: 2034
+  Descripción: BOCINA AMP 6000W USB BB-6432 BB-6432
+  Página: 36
+  Score de Match: 53.26
+  Archivo: 2034_BOCINA AMP 6000W USB BB-6432 BB-6432.jpg
+  --------------------------------------------------------------------
+
+======================================================================
+PDF: CATALOGO ACT   DIC  ver.pdf
+======================================================================
+Imágenes extraídas: 4
+
+  SKU: 5006
+  Descripción: ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS
+  Página: 17
+  Score de Match: 50.71
+  Archivo: 5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg
+  --------------------------------------------------------------------
+  SKU: 5006
+  Descripción: ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS
+  Página: 17
+  Score de Match: 50.71
+  Archivo: 5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg
+  --------------------------------------------------------------------
+  SKU: 5006
+  Descripción: ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS
+  Página: 17
+  Score de Match: 50.71
+  Archivo: 5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg
+  --------------------------------------------------------------------
+  SKU: 5006
+  Descripción: ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS
+  Página: 17
+  Score de Match: 50.71
+  Archivo: 5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg
+  --------------------------------------------------------------------
+
+======================================================================
+PDF: OFERTA JAC-Noviembre-25.pdf.pdf
+======================================================================
+Imágenes extraídas: 84
+
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 28
+  Score de Match: 50.34
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 40
+  Score de Match: 50.58
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3974
+  Descripción: BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3
+  Página: 50
+  Score de Match: 32.28
+  Archivo: 3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 3450
+  Descripción: LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP
+  Página: 52
+  Score de Match: 50.49
+  Archivo: 3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 464
+  Descripción: ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR
+  Página: 53
+  Score de Match: 50.3
+  Archivo: 464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5206
+  Descripción: CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH
+  Página: 54
+  Score de Match: 36.87
+  Archivo: 5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 5422
+  Descripción: FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G
+  Página: 55
+  Score de Match: 50.71
+  Archivo: 5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 393
+  Descripción: BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T
+  Página: 58
+  Score de Match: 50.36
+  Archivo: 393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4226
+  Descripción: EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO
+  Página: 63
+  Score de Match: 50.79
+  Archivo: 4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------
+  SKU: 4696
+  Descripción: ESTUFA PREMIER 1/H PREMIER 1/H
+  Página: 64
+  Score de Match: 50.59
+  Archivo: 4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg
+  --------------------------------------------------------------------

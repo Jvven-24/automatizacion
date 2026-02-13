@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de Productos - Sistema de Automatización</title>
+    <meta name="description"
+        content="Gestor interactivo de productos para el sistema de automatización de búsqueda de imágenes">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --primary-light: #818cf8;
+            --secondary: #8b5cf6;
+            --success: #10b981;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+            --dark: #1e293b;
+            --dark-light: #334155;
+            --gray: #64748b;
+            --gray-light: #cbd5e1;
+            --gray-lighter: #f1f5f9;
+            --white: #ffffff;
+            --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+            color: var(--dark);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 20px;
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+            padding: 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 300px;
+            height: 300px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+
+            50% {
+                transform: translateY(-20px) rotate(180deg);
+            }
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .toolbar {
+            padding: 1.5rem 2rem;
+            background: var(--gray-lighter);
+            border-bottom: 1px solid var(--gray-light);
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 250px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.5rem;
+            border: 2px solid var(--gray-light);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            font-family: inherit;
+        }
+
+        .search-box input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .search-box::before {
+            content: '🔍';
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1rem;
+        }
+
+        .btn {
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: inherit;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: var(--white);
+        }
+
+        .btn-success {
+            background: var(--success);
+            color: var(--white);
+        }
+
+        .btn-danger {
+            background: var(--danger);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background: var(--gray);
+            color: var(--white);
+        }
+
+        .table-container {
+            padding: 2rem;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+        }
+
+        thead {
+            background: linear-gradient(135deg, var(--dark) 0%, var(--dark-light) 100%);
+            color: var(--white);
+        }
+
+        thead th {
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        thead th:first-child {
+            border-top-left-radius: 10px;
+        }
+
+        thead th:last-child {
+            border-top-right-radius: 10px;
+        }
+
+        tbody tr {
+            background: var(--white);
+            transition: all 0.3s ease;
+        }
+
+        tbody tr:hover {
+            background: var(--gray-lighter);
+            transform: scale(1.01);
+            box-shadow: var(--shadow);
+        }
+
+        tbody tr:nth-child(even) {
+            background: #fafafa;
+        }
+
+        tbody tr:nth-child(even):hover {
+            background: var(--gray-lighter);
+        }
+
+        tbody td {
+            padding: 1rem;
+            border-bottom: 1px solid var(--gray-light);
+            font-size: 0.9rem;
+        }
+
+        tbody td input {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid var(--gray-light);
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        tbody td input:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .actions {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .btn-icon {
+            padding: 0.5rem;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            border-radius: 6px;
+        }
+
+        .btn-icon:hover {
+            background: var(--gray-lighter);
+            transform: scale(1.1);
+        }
+
+        .stats {
+            padding: 1.5rem 2rem;
+            background: var(--gray-lighter);
+            border-top: 1px solid var(--gray-light);
+            display: flex;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .stat-icon {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: var(--white);
+        }
+
+        .stat-info {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: var(--gray);
+            font-weight: 500;
+        }
+
+        .stat-value {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: var(--shadow-lg);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-header h2 {
+            font-size: 1.5rem;
+            color: var(--dark);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--dark);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem;
+            border: 2px solid var(--gray-light);
+            border-radius: 10px;
+            font-size: 0.95rem;
+            font-family: inherit;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 80px;
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 1rem;
+            justify-content: flex-end;
+            margin-top: 2rem;
+        }
+
+        .toast {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: var(--white);
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow-lg);
+            display: none;
+            align-items: center;
+            gap: 1rem;
+            z-index: 2000;
+            animation: slideInRight 0.3s ease;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .toast.active {
+            display: flex;
+        }
+
+        .toast.success {
+            border-left: 4px solid var(--success);
+        }
+
+        .toast.error {
+            border-left: 4px solid var(--danger);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 4rem 2rem;
+            color: var(--gray);
+        }
+
+        .empty-state-icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .empty-state h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark);
+        }
+
+        .empty-state p {
+            font-size: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 1rem;
+            }
+
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .toolbar {
+                flex-direction: column;
+            }
+
+            .search-box {
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .table-container {
+                padding: 1rem;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            thead th,
+            tbody td {
+                padding: 0.75rem 0.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📦 Gestor de Productos</h1>
+            <p>Sistema de Automatización de Búsqueda de Imágenes</p>
+        </div>
+
+        <div class="toolbar">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Buscar productos por nombre, marca, SKU...">
+            </div>
+            <button class="btn btn-primary" onclick="openAddModal()">
+                ➕ Agregar Producto
+            </button>
+            <button class="btn btn-success" onclick="importData()">
+                📥 Importar
+            </button>
+            <button class="btn btn-secondary" onclick="exportData()">
+                📤 Exportar JSON
+            </button>
+            <button class="btn btn-secondary" onclick="exportCSV()">
+                📊 Exportar CSV
+            </button>
+        </div>
+
+        <div class="table-container">
+            <table id="productsTable">
+                <thead>
+                    <tr>
+                        <th>SKU</th>
+                        <th>Nombre</th>
+                        <th>Marca</th>
+                        <th>Categoría</th>
+                        <th>Descripción</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody">
+                    <!-- Productos se cargarán aquí -->
+                </tbody>
+            </table>
+            <div id="emptyState" class="empty-state" style="display: none;">
+                <div class="empty-state-icon">📦</div>
+                <h3>No hay productos</h3>
+                <p>Comienza agregando tu primer producto o importa datos existentes</p>
+            </div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-icon">📦</div>
+                <div class="stat-info">
+                    <span class="stat-label">Total Productos</span>
+                    <span class="stat-value" id="totalProducts">0</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">🏷️</div>
+                <div class="stat-info">
+                    <span class="stat-label">Marcas Únicas</span>
+                    <span class="stat-value" id="uniqueBrands">0</span>
+                </div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-icon">📁</div>
+                <div class="stat-info">
+                    <span class="stat-label">Categorías</span>
+                    <span class="stat-value" id="uniqueCategories">0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal para agregar/editar producto -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Agregar Producto</h2>
+            </div>
+            <form id="productForm">
+                <div class="form-group">
+                    <label for="sku">SKU *</label>
+                    <input type="text" id="sku" required placeholder="Ej: REF-001">
+                </div>
+                <div class="form-group">
+                    <label for="name">Nombre del Producto *</label>
+                    <input type="text" id="name" required placeholder="Ej: Refrigerador Samsung 18 pies">
+                </div>
+                <div class="form-group">
+                    <label for="brand">Marca *</label>
+                    <input type="text" id="brand" required placeholder="Ej: Samsung">
+                </div>
+                <div class="form-group">
+                    <label for="category">Categoría *</label>
+                    <input type="text" id="category" required placeholder="Ej: Electrodomésticos">
+                </div>
+                <div class="form-group">
+                    <label for="description">Descripción</label>
+                    <textarea id="description" placeholder="Descripción detallada del producto..."></textarea>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-secondary" onclick="closeModal()">Cancelar</button>
+                    <button type="submit" class="btn btn-primary">Guardar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast para notificaciones -->
+    <div id="toast" class="toast">
+        <span id="toastMessage"></span>
+    </div>
+
+    <!-- Input oculto para importar archivos -->
+    <input type="file" id="fileInput" accept=".json,.csv" style="display: none;">
+
+    <script>
+        // Estado de la aplicación
+        let products = [];
+        let editingIndex = -1;
+
+        // Cargar datos al iniciar
+        window.addEventListener('DOMContentLoaded', () => {
+            loadFromLocalStorage();
+            renderTable();
+            updateStats();
+        });
+
+        // Búsqueda en tiempo real
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            const filteredProducts = products.filter(p =>
+                p.sku.toLowerCase().includes(searchTerm) ||
+                p.name.toLowerCase().includes(searchTerm) ||
+                p.brand.toLowerCase().includes(searchTerm) ||
+                p.category.toLowerCase().includes(searchTerm) ||
+                (p.description && p.description.toLowerCase().includes(searchTerm))
+            );
+            renderTable(filteredProducts);
+        });
+
+        // Abrir modal para agregar
+        function openAddModal() {
+            editingIndex = -1;
+            document.getElementById('modalTitle').textContent = 'Agregar Producto';
+            document.getElementById('productForm').reset();
+            document.getElementById('productModal').classList.add('active');
+        }
+
+        // Abrir modal para editar
+        function editProduct(index) {
+            editingIndex = index;
+            const product = products[index];
+            document.getElementById('modalTitle').textContent = 'Editar Producto';
+            document.getElementById('sku').value = product.sku;
+            document.getElementById('name').value = product.name;
+            document.getElementById('brand').value = product.brand;
+            document.getElementById('category').value = product.category;
+            document.getElementById('description').value = product.description || '';
+            document.getElementById('productModal').classList.add('active');
+        }
+
+        // Cerrar modal
+        function closeModal() {
+            document.getElementById('productModal').classList.remove('active');
+            editingIndex = -1;
+        }
+
+        // Guardar producto
+        document.getElementById('productForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const product = {
+                sku: document.getElementById('sku').value.trim(),
+                name: document.getElementById('name').value.trim(),
+                brand: document.getElementById('brand').value.trim(),
+                category: document.getElementById('category').value.trim(),
+                description: document.getElementById('description').value.trim()
+            };
+
+            if (editingIndex >= 0) {
+                products[editingIndex] = product;
+                showToast('Producto actualizado exitosamente', 'success');
+            } else {
+                products.push(product);
+                showToast('Producto agregado exitosamente', 'success');
+            }
+
+            saveToLocalStorage();
+            renderTable();
+            updateStats();
+            closeModal();
+        });
+
+        // Eliminar producto
+        function deleteProduct(index) {
+            if (confirm('¿Estás seguro de que deseas eliminar este producto?')) {
+                products.splice(index, 1);
+                saveToLocalStorage();
+                renderTable();
+                updateStats();
+                showToast('Producto eliminado', 'success');
+            }
+        }
+
+        // Renderizar tabla
+        function renderTable(data = products) {
+            const tbody = document.getElementById('tableBody');
+            const emptyState = document.getElementById('emptyState');
+
+            if (data.length === 0) {
+                tbody.innerHTML = '';
+                emptyState.style.display = 'block';
+                return;
+            }
+
+            emptyState.style.display = 'none';
+            tbody.innerHTML = data.map((product, index) => `
+                <tr>
+                    <td><strong>${escapeHtml(product.sku)}</strong></td>
+                    <td>${escapeHtml(product.name)}</td>
+                    <td>${escapeHtml(product.brand)}</td>
+                    <td>${escapeHtml(product.category)}</td>
+                    <td>${escapeHtml(product.description || '-')}</td>
+                    <td class="actions">
+                        <button class="btn-icon" onclick="editProduct(${index})" title="Editar">✏️</button>
+                        <button class="btn-icon" onclick="deleteProduct(${index})" title="Eliminar">🗑️</button>
+                    </td>
+                </tr>
+            `).join('');
+        }
+
+        // Actualizar estadísticas
+        function updateStats() {
+            document.getElementById('totalProducts').textContent = products.length;
+
+            const uniqueBrands = new Set(products.map(p => p.brand));
+            document.getElementById('uniqueBrands').textContent = uniqueBrands.size;
+
+            const uniqueCategories = new Set(products.map(p => p.category));
+            document.getElementById('uniqueCategories').textContent = uniqueCategories.size;
+        }
+
+        // Guardar en localStorage
+        function saveToLocalStorage() {
+            localStorage.setItem('products', JSON.stringify(products));
+        }
+
+        // Cargar desde localStorage
+        function loadFromLocalStorage() {
+            const saved = localStorage.getItem('products');
+            if (saved) {
+                try {
+                    products = JSON.parse(saved);
+                } catch (e) {
+                    console.error('Error al cargar datos:', e);
+                    products = [];
+                }
+            }
+        }
+
+        // Exportar a JSON
+        function exportData() {
+            const dataStr = JSON.stringify(products, null, 2);
+            const dataBlob = new Blob([dataStr], { type: 'application/json' });
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `productos_${new Date().toISOString().split('T')[0]}.json`;
+            link.click();
+            URL.revokeObjectURL(url);
+            showToast('Datos exportados exitosamente', 'success');
+        }
+
+        // Exportar a CSV
+        function exportCSV() {
+            if (products.length === 0) {
+                showToast('No hay productos para exportar', 'error');
+                return;
+            }
+
+            const headers = ['SKU', 'Nombre', 'Marca', 'Categoría', 'Descripción'];
+            const csvContent = [
+                headers.join(','),
+                ...products.map(p => [
+                    `"${p.sku}"`,
+                    `"${p.name}"`,
+                    `"${p.brand}"`,
+                    `"${p.category}"`,
+                    `"${p.description || ''}"`
+                ].join(','))
+            ].join('\n');
+
+            const dataBlob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(dataBlob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = `productos_${new Date().toISOString().split('T')[0]}.csv`;
+            link.click();
+            URL.revokeObjectURL(url);
+            showToast('CSV exportado exitosamente', 'success');
+        }
+
+        // Importar datos
+        function importData() {
+            const fileInput = document.getElementById('fileInput');
+            fileInput.click();
+
+            fileInput.onchange = (e) => {
+                const file = e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    try {
+                        const content = event.target.result;
+                        let importedProducts = [];
+
+                        if (file.name.endsWith('.json')) {
+                            importedProducts = JSON.parse(content);
+                        } else if (file.name.endsWith('.csv')) {
+                            importedProducts = parseCSV(content);
+                        }
+
+                        if (Array.isArray(importedProducts) && importedProducts.length > 0) {
+                            if (confirm(`¿Deseas reemplazar los ${products.length} productos actuales con ${importedProducts.length} productos importados?`)) {
+                                products = importedProducts;
+                            } else {
+                                products = [...products, ...importedProducts];
+                            }
+                            saveToLocalStorage();
+                            renderTable();
+                            updateStats();
+                            showToast(`${importedProducts.length} productos importados`, 'success');
+                        } else {
+                            showToast('Formato de archivo inválido', 'error');
+                        }
+                    } catch (error) {
+                        console.error('Error al importar:', error);
+                        showToast('Error al importar datos', 'error');
+                    }
+                };
+                reader.readAsText(file);
+            };
+        }
+
+        // Parsear CSV
+        function parseCSV(content) {
+            const lines = content.split('\n').filter(line => line.trim());
+            const headers = lines[0].split(',').map(h => h.replace(/"/g, '').trim());
+
+            return lines.slice(1).map(line => {
+                const values = line.split(',').map(v => v.replace(/"/g, '').trim());
+                return {
+                    sku: values[0] || '',
+                    name: values[1] || '',
+                    brand: values[3] || '',      // Corregido: Marca estaba en posición 3
+                    category: values[4] || '',   // Corregido: Categoría estaba en posición 4
+                    description: values[2] || '' // Corregido: Descripción estaba en posición 2
+                };
+            }).filter(p => p.sku && p.name);
+        }
+
+        // Mostrar toast
+        function showToast(message, type = 'success') {
+            const toast = document.getElementById('toast');
+            const toastMessage = document.getElementById('toastMessage');
+
+            toastMessage.textContent = message;
+            toast.className = `toast ${type} active`;
+
+            setTimeout(() => {
+                toast.classList.remove('active');
+            }, 3000);
+        }
+
+        // Escapar HTML
+        function escapeHtml(text) {
+            const div = document.createElement('div');
+            div.textContent = text;
+            return div.innerHTML;
+        }
+
+        // Cerrar modal al hacer clic fuera
+        document.getElementById('productModal').addEventListener('click', (e) => {
+            if (e.target.id === 'productModal') {
+                closeModal();
+            }
+        });
+
+        // Atajos de teclado
+        document.addEventListener('keydown', (e) => {
+            // Ctrl/Cmd + K para buscar
+            if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+                e.preventDefault();
+                document.getElementById('searchInput').focus();
+            }
+            // Escape para cerrar modal
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+
+</html>

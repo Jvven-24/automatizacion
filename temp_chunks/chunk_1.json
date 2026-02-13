@@ -1,0 +1,975 @@
+[
+  {
+    "sku": "4413",
+    "description": "FREEZER DAIWA DWFFCHWH 2207 7 1",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4412",
+    "description": "FREEZER DAIWA DWFFCHWH2205 5",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2205"
+  },
+  {
+    "sku": "4416",
+    "description": "FREEZER DAIWA DWFFCHWH2214 1",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2214"
+  },
+  {
+    "sku": "5528",
+    "description": "FREEZER DAIWA DWFFCHWH2218 18 3",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2218"
+  },
+  {
+    "sku": "4890",
+    "description": "FREEZER DISCOVERY HOME 5 PIES FCDHCHA5F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FCDHCHA5F"
+  },
+  {
+    "sku": "4749",
+    "description": "FREEZER DISCOVERY INV 15 PIES FDHDCHA15F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FDHDCHA15F"
+  },
+  {
+    "sku": "4753",
+    "description": "FREEZER DISCOVERY INV 7 PIES FDHDCHA7F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FDHDCHA7F"
+  },
+  {
+    "sku": "5427",
+    "description": "FREEZER FRIGIDAIRE 15 PIES FFFC15M4TW",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": "FFFC15M4TW"
+  },
+  {
+    "sku": "4554",
+    "description": "FREEZER GRS 11 PIES CHEST 306F",
+    "brand": "GRS",
+    "category": "Freezers",
+    "additional_info": "306F"
+  },
+  {
+    "sku": "2855",
+    "description": "FREEZER INDURAMA VERT. 9 P. NO FROST C/B",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "3144",
+    "description": "FREEZER NEDOCA EC-25 DE 9PIES",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": "9PIES"
+  },
+  {
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": "EC450G"
+  },
+  {
+    "sku": "3217",
+    "description": "GAV. 4 GAVETA PINO AMERICANO",
+    "brand": "American",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4768",
+    "description": "GAV. ALANA 5 GAV. CAOBA               LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4390",
+    "description": "GAV. DE 4 GAV. PRECIOSA P/BLANCA IND. R.A",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3833",
+    "description": "GAV. DE 5 GAV EN PINO TRATADO IND. JIREH",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "1494",
+    "description": "GAV. DE 5 GAVETA EN PINO (IND.J Y M)",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4731",
+    "description": "GAV. DE 5 GAVETA GRANDE CS TODO METAL",
+    "brand": "",
+    "category": "NAN",
+    "additional_info": "S.R.L.1.00"
+  },
+  {
+    "sku": "4454",
+    "description": "GAV. DE 5 GAVETAS EN PINO DAYNA COMERCIAL 3.00",
+    "brand": "Dayna Comercial",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4185",
+    "description": "GAV. DE 5 GAVETAS EN PINO C/ESPEJO DANYA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5543",
+    "description": "GAV. DE 6 GAVETAS EN MDF BLANCA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2275",
+    "description": "GAV. EN PINO DE 3 GAVETA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2329",
+    "description": "GAV. EN PINO DE 5 GAVETA CON ESPEJO",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5462",
+    "description": "GAV. PIRAMIDE DE 5 GAVETAS",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3943",
+    "description": "GAV. PLASTICO 4 GAVETAS INFANTIL",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3941",
+    "description": "GAV. PLASTICO 4 NIVELES MARRON",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "1341",
+    "description": "GAV. PLASTICO DE 3 GAVETAS GRANDE",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5406",
+    "description": "GAV. PLASTICO DE 5 GAVETAS MARRON",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5293",
+    "description": "GAV. SUPERIOR 5 GAVETAS OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5262",
+    "description": "JGO DE HAB. ALANA 60 OREGON C/GAV. LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4787",
+    "description": "JGO DE HAB. ALANA 60 OREGON S/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5057",
+    "description": "JGO DE HAB. ALANA KING CAOBA            LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5263",
+    "description": "JGO DE HAB. ALANA KING OREGON C/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5060",
+    "description": "JGO DE HAB. ALANA KING OREGON S/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4181",
+    "description": "JGO DE HAB. ISABELLA 60 EN PINO         DAYNA COMERCIAL",
+    "brand": "Dayna Comercial",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5304",
+    "description": "JGO DE HAB. MILAN 60 QUEEN              LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "3447",
+    "description": "JGO DE MUEBLE TAPIZADO EN TELA GRIS",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "2276",
+    "description": "LAV. DAEWOO 13KG SEMI-AUT BLANCA DW-261AS",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "DW-261AS"
+  },
+  {
+    "sku": "5520",
+    "description": "LAVADORA DAIWA DWWA18S1 18KG SEMI",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "DWWA18S1"
+  },
+  {
+    "sku": "5511",
+    "description": "LAVADORA DAIWA DWWM13S1 13KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "13KG"
+  },
+  {
+    "sku": "4894",
+    "description": "LAVADORA DISCOVERY HOME 13 KG SEMI",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4747",
+    "description": "LAVADORA DISCOVERY HOME 7 KG SEMI FHDHLW7S",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "FHDHLW7S"
+  },
+  {
+    "sku": "4920",
+    "description": "LAVADORA DISCOVERY HOME AUT 12 KG DHDHFLA12S",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "DHDHFLA12S"
+  },
+  {
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "WT14DSBP"
+  },
+  {
+    "sku": "3065",
+    "description": "LAVADORA MIDEA 11 KG AUT MA500W110/W",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": "MA500W110"
+  },
+  {
+    "sku": "3409",
+    "description": "LAVADORA MIDEA 13KG SEMI",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": "13KG"
+  },
+  {
+    "sku": "1993",
+    "description": "LAVADORA NEDOCA 14KG SEMI",
+    "brand": "Nedoca",
+    "category": "Lavadoras",
+    "additional_info": "14KG"
+  },
+  {
+    "sku": "3991",
+    "description": "LAVADORA NEDOCA DE 13 KG SEMI NW-130S",
+    "brand": "Nedoca",
+    "category": "Lavadoras",
+    "additional_info": "NW-130S"
+  },
+  {
+    "sku": "2420",
+    "description": "LAVADORA SAMSUNG 15 KG INVERTER WA15T5260BW",
+    "brand": "Samsung",
+    "category": "Lavadoras",
+    "additional_info": "WA15T5260BW"
+  },
+  {
+    "sku": "5524",
+    "description": "LAVADORA SAMSUNG 19 KG WA19T6260BW",
+    "brand": "Samsung",
+    "category": "Lavadoras",
+    "additional_info": "WA19T6260BW"
+  },
+  {
+    "sku": "1362",
+    "description": "LAVADORA SUPER MATIC 12.5KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "5KG"
+  },
+  {
+    "sku": "3838",
+    "description": "LAVADORA WHIRLPOOL 18 KG AUT 8MWTW1823WJM",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW1823WJM"
+  },
+  {
+    "sku": "4381",
+    "description": "LAVADORA WHIRLPOOL 20 KG GRIS 8MWTW2024MJM",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2024MJM"
+  },
+  {
+    "sku": "2269",
+    "description": "LAVADORA WHIRLPOOL 21KG AUT BLANCA 8MWTW2124",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2124"
+  },
+  {
+    "sku": "2381",
+    "description": "LAVADORA WHIRLPOOL 22 KG BLANCA 8MWTW2224",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2224"
+  },
+  {
+    "sku": "5539",
+    "description": "LICUADORA DAIWA DWBLLT45",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": "DWBLLT45"
+  },
+  {
+    "sku": "3254",
+    "description": "LICUADORA HAMILTON BEACH 58148",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3971",
+    "description": "LICUADORA OSTER 3 VEL. BLST3A-C2T",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLST3A-C2T"
+  },
+  {
+    "sku": "3647",
+    "description": "LICUADORA OSTER KALIMAN 2 V BLST4126",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLST4126"
+  },
+  {
+    "sku": "3529",
+    "description": "LICUADORA OSTER MILENIUN BLANCA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2854",
+    "description": "LICUADORA OSTER PRO REVERSIBLE BRLY07",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BRLY07"
+  },
+  {
+    "sku": "3528",
+    "description": "LICUADORA OSTER PULVERIX 8VEL. BLSTMP-W00",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLSTMP-W00"
+  },
+  {
+    "sku": "4132",
+    "description": "LICUADORA OSTER REVERSIBLE ROJA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4756",
+    "description": "LICUADORA OSTER XPERT SERIES ROJA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1978",
+    "description": "LICUADORA T-FAL ROJA",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4452",
+    "description": "MESA DE DOMINO IND. DANIEL DAYNA COMERCIAL 2.00",
+    "brand": "Dayna Comercial",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5059",
+    "description": "MESA DE NOCHE ALANA CAOBA LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5058",
+    "description": "MESA DE NOCHE ALANA OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3069",
+    "description": "MESITA DE NOCHE DE 2 GAV PINO AMERICANO",
+    "brand": "American",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4679",
+    "description": "MICROONDA DAIWA DWMWO7W 0.7 BLANCO",
+    "brand": "Daiwa",
+    "category": "Microondas",
+    "additional_info": "DWMWO7W"
+  },
+  {
+    "sku": "4680",
+    "description": "MICROONDA DAIWA DWMWO7W 0.7 NEGRO",
+    "brand": "Daiwa",
+    "category": "Microondas",
+    "additional_info": "DWMWO7W"
+  },
+  {
+    "sku": "4927",
+    "description": "MICROONDA DISCOVERY 0.7 BLANCO",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4928",
+    "description": "MICROONDA DISCOVERY 0.7 NEGRO DHDHMO07B",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": "DHDHMO07B"
+  },
+  {
+    "sku": "3970",
+    "description": "MICROONDA FRIGIDAIRE 0.7 NEGRO UMVF073MBW",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": "UMVF073MBW"
+  },
+  {
+    "sku": "3979",
+    "description": "MICROONDA FRIGIDAIRE 1.6 NEGRO",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4556",
+    "description": "MICROONDA GRS 0.7 BLANCO",
+    "brand": "GRS",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3280",
+    "description": "MICROONDA NEDOCA 0.7 NEGRO",
+    "brand": "Nedoca",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3351",
+    "description": "MICROONDA PANASONIC 0.7 BLANCO NN-SB34HM",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": "NN-SB34HM"
+  },
+  {
+    "sku": "1675",
+    "description": "MICROONDA WHIRLPOOL 0.7 SILVER WM1807D",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": "WM1807D"
+  },
+  {
+    "sku": "5308",
+    "description": "NEVERA CETRON 11P GRIS RCU200GACD0",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": "RCU200GACD0"
+  },
+  {
+    "sku": "5309",
+    "description": "NEVERA CETRON 13P GRIS RCU360GAEI0",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": "RCU360GAEI0"
+  },
+  {
+    "sku": "5516",
+    "description": "NEVERA DAIWA DWRF11DIS 11 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF11DIS"
+  },
+  {
+    "sku": "5522",
+    "description": "NEVERA DAIWA DWRF12DIS 12 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF12DIS"
+  },
+  {
+    "sku": "5529",
+    "description": "NEVERA DAIWA DWRF13DIS 13 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF13DIS"
+  },
+  {
+    "sku": "4748",
+    "description": "NEVERA DISCOVERY HOME 11 PIES RDHDCHA11S",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": "RDHDCHA11S"
+  },
+  {
+    "sku": "4754",
+    "description": "NEVERA DISCOVERY HOME 13 PIES SILVER FHDHCHA13S",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": "FHDHCHA13S"
+  },
+  {
+    "sku": "3839",
+    "description": "NEVERA FRIGIDAIRE 10P SILVER FRTS10K3HQS",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "FRTS10K3HQS"
+  },
+  {
+    "sku": "3676",
+    "description": "NEVERA FRIGIDAIRE 12P SILVER FRTS12K3HQS",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "FRTS12K3HQS"
+  },
+  {
+    "sku": "4580",
+    "description": "NEVERA MIDEA 13 PIES SILVER MDRT385MTE46",
+    "brand": "Midea",
+    "category": "Neveras",
+    "additional_info": "MDRT385MTE46"
+  },
+  {
+    "sku": "5500",
+    "description": "NEVERA MIDEA 14P SILVER MDRB380MGE50",
+    "brand": "Midea",
+    "category": "Neveras",
+    "additional_info": "MDRB380MGE50"
+  },
+  {
+    "sku": "3445",
+    "description": "NEVERA NEDOCA 10 PIES SILVER 1292",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2307",
+    "description": "NEVERA NEDOCA 12P GRIS",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": "12P"
+  },
+  {
+    "sku": "3326",
+    "description": "NEVERA SAMSUNG 11P RT29A5000S8",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT29A5000S8"
+  },
+  {
+    "sku": "4136",
+    "description": "NEVERA SAMSUNG 14 P DISPENSADOR RT38A5710S8",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT38A5710S8"
+  },
+  {
+    "sku": "2419",
+    "description": "NEVERA SAMSUNG 16P SILVER RT44A6610S9",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT44A6610S9"
+  },
+  {
+    "sku": "2382",
+    "description": "NEVERA WHIRLPOOL 11P GRIS WT1133M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1133M"
+  },
+  {
+    "sku": "2383",
+    "description": "NEVERA WHIRLPOOL 13P SILVER WT1333M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1333M"
+  },
+  {
+    "sku": "3401",
+    "description": "NEVERA WHIRLPOOL 14P SILVER WT1433M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1433M"
+  },
+  {
+    "sku": "2850",
+    "description": "NEVERA WINIA 11 PIES DWR-3000G",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "DWR-3000G"
+  },
+  {
+    "sku": "3060",
+    "description": "NEVERA WINIA 13 PIES DISPENSADOR DFR-36510G",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "DFR-36510G"
+  },
+  {
+    "sku": "5351",
+    "description": "PARLANTE AIWA AWS600BT",
+    "brand": "AIWA",
+    "category": "Bocinas",
+    "additional_info": "AWS600BT"
+  },
+  {
+    "sku": "2853",
+    "description": "PLANCHA BLACK & DECKER IR-1820",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": "IR-1820"
+  },
+  {
+    "sku": "205",
+    "description": "PLANCHA BLACK DECKER VAPOR",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3524",
+    "description": "PLANCHA OSTER 5801",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4607",
+    "description": "PLANCHA OSTER GCSTBS4951L",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4951L"
+  },
+  {
+    "sku": "4605",
+    "description": "PLANCHA OSTER GCSTBS4951R",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4951R"
+  },
+  {
+    "sku": "4606",
+    "description": "PLANCHA OSTER GCSTBS4953R",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4953R"
+  },
+  {
+    "sku": "3526",
+    "description": "PLANCHA OSTER ROJA 5802",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5220",
+    "description": "PLASTICO DE MESA RECTANGULAR",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5269",
+    "description": "RACK DE TV 14/55 02-443 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5005",
+    "description": "RACK DE TV 32/55 02-446 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3831",
+    "description": "RACK DE TV 32-55 JD-SP-400",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "JD-SP-400"
+  },
+  {
+    "sku": "5258",
+    "description": "RACK DE TV 32-65 02-230 FIJO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3286",
+    "description": "RACK DE TV 32-65 TIPO BRAZO HDL-117-B2",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "HDL-117-B2"
+  },
+  {
+    "sku": "5267",
+    "description": "RACK DE TV 37/70 02-460 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5268",
+    "description": "RACK DE TV 37/80 02-860 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3830",
+    "description": "RACK DE TV 60-100 FM-03",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "FM-03"
+  },
+  {
+    "sku": "1393",
+    "description": "REPIZA DE CRISTAL 10X24",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X24"
+  },
+  {
+    "sku": "1394",
+    "description": "REPIZA DE CRISTAL DE 10X32",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X32"
+  },
+  {
+    "sku": "1395",
+    "description": "REPIZA DE CRISTAL DE 10X36",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X36"
+  },
+  {
+    "sku": "1392",
+    "description": "REPIZA DE CRISTAL DE 6X24",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "6X24"
+  },
+  {
+    "sku": "4443",
+    "description": "SAN ADRES 100% ALGODON COLORES DAYNA COMERCIAL 5.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4444",
+    "description": "SAN ADRES 100% ALGODON GRIS DAYNA COMERCIAL 3.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4441",
+    "description": "SAN ADRES 100% ALGODON ROJO DAYNA COMERCIAL 1.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5433",
+    "description": "SET DE BOCINA KTS-1556",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": "KTS-1556"
+  },
+  {
+    "sku": "5302",
+    "description": "SET DE CALDERO 13/30 CLASICO 12PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "12PZ"
+  },
+  {
+    "sku": "5303",
+    "description": "SET DE CALDERO 18/28 FUNDIDO 7PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "7PZ"
+  },
+  {
+    "sku": "5301",
+    "description": "SET DE CALDERO 20/30 FUNDIDO 7PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "7PZ"
+  },
+  {
+    "sku": "5092",
+    "description": "SET DE MESA 4 SILLAS REDONDA CINCO C",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3505",
+    "description": "SILLA DE HIERRO APILABLE ROJA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5054",
+    "description": "SILLA MILAN CAOBA LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5055",
+    "description": "SILLA MILAN OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3507",
+    "description": "SILLA PLASTICA ELEGANCE BLANCA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3506",
+    "description": "SILLA PLASTICA ELEGANCE MARRON",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3509",
+    "description": "SILLA PLASTICA INFANTIL AMARILLA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3508",
+    "description": "SILLA PLASTICA INFANTIL AZUL",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3511",
+    "description": "SILLA PLASTICA INFANTIL ROJA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3510",
+    "description": "SILLA PLASTICA INFANTIL VERDE",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1416",
+    "description": "SILLA PLAYERA PLEGABLE",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  }
+]

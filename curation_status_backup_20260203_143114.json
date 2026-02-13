@@ -1,0 +1,2280 @@
+{
+  "1-968": {
+    "filename": "1-968_ABANICO DAIWA LY-W96 PARED 18 DAIWA LY-W96.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 77.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 100,
+      "aspect_ratio": 80,
+      "file_size": 80,
+      "total": 77.0
+    },
+    "detailed_metrics": {
+      "width": 1038,
+      "height": 2015,
+      "total_pixels": 2091570,
+      "sharpness_laplacian": 5296.73,
+      "white_background_ratio": 0.091,
+      "mean_brightness": 137.37,
+      "contrast_std": 68.68,
+      "aspect_ratio": 1.94,
+      "file_size_bytes": 868727,
+      "file_size_kb": 848.37
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIWA ABANICO",
+      "brand": "AIWA",
+      "model": "ABANICO",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894896.228129,
+    "retry_count": 0
+  },
+  "1506": {
+    "filename": "1506_AIRE INV MIDEA MSAFB-12CRDN8-NQOW MIDEA MSAFB-12CRDN8-NQOW Aire.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 89.25/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 85,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 89.25
+    },
+    "detailed_metrics": {
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "sharpness_laplacian": 716.9,
+      "white_background_ratio": 0.701,
+      "mean_brightness": 201.88,
+      "contrast_std": 79.63,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 175522,
+      "file_size_kb": 171.41
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIRE 12CRDN8",
+      "brand": "AIRE",
+      "model": "12CRDN8",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894896.332897,
+    "retry_count": 0
+  },
+  "2034": {
+    "filename": "2034_BOCINA AMP 6000W USB BB-6432 BB-6432.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 80.25/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 85,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 80.25
+    },
+    "detailed_metrics": {
+      "width": 640,
+      "height": 480,
+      "total_pixels": 307200,
+      "sharpness_laplacian": 646.25,
+      "white_background_ratio": 0.664,
+      "mean_brightness": 197.15,
+      "contrast_std": 85.41,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 151887,
+      "file_size_kb": 148.33
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: BOCINA BOCINA",
+      "brand": "BOCINA",
+      "model": "BOCINA",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894896.407444,
+    "retry_count": 0
+  },
+  "2111": {
+    "filename": "2111_ESTUFA CETRON 20 4_H EC2044DBFIM TOPAZ CETRON EC2044DBFIM.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 85.5/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 70,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 85.5
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 342.97,
+      "white_background_ratio": 0.618,
+      "mean_brightness": 187.27,
+      "contrast_std": 90.6,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 217891,
+      "file_size_kb": 212.78
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: CETRON EC2044DBFIM",
+      "brand": "CETRON",
+      "model": "EC2044DBFIM",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894896.5231023,
+    "retry_count": 0
+  },
+  "2223": {
+    "filename": "2223_ABANICO DE PARED 18 45W FKK FKK 45W.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 100.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 100.0
+    },
+    "detailed_metrics": {
+      "width": 1500,
+      "height": 1500,
+      "total_pixels": 2250000,
+      "sharpness_laplacian": 908.61,
+      "white_background_ratio": 0.854,
+      "mean_brightness": 234.12,
+      "contrast_std": 50.08,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 189000,
+      "file_size_kb": 184.57
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: ABANICO ABANICO",
+      "brand": "ABANICO",
+      "model": "ABANICO",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894896.739714,
+    "retry_count": 0
+  },
+  "2340": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'LG' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770142966.9949746,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'LG' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 2
+  },
+  "2369": {
+    "filename": "2369_ESTUFA 30 LWFR3400D SATINADA WHIRLPOOL WHIRLPOOL LWFR3400D.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 83.5/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 50,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 83.5
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 768,
+      "total_pixels": 589824,
+      "sharpness_laplacian": 81.24,
+      "white_background_ratio": 0.721,
+      "mean_brightness": 209.78,
+      "contrast_std": 68.82,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 93647,
+      "file_size_kb": 91.45
+    },
+    "timestamp": 1769894906.227898,
+    "retry_count": 0
+  },
+  "2942": {
+    "filename": "2942_ABANICO DAIWA WF-W18 PARED DAIWA WF-W18.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 88.25/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 85,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 88.25
+    },
+    "detailed_metrics": {
+      "width": 600,
+      "height": 600,
+      "total_pixels": 360000,
+      "sharpness_laplacian": 476.92,
+      "white_background_ratio": 0.861,
+      "mean_brightness": 233.71,
+      "contrast_std": 50.02,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 201440,
+      "file_size_kb": 196.72
+    },
+    "timestamp": 1769894906.2496054,
+    "retry_count": 0
+  },
+  "3148": {
+    "filename": "3148_ABANICO DAIWA WF-W16M PARED DE 16 DAIWA WF-W16M.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 87.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 60,
+      "brightness": 60,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 87.0
+    },
+    "detailed_metrics": {
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "sharpness_laplacian": 1013.72,
+      "white_background_ratio": 0.423,
+      "mean_brightness": 145.26,
+      "contrast_std": 83.66,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 682693,
+      "file_size_kb": 666.69
+    },
+    "timestamp": 1769894906.3215349,
+    "retry_count": 0
+  },
+  "3171": {
+    "filename": "3171_ABANICO PREMIER PARED DE 16 PREMIER.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 100.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 100.0
+    },
+    "detailed_metrics": {
+      "width": 1600,
+      "height": 1200,
+      "total_pixels": 1920000,
+      "sharpness_laplacian": 1646.86,
+      "white_background_ratio": 0.795,
+      "mean_brightness": 219.92,
+      "contrast_std": 64.17,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 112444,
+      "file_size_kb": 109.81
+    },
+    "timestamp": 1769894906.411179,
+    "retry_count": 0
+  },
+  "3323": {
+    "filename": "3323_ESTUFA PREMIER 3_H PM-16-03 PREMIER PM-16-03.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 85.25/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 85,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 85.25
+    },
+    "detailed_metrics": {
+      "width": 600,
+      "height": 600,
+      "total_pixels": 360000,
+      "sharpness_laplacian": 269.03,
+      "white_background_ratio": 0.848,
+      "mean_brightness": 233.6,
+      "contrast_std": 42.29,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 41517,
+      "file_size_kb": 40.54
+    },
+    "timestamp": 1769894922.0516362,
+    "retry_count": 0
+  },
+  "3515": {
+    "filename": "3515_ABANICO PREMIER PARED DE 18 PREMIER.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 100.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 100.0
+    },
+    "detailed_metrics": {
+      "width": 1600,
+      "height": 1200,
+      "total_pixels": 1920000,
+      "sharpness_laplacian": 1646.86,
+      "white_background_ratio": 0.795,
+      "mean_brightness": 219.92,
+      "contrast_std": 64.17,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 112444,
+      "file_size_kb": 109.81
+    },
+    "timestamp": 1769894922.1428475,
+    "retry_count": 0
+  },
+  "3527": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769894983.6757448,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "ZA\n\nI\n\ni i\n\n\\\nwy\n",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "2941": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770143005.9738789,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "3040": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: Se esperaba 'PREMIER' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca.",
+    "timestamp": 1769894952.6724515,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: Se esperaba 'PREMIER' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 60
+    },
+    "retry_count": 1
+  },
+  "3544": {
+    "filename": "3544_ABANICO PARED DE 16 HOGALUX HOGALUX.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 84.25/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 85,
+      "background": 60,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 84.25
+    },
+    "detailed_metrics": {
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "sharpness_laplacian": 356.04,
+      "white_background_ratio": 0.486,
+      "mean_brightness": 181.52,
+      "contrast_std": 73.18,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 79287,
+      "file_size_kb": 77.43
+    },
+    "timestamp": 1769894922.19993,
+    "retry_count": 0
+  },
+  "3974": {
+    "filename": "3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 96.25/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 85,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 96.25
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 496.31,
+      "white_background_ratio": 0.836,
+      "mean_brightness": 228.13,
+      "contrast_std": 61.97,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 177696,
+      "file_size_kb": 173.53
+    },
+    "timestamp": 1769894922.2345455,
+    "retry_count": 0
+  },
+  "3989": {
+    "filename": "3989_ABANICO KDK N56YG TECHO 56 MARRON KDK N56YG.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 88.25/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 85,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 88.25
+    },
+    "detailed_metrics": {
+      "width": 960,
+      "height": 960,
+      "total_pixels": 921600,
+      "sharpness_laplacian": 215.64,
+      "white_background_ratio": 0.519,
+      "mean_brightness": 194.1,
+      "contrast_std": 62.94,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 63653,
+      "file_size_kb": 62.16
+    },
+    "timestamp": 1769894922.2939532,
+    "retry_count": 0
+  },
+  "4151": {
+    "filename": "4151_ESTUFA ELECTRICA 2_H PROTEGE PES-102 PROTEGE PES-102.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 84.25/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 85,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 84.25
+    },
+    "detailed_metrics": {
+      "width": 700,
+      "height": 700,
+      "total_pixels": 490000,
+      "sharpness_laplacian": 280.61,
+      "white_background_ratio": 0.598,
+      "mean_brightness": 184.18,
+      "contrast_std": 85.98,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 107694,
+      "file_size_kb": 105.17
+    },
+    "timestamp": 1769894922.3507855,
+    "retry_count": 0
+  },
+  "4208": {
+    "filename": "4208_ABANICO PEDESTAL 10 AP094 AP094.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 100.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 100.0
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 1676.1,
+      "white_background_ratio": 0.878,
+      "mean_brightness": 230.79,
+      "contrast_std": 65.25,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 57175,
+      "file_size_kb": 55.83
+    },
+    "timestamp": 1769894922.3878891,
+    "retry_count": 0
+  },
+  "4468": {
+    "filename": "4468_ABANICO GOLD PREMIUM 18 PEDESTAL 1807 GOLD PREMIUM 1807.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 70.0/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 40,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 70.0
+    },
+    "detailed_metrics": {
+      "width": 600,
+      "height": 600,
+      "total_pixels": 360000,
+      "sharpness_laplacian": 1992.61,
+      "white_background_ratio": 0.007,
+      "mean_brightness": 46.42,
+      "contrast_std": 52.67,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 159974,
+      "file_size_kb": 156.22
+    },
+    "timestamp": 1769894922.435487,
+    "retry_count": 0
+  },
+  "4552": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'GE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769894929.843396,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'GE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "}\n\nDODOO\n\n",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "4655": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'JEF' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770142977.1065042,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'JEF' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "4696": {
+    "filename": "4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 76.5/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 70,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 76.5
+    },
+    "detailed_metrics": {
+      "width": 640,
+      "height": 480,
+      "total_pixels": 307200,
+      "sharpness_laplacian": 351.9,
+      "white_background_ratio": 0.715,
+      "mean_brightness": 203.23,
+      "contrast_std": 85.66,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 98191,
+      "file_size_kb": 95.89
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: PREMIER PREMIER",
+      "brand": "PREMIER",
+      "model": "PREMIER",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894925.4889188,
+    "retry_count": 0
+  },
+  "4894": {
+    "filename": "4894_LAVADORA DISCOVERY HOME 13 KG SEMI DISCOVERY HOME 13 KG.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 83.0/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 83.0
+    },
+    "detailed_metrics": {
+      "width": 640,
+      "height": 480,
+      "total_pixels": 307200,
+      "sharpness_laplacian": 1080.14,
+      "white_background_ratio": 0.534,
+      "mean_brightness": 203.05,
+      "contrast_std": 61.72,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 24756,
+      "file_size_kb": 24.18
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: DISCOVERY DISCOVERY",
+      "brand": "DISCOVERY",
+      "model": "DISCOVERY",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894925.5520854,
+    "retry_count": 0
+  },
+  "4924": {
+    "filename": "4924_BEBEDERO DISCOVERY HOME BDHH-BO1363B DISCOVERY HOME BDHH-BO1363B.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 85.5/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 70,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 85.5
+    },
+    "detailed_metrics": {
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "sharpness_laplacian": 363.76,
+      "white_background_ratio": 0.761,
+      "mean_brightness": 203.52,
+      "contrast_std": 94.27,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 61929,
+      "file_size_kb": 60.48
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: DISCOVERY DISCOVERY",
+      "brand": "DISCOVERY",
+      "model": "DISCOVERY",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894925.671309,
+    "retry_count": 0
+  },
+  "4950": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'PREMIER' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769894931.4275358,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'PREMIER' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "5206": {
+    "filename": "5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 91.25/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 85,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 91.25
+    },
+    "detailed_metrics": {
+      "width": 1500,
+      "height": 1500,
+      "total_pixels": 2250000,
+      "sharpness_laplacian": 217.99,
+      "white_background_ratio": 0.641,
+      "mean_brightness": 184.98,
+      "contrast_std": 94.56,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 522486,
+      "file_size_kb": 510.24
+    },
+    "timestamp": 1769895084.5586455,
+    "retry_count": 1
+  },
+  "5219": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: Se esperaba 'BBQ' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca.",
+    "timestamp": 1769894959.565262,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: Se esperaba 'BBQ' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 60
+    },
+    "retry_count": 1
+  },
+  "5386": {
+    "filename": "5386_ESTUFA PREMIER CON HORNO 24 PR17-26 PREMIER PR17-26.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 83.5/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 50,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 83.5
+    },
+    "detailed_metrics": {
+      "width": 1600,
+      "height": 1200,
+      "total_pixels": 1920000,
+      "sharpness_laplacian": 245.62,
+      "white_background_ratio": 0.769,
+      "mean_brightness": 227.16,
+      "contrast_std": 60.19,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 430735,
+      "file_size_kb": 420.64
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: PREMIER PREMIER",
+      "brand": "PREMIER",
+      "model": "PREMIER",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894952.2852714,
+    "retry_count": 0
+  },
+  "5510": {
+    "filename": "5510_AIRE ACONDICIONADO DAIWA DWAC24INVS2 DAIWA DWAC24INVS2 Aire.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 78.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 80,
+      "composition": 20,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 78.0
+    },
+    "detailed_metrics": {
+      "width": 1426,
+      "height": 1426,
+      "total_pixels": 2033476,
+      "sharpness_laplacian": 1037.71,
+      "white_background_ratio": 0.794,
+      "mean_brightness": 228.56,
+      "contrast_std": 49.68,
+      "product_occupancy_ratio": 0.013,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 730545,
+      "file_size_kb": 713.42
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [],
+      "brand_detected": true,
+      "multiple_objects": false,
+      "text_found": "aA\n\nJapan Technology\n\nAhorre en tarifas eléctricas\n\nEn comparaci6n con la tecnologia inverter tradicional, aiwa\nInverter Cooling Ultra logra un funcionamiento eficiente del\naire acondicionado Inverter y reduce el consumo de energia\na través del control de ultra-baja frecuencia, el algoritmo de\ncontr",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIWA ACONDICIONADO",
+      "brand": "AIWA",
+      "model": "ACONDICIONADO",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1770143203.6029966,
+    "retry_count": 0
+  },
+  "5519": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769894946.2875166,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "ww\n\nSDAWA\n",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "2943": {
+    "filename": "2943_ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 77.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 100,
+      "aspect_ratio": 80,
+      "file_size": 80,
+      "total": 77.0
+    },
+    "detailed_metrics": {
+      "width": 1038,
+      "height": 2015,
+      "total_pixels": 2091570,
+      "sharpness_laplacian": 5296.73,
+      "white_background_ratio": 0.091,
+      "mean_brightness": 137.37,
+      "contrast_std": 68.68,
+      "aspect_ratio": 1.94,
+      "file_size_bytes": 868727,
+      "file_size_kb": 848.37
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIWA PEDESTAL",
+      "brand": "AIWA",
+      "model": "PEDESTAL",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894946.5872211,
+    "retry_count": 0
+  },
+  "3041": {
+    "filename": "3041_ESTUFA PREMIER DE 20 FULL PREMIER FULL.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 84.0/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 84.0
+    },
+    "detailed_metrics": {
+      "width": 640,
+      "height": 480,
+      "total_pixels": 307200,
+      "sharpness_laplacian": 814.98,
+      "white_background_ratio": 0.718,
+      "mean_brightness": 200.71,
+      "contrast_std": 90.08,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 122258,
+      "file_size_kb": 119.39
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: PREMIER PREMIER",
+      "brand": "PREMIER",
+      "model": "PREMIER",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894946.6259952,
+    "retry_count": 0
+  },
+  "5006": {
+    "filename": "5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg",
+    "status": "WARNING",
+    "reason": "Quality Score: 71.5/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 50,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 71.5
+    },
+    "detailed_metrics": {
+      "width": 700,
+      "height": 700,
+      "total_pixels": 490000,
+      "sharpness_laplacian": 204.83,
+      "white_background_ratio": 0.639,
+      "mean_brightness": 192.26,
+      "contrast_std": 91.85,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 86126,
+      "file_size_kb": 84.11
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: FRIGIDAIRE FCRL3062AS",
+      "brand": "FRIGIDAIRE",
+      "model": "FCRL3062AS",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769894946.6796784,
+    "retry_count": 1
+  },
+  "5615": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: Se esperaba 'ABANICO' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca.",
+    "timestamp": 1769894979.5079916,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: Se esperaba 'ABANICO' pero no se encontró en la imagen. Esto puede indicar que es un producto de otra marca."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 60
+    },
+    "retry_count": 0
+  },
+  "464": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'TEKA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895037.0672576,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'TEKA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": " OOOW\n\n",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "4256": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'TOPE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895025.9439368,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'TOPE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 2
+  },
+  "174EXTRACTOR": {
+    "filename": "174EXTRACTOR_DE GRASA WHIRLPOOL 24 WHIRLPOOL GRASA 24.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 81.5/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 70,
+      "background": 60,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 81.5
+    },
+    "detailed_metrics": {
+      "width": 1080,
+      "height": 1080,
+      "total_pixels": 1166400,
+      "sharpness_laplacian": 456.0,
+      "white_background_ratio": 0.499,
+      "mean_brightness": 199.07,
+      "contrast_std": 58.92,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 122694,
+      "file_size_kb": 119.82
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: WHIRLPOOL WHIRLPOOL",
+      "brand": "WHIRLPOOL",
+      "model": "WHIRLPOOL",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895014.1841054,
+    "retry_count": 0
+  },
+  "2110": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'PREMIER' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895023.7745895,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'PREMIER' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "3757": {
+    "filename": "3757_FREEZER BEVERAGE COOLER DWF-135D DWF-135D.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 77.0/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 100,
+      "background": 60,
+      "brightness": 80,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 77.0
+    },
+    "detailed_metrics": {
+      "width": 608,
+      "height": 631,
+      "total_pixels": 383648,
+      "sharpness_laplacian": 938.91,
+      "white_background_ratio": 0.432,
+      "mean_brightness": 173.84,
+      "contrast_std": 81.85,
+      "aspect_ratio": 1.04,
+      "file_size_bytes": 32730,
+      "file_size_kb": 31.96
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: GE BEVERAGE",
+      "brand": "GE",
+      "model": "BEVERAGE",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895023.0056255,
+    "retry_count": 0
+  },
+  "4268": {
+    "filename": "4268_EXTRACTOR DE GRASA 24 BLANCO CETRON CETRON GRASA 24.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 90.0/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 80,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 90.0
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "sharpness_laplacian": 1534.72,
+      "white_background_ratio": 0.605,
+      "mean_brightness": 174.07,
+      "contrast_std": 96.67,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 132188,
+      "file_size_kb": 129.09
+    },
+    "timestamp": 1769895084.1328542,
+    "retry_count": 1
+  },
+  "4752": {
+    "filename": "4752_EXTRACTOR DE GRASA DISCOVERY 30 FHDHO30B DISCOVERY HOME FHDHO30B.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 88.5/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 70,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 88.5
+    },
+    "detailed_metrics": {
+      "width": 1362,
+      "height": 1124,
+      "total_pixels": 1530888,
+      "sharpness_laplacian": 184.48,
+      "white_background_ratio": 0.673,
+      "mean_brightness": 187.65,
+      "contrast_std": 95.54,
+      "aspect_ratio": 1.21,
+      "file_size_bytes": 320312,
+      "file_size_kb": 312.8
+    },
+    "timestamp": 1769895084.4581106,
+    "retry_count": 1
+  },
+  "4226": {
+    "filename": "4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "status": "WARNING",
+    "reason": "Quality Score: 71.5/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 50,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 71.5
+    },
+    "detailed_metrics": {
+      "width": 700,
+      "height": 700,
+      "total_pixels": 490000,
+      "sharpness_laplacian": 213.49,
+      "white_background_ratio": 0.781,
+      "mean_brightness": 222.72,
+      "contrast_std": 64.07,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 53749,
+      "file_size_kb": 52.49
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: CETRON EXTRACTOR",
+      "brand": "CETRON",
+      "model": "EXTRACTOR",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895091.7672265,
+    "retry_count": 3
+  },
+  "4413": {
+    "filename": "4413_FREEZER DAIWA DWFFCHWH 2207 DAIWA DWFFCHWH 2207.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 74.0/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 74.0
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "sharpness_laplacian": 1015.11,
+      "white_background_ratio": 0.035,
+      "mean_brightness": 128.75,
+      "contrast_std": 42.27,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 91604,
+      "file_size_kb": 89.46
+    },
+    "timestamp": 1769895084.267032,
+    "retry_count": 1
+  },
+  "5514": {
+    "filename": "5514_ESTUFA DAIWA DE 30 DWGRS23CI30SS DAIWA DWGRS23CI30SS.jpg",
+    "status": "WARNING",
+    "reason": "Quality Score: 70.5/100",
+    "metrics": {
+      "resolution": 90,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 40,
+      "contrast": 100,
+      "composition": 50,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 70.5
+    },
+    "detailed_metrics": {
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "sharpness_laplacian": 850.29,
+      "white_background_ratio": 0.176,
+      "mean_brightness": 101.63,
+      "contrast_std": 97.47,
+      "product_occupancy_ratio": 0.566,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 400816,
+      "file_size_kb": 391.42
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Marca detectada con 75% similitud: 'DAWA' ≈ 'AIWA'",
+        "Pocas coincidencias de texto (0%) - verificar que sea el producto correcto"
+      ],
+      "brand_detected": true,
+      "multiple_objects": false,
+      "text_found": "DAWA\n\n",
+      "confidence": 95
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIWA DWGRS23CI30SS",
+      "brand": "AIWA",
+      "model": "DWGRS23CI30SS",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895087.1176834,
+    "retry_count": 2
+  },
+  "5515": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895088.748575,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "5517": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895090.4097493,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "4403": {
+    "filename": "4403_EXTRACTOR DE GRASA 30 BLANCO CETRON CETRON GRASA 30.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 75.0/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 20,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 75.0
+    },
+    "detailed_metrics": {
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "sharpness_laplacian": 39.46,
+      "white_background_ratio": 0.729,
+      "mean_brightness": 218.81,
+      "contrast_std": 62.85,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 35287,
+      "file_size_kb": 34.46
+    },
+    "timestamp": 1769895084.1902733,
+    "retry_count": 0
+  },
+  "4412": {
+    "filename": "4412_FREEZER DAIWA DWFFCHWH2205 DAIWA DWFFCHWH2205.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 74.0/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 100,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 74.0
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "sharpness_laplacian": 1015.11,
+      "white_background_ratio": 0.035,
+      "mean_brightness": 128.75,
+      "contrast_std": 42.27,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 91604,
+      "file_size_kb": 89.46
+    },
+    "timestamp": 1769895084.2293665,
+    "retry_count": 0
+  },
+  "4416": {
+    "filename": "4416_FREEZER DAIWA DWFFCHWH2214 DAIWA DWFFCHWH2214.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 70.25/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 85,
+      "background": 20,
+      "brightness": 40,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 70.25
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "sharpness_laplacian": 250.93,
+      "white_background_ratio": 0.189,
+      "mean_brightness": 118.42,
+      "contrast_std": 74.48,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 102415,
+      "file_size_kb": 100.01
+    },
+    "timestamp": 1769895084.328189,
+    "retry_count": 0
+  },
+  "4554": {
+    "filename": "4554_FREEZER GRS 11 PIES CHEST 306F GRS CHEST 306F.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 88.0/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 100,
+      "background": 40,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 88.0
+    },
+    "detailed_metrics": {
+      "width": 1024,
+      "height": 1024,
+      "total_pixels": 1048576,
+      "sharpness_laplacian": 695.65,
+      "white_background_ratio": 0.338,
+      "mean_brightness": 180.45,
+      "contrast_std": 60.38,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 89292,
+      "file_size_kb": 87.2
+    },
+    "timestamp": 1769895084.365405,
+    "retry_count": 0
+  },
+  "2855": {
+    "filename": "2855_FREEZER INDURAMA VERT. 9 P. NO FROST INDURAMA 9 P. NO FROST.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 77.5/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 70,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 40,
+      "total": 77.5
+    },
+    "detailed_metrics": {
+      "width": 700,
+      "height": 700,
+      "total_pixels": 490000,
+      "sharpness_laplacian": 162.39,
+      "white_background_ratio": 0.653,
+      "mean_brightness": 203.3,
+      "contrast_std": 73.7,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 11578,
+      "file_size_kb": 11.31
+    },
+    "timestamp": 1769895131.0028663,
+    "retry_count": 0
+  },
+  "5509": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895086.0011263,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "ww\n\nSDAWA\n",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "3144": {
+    "filename": "3144_FREEZER NEDOCA EC-25 DE 9 PIES NEDOCA EC-25.jpg",
+    "status": "ERROR",
+    "reason": "Verification failed: [WinError 2] The system cannot find the file specified: 'C:\\\\Users\\\\jeven\\\\Downloads\\\\automatizacion\\\\automatizacion\\\\banco_imagenes\\\\3144_FREEZER NEDOCA EC-25 DE 9 PIES NEDOCA EC-25.jpg'",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 20,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 0,
+      "total": 55.0
+    },
+    "detailed_metrics": {},
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: FREEZER FREEZER",
+      "brand": "FREEZER",
+      "model": "FREEZER",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895091.6693573,
+    "retry_count": 0
+  },
+  "4890": {
+    "filename": "4890_FREEZER DISCOVERY HOME 5 PIES FCDHCHA5F DISCOVERY HOME FCDHCHA5F.jpg",
+    "status": "WARNING",
+    "reason": "Quality Score: 62.5/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 50,
+      "background": 20,
+      "brightness": 60,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 62.5
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 176.51,
+      "white_background_ratio": 0.058,
+      "mean_brightness": 125.03,
+      "contrast_std": 48.76,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 152045,
+      "file_size_kb": 148.48
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: DISCOVERY FCDHCHA5F",
+      "brand": "DISCOVERY",
+      "model": "FCDHCHA5F",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895094.3158147,
+    "retry_count": 1
+  },
+  "5427": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'FRIGIDAIRE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895115.9838865,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'FRIGIDAIRE' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 3
+  },
+  "5528": {
+    "filename": "5528_FREEZER DAIWA DWFFCHWH2218 DAIWA DWFFCHWH2218.jpg",
+    "status": "REJECTED",
+    "reason": "Quality Score: 57.5/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 50,
+      "background": 20,
+      "brightness": 40,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 57.5
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 1024,
+      "total_pixels": 786432,
+      "sharpness_laplacian": 250.93,
+      "white_background_ratio": 0.079,
+      "mean_brightness": 118.42,
+      "contrast_std": 74.48,
+      "aspect_ratio": 1.33,
+      "file_size_bytes": 102415,
+      "file_size_kb": 100.01
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: AIWA DWFFCHWH2218",
+      "brand": "AIWA",
+      "model": "DWFFCHWH2218",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895097.698648,
+    "retry_count": 1
+  },
+  "5617": {
+    "filename": "5617_ABANICO DE PARED 18 WF-1803P WF-1803P.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 92.0/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 92.0
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 1602.95,
+      "white_background_ratio": 0.54,
+      "mean_brightness": 188.36,
+      "contrast_std": 83.51,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 901472,
+      "file_size_kb": 880.34
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: ABANICO ABANICO",
+      "brand": "ABANICO",
+      "model": "ABANICO",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895101.5239782,
+    "retry_count": 0
+  },
+  "4749": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'DISCOVERY' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1769895113.9910684,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'DISCOVERY' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 1
+  },
+  "4753": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'DISCOVERY' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770142944.2980475,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'DISCOVERY' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "5422": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'NEDOCA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770142854.4056473,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'NEDOCA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 0
+  },
+  "5618": {
+    "filename": "5618_ABANICO DE PEDESTAL 18 HWFS-1801 HWFS-1801.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 95.0/100",
+    "metrics": {
+      "resolution": 80,
+      "sharpness": 100,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 95.0
+    },
+    "detailed_metrics": {
+      "width": 768,
+      "height": 768,
+      "total_pixels": 589824,
+      "sharpness_laplacian": 1749.8,
+      "white_background_ratio": 0.876,
+      "mean_brightness": 233.76,
+      "contrast_std": 56.45,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 48077,
+      "file_size_kb": 46.95
+    },
+    "timestamp": 1769895120.857451,
+    "retry_count": 0
+  },
+  "5520": {
+    "filename": "5520_LAVADORA DAIWA DWWA18S1 18KG SEMI DAIWA DWWA18S1.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 82.0/100",
+    "metrics": {
+      "resolution": 40,
+      "sharpness": 100,
+      "background": 80,
+      "brightness": 80,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 82.0
+    },
+    "detailed_metrics": {
+      "width": 512,
+      "height": 512,
+      "total_pixels": 262144,
+      "sharpness_laplacian": 877.88,
+      "white_background_ratio": 0.576,
+      "mean_brightness": 161.91,
+      "contrast_std": 104.3,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 118472,
+      "file_size_kb": 115.7
+    },
+    "timestamp": 1769895120.8286166,
+    "retry_count": 0
+  },
+  "2276": {
+    "filename": "2276_LAV. DAEWOO 13KG SEMI-AUT BLANCA DW-261AS DW-261AS.jpg",
+    "status": "EXCELLENT",
+    "reason": "Quality Score: 90.5/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 70,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 90.5
+    },
+    "detailed_metrics": {
+      "width": 1500,
+      "height": 1500,
+      "total_pixels": 2250000,
+      "sharpness_laplacian": 140.38,
+      "white_background_ratio": 0.901,
+      "mean_brightness": 235.27,
+      "contrast_std": 46.67,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 59212,
+      "file_size_kb": 57.82
+    },
+    "timestamp": 1769895136.115665,
+    "retry_count": 0
+  },
+  "5511": {
+    "filename": "",
+    "status": "REJECTED",
+    "reason": "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR.",
+    "timestamp": 1770142860.578072,
+    "image_validation": {
+      "is_valid": false,
+      "reasons": [
+        "⚠️ MARCA NO DETECTADA: La marca 'AIWA' es OBLIGATORIA y no es visible en la imagen. REGLA CRÍTICA 3 y 6: Marca no visible o incorrecta -> RECHAZAR."
+      ],
+      "warnings": [],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 0
+    },
+    "retry_count": 3
+  },
+  "4747": {
+    "filename": "4747_LAVADORA DISCOVERY HOME 7 KG SEMI FHDHLW7S DISCOVERY HOME FHDHLW7S.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 81.25/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 85,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 80,
+      "aspect_ratio": 80,
+      "file_size": 40,
+      "total": 81.25
+    },
+    "detailed_metrics": {
+      "width": 750,
+      "height": 480,
+      "total_pixels": 360000,
+      "sharpness_laplacian": 336.8,
+      "white_background_ratio": 0.8,
+      "mean_brightness": 230.68,
+      "contrast_std": 49.35,
+      "aspect_ratio": 1.56,
+      "file_size_bytes": 19084,
+      "file_size_kb": 18.64
+    },
+    "timestamp": 1769895151.3607051,
+    "retry_count": 0
+  },
+  "4920": {
+    "filename": "4920_LAVADORA DISCOVERY HOME AUT 12 KG DHDHFLA12S DISCOVERY HOME DHDHFLA12S.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 79.5/100",
+    "metrics": {
+      "resolution": 85,
+      "sharpness": 50,
+      "background": 80,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 79.5
+    },
+    "detailed_metrics": {
+      "width": 1000,
+      "height": 1000,
+      "total_pixels": 1000000,
+      "sharpness_laplacian": 157.2,
+      "white_background_ratio": 0.624,
+      "mean_brightness": 199.91,
+      "contrast_std": 71.11,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 946915,
+      "file_size_kb": 924.72
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: DISCOVERY DHDHFLA12S",
+      "brand": "DISCOVERY",
+      "model": "DHDHFLA12S",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895145.9288428,
+    "retry_count": 0
+  },
+  "3450": {
+    "filename": "3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 77.5/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 50,
+      "background": 60,
+      "brightness": 80,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 77.5
+    },
+    "detailed_metrics": {
+      "width": 2048,
+      "height": 2048,
+      "total_pixels": 4194304,
+      "sharpness_laplacian": 52.73,
+      "white_background_ratio": 0.5,
+      "mean_brightness": 160.06,
+      "contrast_std": 96.84,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 271033,
+      "file_size_kb": 264.68
+    },
+    "timestamp": 1769895151.338851,
+    "retry_count": 0
+  },
+  "3065": {
+    "filename": "3065_LAVADORA MIDEA 11 KG AUT MA500W110_W MIDEA MA500W110_W.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 72.25/100",
+    "metrics": {
+      "resolution": 100,
+      "sharpness": 85,
+      "background": 20,
+      "brightness": 40,
+      "contrast": 80,
+      "aspect_ratio": 100,
+      "file_size": 100,
+      "total": 72.25
+    },
+    "detailed_metrics": {
+      "width": 1200,
+      "height": 1200,
+      "total_pixels": 1440000,
+      "sharpness_laplacian": 409.75,
+      "white_background_ratio": 0.017,
+      "mean_brightness": 78.82,
+      "contrast_std": 45.13,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 147004,
+      "file_size_kb": 143.56
+    },
+    "timestamp": 1769895156.5361328,
+    "retry_count": 0
+  },
+  "3409": {
+    "filename": "3409_LAVADORA MIDEA 13KG SEMI MIDEA 13KG SEMI.jpg",
+    "status": "OK",
+    "reason": "Quality Score: 78.5/100",
+    "metrics": {
+      "resolution": 60,
+      "sharpness": 50,
+      "background": 100,
+      "brightness": 100,
+      "contrast": 100,
+      "aspect_ratio": 100,
+      "file_size": 80,
+      "total": 78.5
+    },
+    "detailed_metrics": {
+      "width": 800,
+      "height": 800,
+      "total_pixels": 640000,
+      "sharpness_laplacian": 260.6,
+      "white_background_ratio": 0.883,
+      "mean_brightness": 227.85,
+      "contrast_std": 54.36,
+      "aspect_ratio": 1.0,
+      "file_size_bytes": 27097,
+      "file_size_kb": 26.46
+    },
+    "image_validation": {
+      "is_valid": true,
+      "reasons": [],
+      "warnings": [
+        "Error en OCR: tesseract is not installed or it's not in your PATH. See README file for more information.",
+        "Error verificando texto: tesseract is not installed or it's not in your PATH. See README file for more information."
+      ],
+      "brand_detected": false,
+      "multiple_objects": false,
+      "text_found": "",
+      "confidence": 100
+    },
+    "product_validation": {
+      "is_valid": true,
+      "reason": "Producto válido: LAVADORA LAVADORA",
+      "brand": "LAVADORA",
+      "model": "LAVADORA",
+      "confidence": 100,
+      "should_skip": false
+    },
+    "timestamp": 1769895179.3735294,
+    "retry_count": 0
+  }
+}

@@ -1,0 +1,5826 @@
+[
+  {
+    "sku": "4237",
+    "description": "ABANICO AMERICAN DE PARED AW-18",
+    "brand": "American",
+    "category": "Abanicos",
+    "additional_info": "AW-18"
+  },
+  {
+    "sku": "2232",
+    "description": "ABANICO COOL MASTER DW-301 PEDESTAL 25 5200 CFM",
+    "brand": "COOL MASTER",
+    "category": "Abanicos",
+    "additional_info": "DW-301"
+  },
+  {
+    "sku": "5148",
+    "description": "ABANICO DAIWA DWCFDEC2101WH HELIO 52 C/LAMP",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "DWCFDEC2101WH"
+  },
+  {
+    "sku": "5521",
+    "description": "ABANICO DAIWA DWCFDEC2103BR HELIO 52",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "DWCFDEC2103BR"
+  },
+  {
+    "sku": "2943",
+    "description": "ABANICO DAIWA LY-1880 PEDESTAL 1-968 ABANICO DAIWA LY-W96 PARED 18",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "LY-1880"
+  },
+  {
+    "sku": "3527",
+    "description": "ABANICO DAIWA WF-S18 PEDESTAL",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "WF-S18"
+  },
+  {
+    "sku": "3148",
+    "description": "ABANICO DAIWA WF-W16M PARED DE 16",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "WF-W16M"
+  },
+  {
+    "sku": "2942",
+    "description": "ABANICO DAIWA WF-W18 PARED",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": "WF-W18"
+  },
+  {
+    "sku": "5617",
+    "description": "ABANICO DE PARED 18 WF-1803P",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "WF-1803P"
+  },
+  {
+    "sku": "5616",
+    "description": "ABANICO DE PARED 16 HWF-1603",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "HWF-1603"
+  },
+  {
+    "sku": "2223",
+    "description": "ABANICO DE PARED 18 45W FKK",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "45W"
+  },
+  {
+    "sku": "3285",
+    "description": "ABANICO DE PARED UNIVERSAL US-2006",
+    "brand": "Universal",
+    "category": "Abanicos",
+    "additional_info": "US-2006"
+  },
+  {
+    "sku": "4243",
+    "description": "ABANICO DE PEDESTAL 16 FKK -22",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5615",
+    "description": "ABANICO DE PEDESTAL 16 HFS1659",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "HFS1659"
+  },
+  {
+    "sku": "5618",
+    "description": "ABANICO DE PEDESTAL 18 HWFS-1801",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "HWFS-1801"
+  },
+  {
+    "sku": "4469",
+    "description": "ABANICO FIRSO DE PEDESTAL INDUTRIAL 2503",
+    "brand": "Firso",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4466",
+    "description": "ABANICO GOLD PREMIUM 18 PARED GPAB-1806W",
+    "brand": "Gold Premium",
+    "category": "Abanicos",
+    "additional_info": "GPAB-1806W"
+  },
+  {
+    "sku": "4468",
+    "description": "ABANICO GOLD PREMIUM 18 PEDESTAL 1807",
+    "brand": "Gold Premium",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3989",
+    "description": "ABANICO KDK N56YG TECHO 56 MARRON",
+    "brand": "KDK",
+    "category": "Abanicos",
+    "additional_info": "N56YG"
+  },
+  {
+    "sku": "5152",
+    "description": "ABANICO KDK TECHO M56LG BLANCO",
+    "brand": "LG",
+    "category": "Abanicos",
+    "additional_info": "M56LG"
+  },
+  {
+    "sku": "827",
+    "description": "ABANICO NUVET DE TECHO",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3544",
+    "description": "ABANICO PARED DE 16 HOGALUX",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4208",
+    "description": "ABANICO PEDESTAL 10 AP094",
+    "brand": "NAN",
+    "category": "Abanicos",
+    "additional_info": "AP094"
+  },
+  {
+    "sku": "3171",
+    "description": "ABANICO PREMIER PARED DE 16",
+    "brand": "Premier",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3515",
+    "description": "ABANICO PREMIER PARED DE 18",
+    "brand": "Premier",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "826",
+    "description": "ABANICO UNIVERSAL DE TECHO GRIS",
+    "brand": "Universal",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4762",
+    "description": "AIRE ACOND. CETRON INV 12 BTU MCI12CDBWCC32M1",
+    "brand": "Cetron",
+    "category": "Aire acondicionados",
+    "additional_info": "MCI12CDBWCC32M1"
+  },
+  {
+    "sku": "4750",
+    "description": "AIRE ACOND. NEDOCA INV. AAN-18KVDN2",
+    "brand": "Nedoca",
+    "category": "Aire acondicionados",
+    "additional_info": "AAN-18KVDN2"
+  },
+  {
+    "sku": "5519",
+    "description": "AIRE ACONDICIONADO DAIWA DWAC12INVS2",
+    "brand": "Daiwa",
+    "category": "Aire acondicionados",
+    "additional_info": "DWAC12INVS2"
+  },
+  {
+    "sku": "5509",
+    "description": "AIRE ACONDICIONADO DAIWA DWAC18INVS2",
+    "brand": "Daiwa",
+    "category": "Aire acondicionados",
+    "additional_info": "DWAC18INVS2"
+  },
+  {
+    "sku": "5510",
+    "description": "AIRE ACONDICIONADO DAIWA DWAC24INVS2",
+    "brand": "Daiwa",
+    "category": "Aire acondicionados",
+    "additional_info": "DWAC24INVS2"
+  },
+  {
+    "sku": "4655",
+    "description": "AIRE ACONDICIONADO JEF 12000BTU INV HI-FI",
+    "brand": "Jef",
+    "category": "Aire acondicionados",
+    "additional_info": "12000BTU"
+  },
+  {
+    "sku": "4950",
+    "description": "AIRE ACONDICIONADO PREMIER 18000 BTU IVT PR2103",
+    "brand": "Premier",
+    "category": "Aire acondicionados",
+    "additional_info": "PR2103"
+  },
+  {
+    "sku": "1506",
+    "description": "AIRE INV MIDEA MSAFB-12CRDN8-NQOW",
+    "brand": "Midea",
+    "category": "",
+    "additional_info": "MSAFB-12CRDN8-NQOW"
+  },
+  {
+    "sku": "821",
+    "description": "ALFOMBRA DE HILO PEQUE�A",
+    "brand": "NAN",
+    "category": "Alfombras",
+    "additional_info": ""
+  },
+  {
+    "sku": "311",
+    "description": "ALFOMBRA FLASH 32238810",
+    "brand": "NAN",
+    "category": "Alfombras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2397",
+    "description": "ALFOMBRA SATIN SHAGGY 69001030 1 200X290CM",
+    "brand": "NAN",
+    "category": "Alfombras",
+    "additional_info": "200X290CM"
+  },
+  {
+    "sku": "4539",
+    "description": "APOSENTO JEREMIA DE 60 BRICKTOWN HOLDING1.00",
+    "brand": "Bricktown Holding",
+    "category": "",
+    "additional_info": "HOLDING1"
+  },
+  {
+    "sku": "2941",
+    "description": "ASPA DE ABANICO DAIWA 18 4 HOJAS",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "1351",
+    "description": "BASE LOCAL 54 LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Bases",
+    "additional_info": ""
+  },
+  {
+    "sku": "841",
+    "description": "BASE LOCAL DE 39 LA NAC.",
+    "brand": "La Nacional",
+    "category": "Bases",
+    "additional_info": ""
+  },
+  {
+    "sku": "2105",
+    "description": "BASE LOCAL DE 60 STER P/T SERTA",
+    "brand": "Serta",
+    "category": "Bases",
+    "additional_info": ""
+  },
+  {
+    "sku": "157",
+    "description": "BASE LOCAL DE LA NACIONAL 60",
+    "brand": "La Nacional",
+    "category": "Bases",
+    "additional_info": ""
+  },
+  {
+    "sku": "1003",
+    "description": "BASE LOCAL NAC. 39X80",
+    "brand": "La Nacional",
+    "category": "Bases",
+    "additional_info": "39X80"
+  },
+  {
+    "sku": "5219",
+    "description": "BBQ FAMILY DE CARBON PORTATIL 14 CINCO C",
+    "brand": "NAN",
+    "category": "BBQ",
+    "additional_info": ""
+  },
+  {
+    "sku": "90",
+    "description": "BEBEDERO DAIWA 1189",
+    "brand": "Daiwa",
+    "category": "Bebederos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4923",
+    "description": "BEBEDERO DISCOVERY HOME BDHH-B01821S",
+    "brand": "DISCOVERY HOME",
+    "category": "Bebederos",
+    "additional_info": "BDHH-B01821S"
+  },
+  {
+    "sku": "4924",
+    "description": "BEBEDERO DISCOVERY HOME BDHH-BO1363B",
+    "brand": "DISCOVERY HOME",
+    "category": "Bebederos",
+    "additional_info": "BDHH-BO1363B"
+  },
+  {
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T",
+    "brand": "Gold Premium",
+    "category": "Bebederos",
+    "additional_info": "GPWC216T"
+  },
+  {
+    "sku": "2034",
+    "description": "BOCINA AMP 6000W USB BB-6432",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": "BB-6432"
+  },
+  {
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": "CLIP3"
+  },
+  {
+    "sku": "5011",
+    "description": "BUTACA BISTRO BENIGNO ZAPATERO 1.00",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2665",
+    "description": "BUTACA GABRIELA",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT",
+    "brand": "NAN",
+    "category": "Cafeteras",
+    "additional_info": "49465R"
+  },
+  {
+    "sku": "92",
+    "description": "CAFETERA WEST BEND 42 TAZA",
+    "brand": "NAN",
+    "category": "Cafeteras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3919",
+    "description": "CAMA CAMILA DE 60 BRICKTOUM HOLDING 1.00",
+    "brand": "Bricktown Holding",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4742",
+    "description": "CAMAROTE EN METAL TWIN/ FULL ES-DB029-B JAC RUBIO IMPORT",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "ES-DB029-B"
+  },
+  {
+    "sku": "5221",
+    "description": "CAMAROTE TWIN TWIN CR4137E.002-M RTR DISTRIBUCIONES 3.00",
+    "brand": "RTR",
+    "category": "Camas",
+    "additional_info": "CR4137E"
+  },
+  {
+    "sku": "5437",
+    "description": "CAMAROTE TWIN TWIN ES-DB010",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "ES-DB010"
+  },
+  {
+    "sku": "4273",
+    "description": "CAMAROTE TWIN-FULL SILVER/ NEGRO GARANTEC",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1747",
+    "description": "CAMAROTE TWIN-TWIN NEGRO IND. GARANTEC",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4274",
+    "description": "CAMAROTE TWIN-TWIN SILVER GARANTEC",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1785",
+    "description": "CANDELABRO GD-3139 RTR",
+    "brand": "RTR",
+    "category": "",
+    "additional_info": "GD-3139"
+  },
+  {
+    "sku": "3406",
+    "description": "CILINDRO 12LB FORTIGAS",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "12LB"
+  },
+  {
+    "sku": "2239",
+    "description": "CILINDRO DE GAS DE 12LBS SUPER",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "12LBS"
+  },
+  {
+    "sku": "2238",
+    "description": "CILINDRO DE GAS DE 25LBS SUPER",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "25LBS"
+  },
+  {
+    "sku": "5096",
+    "description": "CILINDRO FAMILY 20 LB CINCO C",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5445",
+    "description": "CILINDRO FAMILY 25 LB",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5505",
+    "description": "CILINDRO PEGASO GLP-12-LBS",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "GLP-12-LBS"
+  },
+  {
+    "sku": "5506",
+    "description": "CILINDRO PEGASO GLP-25-LBS",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "GLP-25-LBS"
+  },
+  {
+    "sku": "5508",
+    "description": "CILINDRO PEGASO GLP-25-LBS FIBRA",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "GLP-25-LBS"
+  },
+  {
+    "sku": "5507",
+    "description": "CILINDRO PEGASO GLP-50-LBS",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "GLP-50-LBS"
+  },
+  {
+    "sku": "5614",
+    "description": "CILINDRO PEGASO GLP-50-LBS FIBRA",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "GLP-50-LBS"
+  },
+  {
+    "sku": "4388",
+    "description": "CILINDRO PEGASO GLP-7LBS HERCO INTERNACIONAL",
+    "brand": "La Nacional",
+    "category": "Cilindros",
+    "additional_info": "GLP-7LBS"
+  },
+  {
+    "sku": "4743",
+    "description": "COLCHON CONFORT 1/C DE 60 BRICKTOWN HOLDING1.00",
+    "brand": "Bricktown Holding",
+    "category": "Colchones",
+    "additional_info": "HOLDING1"
+  },
+  {
+    "sku": "4495",
+    "description": "COLCHON DUAL CONFORT 78X80 P/T DE LA NAC.",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "78X80"
+  },
+  {
+    "sku": "5453",
+    "description": "COLCHON HOME BEACH DE 39 1/C",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4153",
+    "description": "COLCHON NAC EURO PILLOW P/T E/T 60X74",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "3786",
+    "description": "COLCHON NAC ROYAL 39X74 US",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "39X74"
+  },
+  {
+    "sku": "4630",
+    "description": "COLCHON NAC. DUAL CONFORT P/T 60X80",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "3087",
+    "description": "COLCHON NAC. SO�ADOR E/T N/F 39X74",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "39X74"
+  },
+  {
+    "sku": "3088",
+    "description": "COLCHON NAC. SO�ADOR E/T N/F 54X74",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "54X74"
+  },
+  {
+    "sku": "3089",
+    "description": "COLCHON NAC. SO�ADOR E/T N/F 60X74",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "1288",
+    "description": "COLCHON NACIONAL SUPER P/T 78X80",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "78X80"
+  },
+  {
+    "sku": "4726",
+    "description": "COLCHON P/T DE 39 US",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4392",
+    "description": "COLCHON SUPER EXCLUSIVO 39 1/CARA COLCHONERIA ALEXIS4.00",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": "ALEXIS4"
+  },
+  {
+    "sku": "4395",
+    "description": "COLCHON SUPER EXCLUSIVO 39 2/C COLCHONERIA ALEXIS",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4393",
+    "description": "COLCHON SUPER EXCLUSIVO 54 COCHONERIA ALEXIS 4.00",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4247",
+    "description": "COLCHON SUPERPEDICO P/T 60X80 2/C LA NAC.",
+    "brand": "La Nacional",
+    "category": "Colchones",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "4598",
+    "description": "COLCHONETA 30 X 70 X 3 COLCHONERIA ALEXIS",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4599",
+    "description": "COLCHONETA 30 X 70 X 4 COLCHONERIA ALEXIS",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4081",
+    "description": "COLCHONETA TIPO GUARDIA COLCHONERIA ALEXIS1.00",
+    "brand": "NAN",
+    "category": "Colchones",
+    "additional_info": "ALEXIS1"
+  },
+  {
+    "sku": "1668",
+    "description": "COMEDOR DE 6/S BENZAYA IND. MADEBEL",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3140",
+    "description": "CUADRO DE HIERRO T/F Q/R KBC 38G-1990-G",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "38G-1990-G"
+  },
+  {
+    "sku": "882",
+    "description": "CUADRO DECORATIVO",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "294",
+    "description": "DVD PLAYER WESTINGHOUSE",
+    "brand": "NAN",
+    "category": "DVD",
+    "additional_info": ""
+  },
+  {
+    "sku": "4456",
+    "description": "ESPALDAR CONTEMPORANEO DAYNA COMERCIAL 1.00",
+    "brand": "Dayna Comercial",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "3586",
+    "description": "ESPALDAR DOMINO IND. DANIEL",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "4729",
+    "description": "ESPALDAR EN 39 CS TODO METAL",
+    "brand": "",
+    "category": "NAN",
+    "additional_info": "S.R.L.1.00"
+  },
+  {
+    "sku": "5463",
+    "description": "ESPALDAR PIRAMIDE DE 39",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "451",
+    "description": "ESPEJO 2007 RATTAN DOM.",
+    "brand": "NAN",
+    "category": "Espejos",
+    "additional_info": ""
+  },
+  {
+    "sku": "819",
+    "description": "ESTANTE PEQUE�O TIPO LIBRERO IND BASAN",
+    "brand": "NAN",
+    "category": "Estantes",
+    "additional_info": ""
+  },
+  {
+    "sku": "2369",
+    "description": "ESTUFA 30 LWFR3400D SATINADA WHIRLPOOL",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": "LWFR3400D"
+  },
+  {
+    "sku": "2111",
+    "description": "ESTUFA CETRON 20 4/H EC2044DBFIM TOPAZ",
+    "brand": "Cetron",
+    "category": "Estufas",
+    "additional_info": "EC2044DBFIM"
+  },
+  {
+    "sku": "5527",
+    "description": "ESTUFA DAIWA DE 20 DWGR23CI20SS",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": "DWGR23CI20SS"
+  },
+  {
+    "sku": "5512",
+    "description": "ESTUFA DAIWA DE 24 DWGRS23CI24BK",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": "DWGRS23CI24BK"
+  },
+  {
+    "sku": "5513",
+    "description": "ESTUFA DAIWA DE 24 DWGRS23CI24SS",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": "DWGRS23CI24SS"
+  },
+  {
+    "sku": "5514",
+    "description": "ESTUFA DAIWA DE 30 DWGRS23CI30SS",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": "DWGRS23CI30SS"
+  },
+  {
+    "sku": "3803",
+    "description": "ESTUFA DANILUX 20 INOX DAN-20SS",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "DAN-20SS"
+  },
+  {
+    "sku": "5402",
+    "description": "ESTUFA DANILUX DE 20 DAN-500K3B",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "DAN-500K3B"
+  },
+  {
+    "sku": "1985",
+    "description": "ESTUFA DE 30 WHIRLPOOL LWFR3200D",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": "LWFR3200D"
+  },
+  {
+    "sku": "2891",
+    "description": "ESTUFA DE 4/H FKK B/N",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2221",
+    "description": "ESTUFA DE MESA HOTLINE 4/H",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2029",
+    "description": "ESTUFA DISCOVERY DE 20 EHDHCA20B-B",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": "EHDHCA20B-B"
+  },
+  {
+    "sku": "5140",
+    "description": "ESTUFA DRIJA TOPE TOSCANA 60 24 GAS",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4151",
+    "description": "ESTUFA ELECTRICA 2/H PROTEGE PES-102",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "PES-102"
+  },
+  {
+    "sku": "5006",
+    "description": "ESTUFA FRIGIDAIRE 30 FCRL3062AS",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "FCRL3062AS"
+  },
+  {
+    "sku": "4551",
+    "description": "ESTUFA GRS 20 4/H 20GE-B NEGRA LA NACIONAL",
+    "brand": "GRS",
+    "category": "Estufas",
+    "additional_info": "20GE-B"
+  },
+  {
+    "sku": "4552",
+    "description": "ESTUFA GRS 20 4/H 20GE-S SILVER LA NACIONAL",
+    "brand": "GRS",
+    "category": "Estufas",
+    "additional_info": "20GE-S"
+  },
+  {
+    "sku": "2340",
+    "description": "ESTUFA INDURAMA 20 PULG. CANELA",
+    "brand": "LG",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3323",
+    "description": "ESTUFA PREMIER 3/H PM-16-03",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": "PM-16-03"
+  },
+  {
+    "sku": "5386",
+    "description": "ESTUFA PREMIER CON HORNO 24 PR17-26 PLAZA FELIX IMPORT 1.00",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": "PR17-26"
+  },
+  {
+    "sku": "3040",
+    "description": "ESTUFA PREMIER DE 20 REFORZADA",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3041",
+    "description": "ESTUFA PREMIER DE 20 FULL",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3039",
+    "description": "ESTUFA PREMIER DE MESA 4/H",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4954",
+    "description": "ESTUFA PREMIUM DE 20 SILVER PRE17-25",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "PRE17-25"
+  },
+  {
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": "4QTR"
+  },
+  {
+    "sku": "4256",
+    "description": "ESTUFA TOPE DRIJA TOSCANA 76 30",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3720",
+    "description": "ESTUFA TURBINE 2001 DE MESA",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4268",
+    "description": "EXTRACTOR DE GRASA 24 BLANCO CETRON",
+    "brand": "Cetron",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4403",
+    "description": "EXTRACTOR DE GRASA 30 BLANCO CETRON",
+    "brand": "Cetron",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO",
+    "brand": "Cetron",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4752",
+    "description": "EXTRACTOR DE GRASA DISCOVERY 30 NEGRO FHDHO30B",
+    "brand": "DISCOVERY HOME",
+    "category": "Extractores",
+    "additional_info": "FHDHO30B"
+  },
+  {
+    "sku": "174",
+    "description": "EXTRACTOR DE GRASA WHIRLPOOL 24",
+    "brand": "Whirlpool",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "2110",
+    "description": "EXTRACTOR PREMIER 24 NEGRO",
+    "brand": "Premier",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3757",
+    "description": "FREEZER BEVERAGE COOLER DWF-135D",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": "DWF-135D"
+  },
+  {
+    "sku": "5515",
+    "description": "FREEZER DAIWA DWFFCHWH 2209 9 2",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "5517",
+    "description": "FREEZER DAIWA DWFFCHWH 2225 25",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4413",
+    "description": "FREEZER DAIWA DWFFCHWH 2207 7 1",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4412",
+    "description": "FREEZER DAIWA DWFFCHWH2205 5",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2205"
+  },
+  {
+    "sku": "4416",
+    "description": "FREEZER DAIWA DWFFCHWH2214 1",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2214"
+  },
+  {
+    "sku": "5528",
+    "description": "FREEZER DAIWA DWFFCHWH2218 18 3",
+    "brand": "Daiwa",
+    "category": "Freezers",
+    "additional_info": "DWFFCHWH2218"
+  },
+  {
+    "sku": "4890",
+    "description": "FREEZER DISCOVERY HOME 5 PIES FCDHCHA5F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FCDHCHA5F"
+  },
+  {
+    "sku": "4749",
+    "description": "FREEZER DISCOVERY INV 15 PIES FDHDCHA15F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FDHDCHA15F"
+  },
+  {
+    "sku": "4753",
+    "description": "FREEZER DISCOVERY INV 7 PIES FDHDCHA7F",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": "FDHDCHA7F"
+  },
+  {
+    "sku": "5427",
+    "description": "FREEZER FRIGIDAIRE 15 PIES FFFC15M4TW",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": "FFFC15M4TW"
+  },
+  {
+    "sku": "4554",
+    "description": "FREEZER GRS 11 PIES CHEST 306F",
+    "brand": "GRS",
+    "category": "Freezers",
+    "additional_info": "306F"
+  },
+  {
+    "sku": "2855",
+    "description": "FREEZER INDURAMA VERT. 9 P. NO FROST C/B",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "3144",
+    "description": "FREEZER NEDOCA EC-25 DE 9PIES",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": "9PIES"
+  },
+  {
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": "EC450G"
+  },
+  {
+    "sku": "3217",
+    "description": "GAV. 4 GAVETA PINO AMERICANO",
+    "brand": "American",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4768",
+    "description": "GAV. ALANA 5 GAV. CAOBA               LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4390",
+    "description": "GAV. DE 4 GAV. PRECIOSA P/BLANCA IND. R.A",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3833",
+    "description": "GAV. DE 5 GAV EN PINO TRATADO IND. JIREH",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "1494",
+    "description": "GAV. DE 5 GAVETA EN PINO (IND.J Y M)",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4731",
+    "description": "GAV. DE 5 GAVETA GRANDE CS TODO METAL",
+    "brand": "",
+    "category": "NAN",
+    "additional_info": "S.R.L.1.00"
+  },
+  {
+    "sku": "4454",
+    "description": "GAV. DE 5 GAVETAS EN PINO DAYNA COMERCIAL 3.00",
+    "brand": "Dayna Comercial",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4185",
+    "description": "GAV. DE 5 GAVETAS EN PINO C/ESPEJO DANYA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5543",
+    "description": "GAV. DE 6 GAVETAS EN MDF BLANCA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2275",
+    "description": "GAV. EN PINO DE 3 GAVETA",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2329",
+    "description": "GAV. EN PINO DE 5 GAVETA CON ESPEJO",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5462",
+    "description": "GAV. PIRAMIDE DE 5 GAVETAS",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3943",
+    "description": "GAV. PLASTICO 4 GAVETAS INFANTIL",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3941",
+    "description": "GAV. PLASTICO 4 NIVELES MARRON",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "1341",
+    "description": "GAV. PLASTICO DE 3 GAVETAS GRANDE",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5406",
+    "description": "GAV. PLASTICO DE 5 GAVETAS MARRON",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5293",
+    "description": "GAV. SUPERIOR 5 GAVETAS OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5262",
+    "description": "JGO DE HAB. ALANA 60 OREGON C/GAV. LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4787",
+    "description": "JGO DE HAB. ALANA 60 OREGON S/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5057",
+    "description": "JGO DE HAB. ALANA KING CAOBA            LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5263",
+    "description": "JGO DE HAB. ALANA KING OREGON C/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5060",
+    "description": "JGO DE HAB. ALANA KING OREGON S/GAV LA NACIONAL 1.00",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "4181",
+    "description": "JGO DE HAB. ISABELLA 60 EN PINO         DAYNA COMERCIAL",
+    "brand": "Dayna Comercial",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "5304",
+    "description": "JGO DE HAB. MILAN 60 QUEEN              LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Habitaciones",
+    "additional_info": ""
+  },
+  {
+    "sku": "3447",
+    "description": "JGO DE MUEBLE TAPIZADO EN TELA GRIS",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "2276",
+    "description": "LAV. DAEWOO 13KG SEMI-AUT BLANCA DW-261AS",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "DW-261AS"
+  },
+  {
+    "sku": "5520",
+    "description": "LAVADORA DAIWA DWWA18S1 18KG SEMI",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "DWWA18S1"
+  },
+  {
+    "sku": "5511",
+    "description": "LAVADORA DAIWA DWWM13S1 13KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "13KG"
+  },
+  {
+    "sku": "4894",
+    "description": "LAVADORA DISCOVERY HOME 13 KG SEMI",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4747",
+    "description": "LAVADORA DISCOVERY HOME 7 KG SEMI FHDHLW7S",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "FHDHLW7S"
+  },
+  {
+    "sku": "4920",
+    "description": "LAVADORA DISCOVERY HOME AUT 12 KG DHDHFLA12S",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "DHDHFLA12S"
+  },
+  {
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "WT14DSBP"
+  },
+  {
+    "sku": "3065",
+    "description": "LAVADORA MIDEA 11 KG AUT MA500W110/W",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": "MA500W110"
+  },
+  {
+    "sku": "3409",
+    "description": "LAVADORA MIDEA 13KG SEMI",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": "13KG"
+  },
+  {
+    "sku": "1993",
+    "description": "LAVADORA NEDOCA 14KG SEMI",
+    "brand": "Nedoca",
+    "category": "Lavadoras",
+    "additional_info": "14KG"
+  },
+  {
+    "sku": "3991",
+    "description": "LAVADORA NEDOCA DE 13 KG SEMI NW-130S",
+    "brand": "Nedoca",
+    "category": "Lavadoras",
+    "additional_info": "NW-130S"
+  },
+  {
+    "sku": "2420",
+    "description": "LAVADORA SAMSUNG 15 KG INVERTER WA15T5260BW",
+    "brand": "Samsung",
+    "category": "Lavadoras",
+    "additional_info": "WA15T5260BW"
+  },
+  {
+    "sku": "5524",
+    "description": "LAVADORA SAMSUNG 19 KG WA19T6260BW",
+    "brand": "Samsung",
+    "category": "Lavadoras",
+    "additional_info": "WA19T6260BW"
+  },
+  {
+    "sku": "1362",
+    "description": "LAVADORA SUPER MATIC 12.5KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "5KG"
+  },
+  {
+    "sku": "3838",
+    "description": "LAVADORA WHIRLPOOL 18 KG AUT 8MWTW1823WJM",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW1823WJM"
+  },
+  {
+    "sku": "4381",
+    "description": "LAVADORA WHIRLPOOL 20 KG GRIS 8MWTW2024MJM",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2024MJM"
+  },
+  {
+    "sku": "2269",
+    "description": "LAVADORA WHIRLPOOL 21KG AUT BLANCA 8MWTW2124",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2124"
+  },
+  {
+    "sku": "2381",
+    "description": "LAVADORA WHIRLPOOL 22 KG BLANCA 8MWTW2224",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "8MWTW2224"
+  },
+  {
+    "sku": "5539",
+    "description": "LICUADORA DAIWA DWBLLT45",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": "DWBLLT45"
+  },
+  {
+    "sku": "3254",
+    "description": "LICUADORA HAMILTON BEACH 58148",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3971",
+    "description": "LICUADORA OSTER 3 VEL. BLST3A-C2T",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLST3A-C2T"
+  },
+  {
+    "sku": "3647",
+    "description": "LICUADORA OSTER KALIMAN 2 V BLST4126",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLST4126"
+  },
+  {
+    "sku": "3529",
+    "description": "LICUADORA OSTER MILENIUN BLANCA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2854",
+    "description": "LICUADORA OSTER PRO REVERSIBLE BRLY07",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BRLY07"
+  },
+  {
+    "sku": "3528",
+    "description": "LICUADORA OSTER PULVERIX 8VEL. BLSTMP-W00",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": "BLSTMP-W00"
+  },
+  {
+    "sku": "4132",
+    "description": "LICUADORA OSTER REVERSIBLE ROJA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4756",
+    "description": "LICUADORA OSTER XPERT SERIES ROJA",
+    "brand": "Oster",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1978",
+    "description": "LICUADORA T-FAL ROJA",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4452",
+    "description": "MESA DE DOMINO IND. DANIEL DAYNA COMERCIAL 2.00",
+    "brand": "Dayna Comercial",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5059",
+    "description": "MESA DE NOCHE ALANA CAOBA LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5058",
+    "description": "MESA DE NOCHE ALANA OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3069",
+    "description": "MESITA DE NOCHE DE 2 GAV PINO AMERICANO",
+    "brand": "American",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4679",
+    "description": "MICROONDA DAIWA DWMWO7W 0.7 BLANCO",
+    "brand": "Daiwa",
+    "category": "Microondas",
+    "additional_info": "DWMWO7W"
+  },
+  {
+    "sku": "4680",
+    "description": "MICROONDA DAIWA DWMWO7W 0.7 NEGRO",
+    "brand": "Daiwa",
+    "category": "Microondas",
+    "additional_info": "DWMWO7W"
+  },
+  {
+    "sku": "4927",
+    "description": "MICROONDA DISCOVERY 0.7 BLANCO",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4928",
+    "description": "MICROONDA DISCOVERY 0.7 NEGRO DHDHMO07B",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": "DHDHMO07B"
+  },
+  {
+    "sku": "3970",
+    "description": "MICROONDA FRIGIDAIRE 0.7 NEGRO UMVF073MBW",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": "UMVF073MBW"
+  },
+  {
+    "sku": "3979",
+    "description": "MICROONDA FRIGIDAIRE 1.6 NEGRO",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4556",
+    "description": "MICROONDA GRS 0.7 BLANCO",
+    "brand": "GRS",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3280",
+    "description": "MICROONDA NEDOCA 0.7 NEGRO",
+    "brand": "Nedoca",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3351",
+    "description": "MICROONDA PANASONIC 0.7 BLANCO NN-SB34HM",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": "NN-SB34HM"
+  },
+  {
+    "sku": "1675",
+    "description": "MICROONDA WHIRLPOOL 0.7 SILVER WM1807D",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": "WM1807D"
+  },
+  {
+    "sku": "5308",
+    "description": "NEVERA CETRON 11P GRIS RCU200GACD0",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": "RCU200GACD0"
+  },
+  {
+    "sku": "5309",
+    "description": "NEVERA CETRON 13P GRIS RCU360GAEI0",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": "RCU360GAEI0"
+  },
+  {
+    "sku": "5516",
+    "description": "NEVERA DAIWA DWRF11DIS 11 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF11DIS"
+  },
+  {
+    "sku": "5522",
+    "description": "NEVERA DAIWA DWRF12DIS 12 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF12DIS"
+  },
+  {
+    "sku": "5529",
+    "description": "NEVERA DAIWA DWRF13DIS 13 PIES",
+    "brand": "Daiwa",
+    "category": "Neveras",
+    "additional_info": "DWRF13DIS"
+  },
+  {
+    "sku": "4748",
+    "description": "NEVERA DISCOVERY HOME 11 PIES RDHDCHA11S",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": "RDHDCHA11S"
+  },
+  {
+    "sku": "4754",
+    "description": "NEVERA DISCOVERY HOME 13 PIES SILVER FHDHCHA13S",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": "FHDHCHA13S"
+  },
+  {
+    "sku": "3839",
+    "description": "NEVERA FRIGIDAIRE 10P SILVER FRTS10K3HQS",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "FRTS10K3HQS"
+  },
+  {
+    "sku": "3676",
+    "description": "NEVERA FRIGIDAIRE 12P SILVER FRTS12K3HQS",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "FRTS12K3HQS"
+  },
+  {
+    "sku": "4580",
+    "description": "NEVERA MIDEA 13 PIES SILVER MDRT385MTE46",
+    "brand": "Midea",
+    "category": "Neveras",
+    "additional_info": "MDRT385MTE46"
+  },
+  {
+    "sku": "5500",
+    "description": "NEVERA MIDEA 14P SILVER MDRB380MGE50",
+    "brand": "Midea",
+    "category": "Neveras",
+    "additional_info": "MDRB380MGE50"
+  },
+  {
+    "sku": "3445",
+    "description": "NEVERA NEDOCA 10 PIES SILVER 1292",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2307",
+    "description": "NEVERA NEDOCA 12P GRIS",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": "12P"
+  },
+  {
+    "sku": "3326",
+    "description": "NEVERA SAMSUNG 11P RT29A5000S8",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT29A5000S8"
+  },
+  {
+    "sku": "4136",
+    "description": "NEVERA SAMSUNG 14 P DISPENSADOR RT38A5710S8",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT38A5710S8"
+  },
+  {
+    "sku": "2419",
+    "description": "NEVERA SAMSUNG 16P SILVER RT44A6610S9",
+    "brand": "Samsung",
+    "category": "Neveras",
+    "additional_info": "RT44A6610S9"
+  },
+  {
+    "sku": "2382",
+    "description": "NEVERA WHIRLPOOL 11P GRIS WT1133M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1133M"
+  },
+  {
+    "sku": "2383",
+    "description": "NEVERA WHIRLPOOL 13P SILVER WT1333M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1333M"
+  },
+  {
+    "sku": "3401",
+    "description": "NEVERA WHIRLPOOL 14P SILVER WT1433M",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": "WT1433M"
+  },
+  {
+    "sku": "2850",
+    "description": "NEVERA WINIA 11 PIES DWR-3000G",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "DWR-3000G"
+  },
+  {
+    "sku": "3060",
+    "description": "NEVERA WINIA 13 PIES DISPENSADOR DFR-36510G",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": "DFR-36510G"
+  },
+  {
+    "sku": "5351",
+    "description": "PARLANTE AIWA AWS600BT",
+    "brand": "AIWA",
+    "category": "Bocinas",
+    "additional_info": "AWS600BT"
+  },
+  {
+    "sku": "2853",
+    "description": "PLANCHA BLACK & DECKER IR-1820",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": "IR-1820"
+  },
+  {
+    "sku": "205",
+    "description": "PLANCHA BLACK DECKER VAPOR",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3524",
+    "description": "PLANCHA OSTER 5801",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4607",
+    "description": "PLANCHA OSTER GCSTBS4951L",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4951L"
+  },
+  {
+    "sku": "4605",
+    "description": "PLANCHA OSTER GCSTBS4951R",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4951R"
+  },
+  {
+    "sku": "4606",
+    "description": "PLANCHA OSTER GCSTBS4953R",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": "GCSTBS4953R"
+  },
+  {
+    "sku": "3526",
+    "description": "PLANCHA OSTER ROJA 5802",
+    "brand": "Oster",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5220",
+    "description": "PLASTICO DE MESA RECTANGULAR",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5269",
+    "description": "RACK DE TV 14/55 02-443 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5005",
+    "description": "RACK DE TV 32/55 02-446 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3831",
+    "description": "RACK DE TV 32-55 JD-SP-400",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "JD-SP-400"
+  },
+  {
+    "sku": "5258",
+    "description": "RACK DE TV 32-65 02-230 FIJO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3286",
+    "description": "RACK DE TV 32-65 TIPO BRAZO HDL-117-B2",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "HDL-117-B2"
+  },
+  {
+    "sku": "5267",
+    "description": "RACK DE TV 37/70 02-460 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5268",
+    "description": "RACK DE TV 37/80 02-860 TIPO BRAZO",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3830",
+    "description": "RACK DE TV 60-100 FM-03",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "FM-03"
+  },
+  {
+    "sku": "1393",
+    "description": "REPIZA DE CRISTAL 10X24",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X24"
+  },
+  {
+    "sku": "1394",
+    "description": "REPIZA DE CRISTAL DE 10X32",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X32"
+  },
+  {
+    "sku": "1395",
+    "description": "REPIZA DE CRISTAL DE 10X36",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "10X36"
+  },
+  {
+    "sku": "1392",
+    "description": "REPIZA DE CRISTAL DE 6X24",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "6X24"
+  },
+  {
+    "sku": "4443",
+    "description": "SAN ADRES 100% ALGODON COLORES DAYNA COMERCIAL 5.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4444",
+    "description": "SAN ADRES 100% ALGODON GRIS DAYNA COMERCIAL 3.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4441",
+    "description": "SAN ADRES 100% ALGODON ROJO DAYNA COMERCIAL 1.00",
+    "brand": "LG",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5433",
+    "description": "SET DE BOCINA KTS-1556",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": "KTS-1556"
+  },
+  {
+    "sku": "5302",
+    "description": "SET DE CALDERO 13/30 CLASICO 12PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "12PZ"
+  },
+  {
+    "sku": "5303",
+    "description": "SET DE CALDERO 18/28 FUNDIDO 7PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "7PZ"
+  },
+  {
+    "sku": "5301",
+    "description": "SET DE CALDERO 20/30 FUNDIDO 7PZ",
+    "brand": "NAN",
+    "category": "Calderos",
+    "additional_info": "7PZ"
+  },
+  {
+    "sku": "5092",
+    "description": "SET DE MESA 4 SILLAS REDONDA CINCO C",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3505",
+    "description": "SILLA DE HIERRO APILABLE ROJA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5054",
+    "description": "SILLA MILAN CAOBA LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5055",
+    "description": "SILLA MILAN OREGON LA NACIONAL",
+    "brand": "La Nacional",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3507",
+    "description": "SILLA PLASTICA ELEGANCE BLANCA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3506",
+    "description": "SILLA PLASTICA ELEGANCE MARRON",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3509",
+    "description": "SILLA PLASTICA INFANTIL AMARILLA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3508",
+    "description": "SILLA PLASTICA INFANTIL AZUL",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3511",
+    "description": "SILLA PLASTICA INFANTIL ROJA",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3510",
+    "description": "SILLA PLASTICA INFANTIL VERDE",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1416",
+    "description": "SILLA PLAYERA PLEGABLE",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4926",
+    "description": "SMART TV DISCOVERY 43 VIDAA DHDH43VS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH43VS"
+  },
+  {
+    "sku": "4897",
+    "description": "SMART TV DISCOVERY HOME 32 VIDAA DHDH32VS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH32VS"
+  },
+  {
+    "sku": "4893",
+    "description": "SMART TV DISCOVERY HOME 50 4K DHDH50UVS",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "DHDH50UVS"
+  },
+  {
+    "sku": "4949",
+    "description": "SMART TV PREMIER 50 4K VIDAA 7965/7966",
+    "brand": "Premier",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1403",
+    "description": "SOMBRILLA DE PLAYA 80",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4540",
+    "description": "SOFA CAMA ESTUDIO AZUL BRICKTOWN HOLDING 1.00",
+    "brand": "Bricktown Holding",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "4541",
+    "description": "SOFA CAMA ESTUDIO GRIS BRICKTOWN HOLDING 1.00",
+    "brand": "Bricktown Holding",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5403",
+    "description": "TANQUE DE GAS DE 2.5 LB",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": ""
+  },
+  {
+    "sku": "2362",
+    "description": "TANQUE DE GAS DE 50LB PREMIUM",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "50LB"
+  },
+  {
+    "sku": "5205",
+    "description": "TANQUE DE GAS FAMILY 50LB CINCO C",
+    "brand": "NAN",
+    "category": "Cilindros",
+    "additional_info": "50LB"
+  },
+  {
+    "sku": "4503",
+    "description": "TELEVISOR AIWA 32 SMART ANDROID 11 AWS3200",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS3200"
+  },
+  {
+    "sku": "5250",
+    "description": "TELEVISOR AIWA 43 4K GOOGLE TV AWS4304",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS4304"
+  },
+  {
+    "sku": "5347",
+    "description": "TELEVISOR AIWA 50 4K GOOGLE TV AWS5004",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5004"
+  },
+  {
+    "sku": "5348",
+    "description": "TELEVISOR AIWA 55 4K GOOGLE TV AWS5504",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5504"
+  },
+  {
+    "sku": "5349",
+    "description": "TELEVISOR AIWA 58 4K GOOGLE TV AWS5804",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS5804"
+  },
+  {
+    "sku": "5350",
+    "description": "TELEVISOR AIWA 65 4K GOOGLE TV AWS6504",
+    "brand": "AIWA",
+    "category": "Televisores",
+    "additional_info": "AWS6504"
+  },
+  {
+    "sku": "5523",
+    "description": "TELEVISOR DAIWA 32 SMART VIDDA DWTV32D1",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTV32D1"
+  },
+  {
+    "sku": "5526",
+    "description": "TELEVISOR DAIWA DWTVF22 22",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTVF22"
+  },
+  {
+    "sku": "5518",
+    "description": "TELEVISOR DAIWA DWTVF23GLS65",
+    "brand": "Daiwa",
+    "category": "Televisores",
+    "additional_info": "DWTVF23GLS65"
+  },
+  {
+    "sku": "4312",
+    "description": "TELEVISOR DISCOVERY HOME SMART 32/P TDHASM-32",
+    "brand": "DISCOVERY HOME",
+    "category": "Televisores",
+    "additional_info": "TDHASM-32"
+  },
+  {
+    "sku": "5080",
+    "description": "2 Seater Accent Chair C23",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "C23"
+  },
+  {
+    "sku": "5149",
+    "description": "Abanico Daiwa Helios 52 Brushed",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5150",
+    "description": "Abanico Daiwa Techo 56 1-396 Abanico Daiwa Orbital 18",
+    "brand": "Daiwa",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4914",
+    "description": "Abanico Discovery Home 10",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4885",
+    "description": "Abanico Discovery Home de Piso 20",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4913",
+    "description": "Abanico Discovery Home Tipo Torre 1-1058 Abanico Firso de Pared 18 1-942 Abanico Firso de Pedestal Mod.18",
+    "brand": "DISCOVERY HOME",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4426",
+    "description": "Abanico Gold Premium 18 Pared 1-413 Abanico KDK Techo Blanco",
+    "brand": "Gold Premium",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5153",
+    "description": "Abanico KDK Techo Gris/Negro 1-1056 Abanico Universal de Pared 1-208 Abanico Universal Pared 16",
+    "brand": "KDK",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "2806",
+    "description": "Abanico Universal Pedestal 1-1781 Aire Acondicionado Cetron Inverter 18000 BTU",
+    "brand": "Universal",
+    "category": "Abanicos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5114",
+    "description": "Alfombra Redonda 60",
+    "brand": "NAN",
+    "category": "Alfombras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5107",
+    "description": "Almohada Christy S King Premium",
+    "brand": "Christy S",
+    "category": "Almohadas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5108",
+    "description": "Almohada Christy S Queen Premium",
+    "brand": "Christy S",
+    "category": "Almohadas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4870",
+    "description": "Aplique de Pared Plateado",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5079",
+    "description": "Arm Chair Beige C21",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "C21"
+  },
+  {
+    "sku": "4204",
+    "description": "Barbecue Char-Broil Gas 4Q Inox 1-1325 Base Local 60 1-841 Base Local 60X80",
+    "brand": "NAN",
+    "category": "BBQ",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "5222",
+    "description": "Base Local de 60 1-797 Bebedero Daiwa",
+    "brand": "Daiwa",
+    "category": "Bebederos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5503",
+    "description": "Bebedero Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Bebederos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4364",
+    "description": "Biuro BS-N2241",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "BS-N2241"
+  },
+  {
+    "sku": "4363",
+    "description": "Biuro BS-N2242",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "BS-N2242"
+  },
+  {
+    "sku": "5379",
+    "description": "Biuro Venus",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1367",
+    "description": "Bocina Amplificada 15",
+    "brand": "NAN",
+    "category": "Bocinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4795",
+    "description": "Botellero American",
+    "brand": "American",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5256",
+    "description": "Bufetera Azul 2 Puertas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5581",
+    "description": "Butaca Acuarela",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4982",
+    "description": "Butaca MI-1201",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": "MI-1201"
+  },
+  {
+    "sku": "3494",
+    "description": "Butaca Rossy",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5137",
+    "description": "Calentador Drija de L�nea 1 Gas 13 Digital",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5584",
+    "description": "Cama Barcelona Twin",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2619",
+    "description": "Cama Diamante de 60",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5599",
+    "description": "Cama Full Prata-2808",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3935",
+    "description": "Cama Hanna de 39",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4245",
+    "description": "Cama King",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5207",
+    "description": "Cama Queen Blanca 60X75",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "60X75"
+  },
+  {
+    "sku": "4222",
+    "description": "Cama Queen",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5253",
+    "description": "Cama Queen Iris",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5597",
+    "description": "Cama Queen Prata-2819",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4931",
+    "description": "Cama Queen Ref. LIF-9434A-Q1P",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "LIF-9434A-Q1P"
+  },
+  {
+    "sku": "5292",
+    "description": "Cama Queen Sorrento",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5603",
+    "description": "Cama Queen Topazio-9142 1-549 Cama Sandwich de 30",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5598",
+    "description": "Cama Twin Prata-2817",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3504",
+    "description": "Cama Valeria Queen 60",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4382",
+    "description": "Camarote Convertible BK-01",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": "BK-01"
+  },
+  {
+    "sku": "2053",
+    "description": "Camarote Firso 54X54",
+    "brand": "Firso",
+    "category": "Camas",
+    "additional_info": "54X54"
+  },
+  {
+    "sku": "5254",
+    "description": "Camarote Leticia",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5474",
+    "description": "Camarote Twim Twim",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4666",
+    "description": "Chaise Longue Marina Resol",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5418",
+    "description": "Chaise Lounge Ciprian",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5199",
+    "description": "Colch�n B.Rest Harmony Back Support Fit Ful",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5009",
+    "description": "Colch�n B.Rest Harmony Millennium P/T King 1-1851 Colch�n B/Sleep-Premier 60X74 P/T N/F T/C 1-1324 Colch�n Cl�sico 60X74",
+    "brand": "Premier",
+    "category": "",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "3143",
+    "description": "Colch�n Don Sue�o Euro Cl�sico Top de 60",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5062",
+    "description": "Colch�n Full 54 PMF-3225",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMF-3225"
+  },
+  {
+    "sku": "839",
+    "description": "Colch�n Nac B/Sleep Smart P/T 60X74",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X74"
+  },
+  {
+    "sku": "5313",
+    "description": "Colch�n Nac Euro P/T de 60 US",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4155",
+    "description": "Colch�n Nac Euro Pillow P/T E/T 39X74",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "39X74"
+  },
+  {
+    "sku": "1399",
+    "description": "Colch�n Nac. Royal de 39 P/T 1/C 1-331 Colch�n Nac.Royal 60 P/T 1/C 1-698 Colch�n Nacinal Super P/T 60X74 1/Cara 1-1032 Colch�n Nacional Royal P/T 60X74 2/C 1-1404 Colch�n Nacional Super P/L 60X80",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "4792",
+    "description": "Colch�n Postop�dico Calix 60",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2190",
+    "description": "Colch�n PT Popular de 60 J&S",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5063",
+    "description": "Colch�n Queen 60 PMQ-3225",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMQ-3225"
+  },
+  {
+    "sku": "1466",
+    "description": "Colch�n Superpedico 60X80 La Nac.",
+    "brand": "La Nacional",
+    "category": "",
+    "additional_info": "60X80"
+  },
+  {
+    "sku": "5061",
+    "description": "Colch�n Twin 39 PMT-3223",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "PMT-3223"
+  },
+  {
+    "sku": "4833",
+    "description": "Congelador GRS V GFL-251PRO IP",
+    "brand": "GRS",
+    "category": "Freezers",
+    "additional_info": "GFL-251PRO"
+  },
+  {
+    "sku": "3228",
+    "description": "Congelador Superior PMF200 7.1 Pies",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": "PMF200"
+  },
+  {
+    "sku": "5607",
+    "description": "Consola Barcelona 2Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5226",
+    "description": "Cortina Blackaut",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5110",
+    "description": "Cortina Luxury Visillo en Hilos White Venecia",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "206",
+    "description": "Cortinas Enrrob/Satornino",
+    "brand": "NAN",
+    "category": "Cortinas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5423",
+    "description": "Cover de Coj�n Christy S",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5397",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5399",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5398",
+    "description": "Cover de Coj�n Christy S 18x18",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1877",
+    "description": "Credenza 2Pts Coast 22571",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5612",
+    "description": "Credenza 4Ptas 1 Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4878",
+    "description": "Cuadro Abstracto 70044",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4876",
+    "description": "Cuadro Abstracto 70078",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "148",
+    "description": "Cuadro de Hierro Queen",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5580",
+    "description": "Cuadro Decorativo",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5337",
+    "description": "Cuadro Decorativo ZH7755",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH7755"
+  },
+  {
+    "sku": "5333",
+    "description": "Cuadro Decorativo ZH7795",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH7795"
+  },
+  {
+    "sku": "5332",
+    "description": "Cuadro Decorativo ZH8037",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": "ZH8037"
+  },
+  {
+    "sku": "5477",
+    "description": "Dicroica Brightly Frot 4W",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5210",
+    "description": "Div�n Gris Twin con 2 Gavetas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5179",
+    "description": "Escritorio Daughtrey",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3906",
+    "description": "Escritorio Natural/Color",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5583",
+    "description": "Espalda con Mesas de Noche Marilenny",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5286",
+    "description": "Espaldar de 60 Puerta Blanco",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "4600",
+    "description": "Espaldar Domino de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5415",
+    "description": "Espaldar en 54 Metal",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5627",
+    "description": "Espaldar en Metal King",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5424",
+    "description": "Espaldar Faraon de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5395",
+    "description": "Espaldar Queen Light Walnut",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5540",
+    "description": "Espaldar Queen + 2 Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5396",
+    "description": "Espaldar Queen + 2 Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4597",
+    "description": "Espaldar Jeremia Queen 60 Mas Mesas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4684",
+    "description": "Espaldar Minimalista de 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5300",
+    "description": "Espaldar Modelo P/Pared en 54",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5299",
+    "description": "Espaldar Modelo P/Pared en 60",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "5619",
+    "description": "Espaldar Piramide de 54",
+    "brand": "NAN",
+    "category": "Espaldares",
+    "additional_info": ""
+  },
+  {
+    "sku": "4297",
+    "description": "Estante Flotante para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "2296",
+    "description": "Estufa 30 Frigidaire",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3532",
+    "description": "Estufa 30 Nedoca",
+    "brand": "Nedoca",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3489",
+    "description": "Estufa Cetron 30 6/H A-Inox",
+    "brand": "Cetron",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3488",
+    "description": "Estufa Cetron 30 6/H A-Inox Jan-12 Estufa Cetron Mod.EC3050BFIN N-Inox",
+    "brand": "Cetron",
+    "category": "Estufas",
+    "additional_info": "EC3050BFIN"
+  },
+  {
+    "sku": "2604",
+    "description": "Estufa con Horno de 20 Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3308",
+    "description": "Estufa de Mesa Discovery",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "868",
+    "description": "Estufa Discovery de 20",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3206",
+    "description": "Estufa Discovery de Mesa 4/H",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3716",
+    "description": "Estufa Discovery",
+    "brand": "DISCOVERY HOME",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5139",
+    "description": "Estufa Drija Tope Alemania 30 El�ctrica 1-282 Estufa El�ctrica 1/H Daiwa",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4543",
+    "description": "Estufa El�ctrica Daiwa 2/H",
+    "brand": "Daiwa",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4010",
+    "description": "Estufa Gold Premium de 24 Negra",
+    "brand": "Gold Premium",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5002",
+    "description": "Estufa GRS 30 6H Silver",
+    "brand": "GRS",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3374",
+    "description": "Estufa Horno Acros 20 Inox",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2562",
+    "description": "Estufa Mabe",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1898",
+    "description": "Estufa Mabe",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3322",
+    "description": "Estufa Premier 2/H",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5387",
+    "description": "Estufa Premier con Horno 24",
+    "brand": "Premier",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4094",
+    "description": "Estufa Premium de 24",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4965",
+    "description": "Estufa Samsung de 24",
+    "brand": "Samsung",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4253",
+    "description": "Estufa Tope Drija Milano 60 24",
+    "brand": "NAN",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4843",
+    "description": "Estufa Whirlpool 30",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4427",
+    "description": "Estufa Whirlpool de 30 1-377 Exhibidor American",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3130",
+    "description": "Exhibidor American",
+    "brand": "American",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "885",
+    "description": "Exhibidor Gold Pre 2/P",
+    "brand": "Gold Premium",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4241",
+    "description": "Exhibidor GRS GLS 700FF",
+    "brand": "GRS",
+    "category": "",
+    "additional_info": "700FF"
+  },
+  {
+    "sku": "4891",
+    "description": "Exhibidor Tipo Freezer Jan-42 Extractor American EX-50 AC",
+    "brand": "American",
+    "category": "Freezers",
+    "additional_info": "EX-50"
+  },
+  {
+    "sku": "4656",
+    "description": "Extractor de Grasa Drija 36 Galaxy 90",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5141",
+    "description": "Extractor Drija Compacta60 Empotrable",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5495",
+    "description": "Extractor Drija Quadrato Isla 90",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5117",
+    "description": "Forro para Cojines Decorativos",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "621",
+    "description": "Freezer American 1-1865 Freezer American",
+    "brand": "American",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4310",
+    "description": "Freezer Discovery Home 16/P",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "3222",
+    "description": "Freezer Discovery Home 8 Pies",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4911",
+    "description": "Freezer Exhibidor Discovery Home",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "5289",
+    "description": "Freezer Frigidaire",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4963",
+    "description": "Freezer Jef Horizontal 7",
+    "brand": "Jef",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4964",
+    "description": "Freezer Jef Horizontal 9 1-389 Freezer Nedoca",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4788",
+    "description": "Freezer Premier 5",
+    "brand": "Premier",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "5187",
+    "description": "Gavetero 8 Gavetas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4067",
+    "description": "Gavetero Camila",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4478",
+    "description": "Gavetero Contemporaneo de 60",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5066",
+    "description": "Gavetero de 3 Gavetas + Tope",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5467",
+    "description": "Gavetero de 5 Gtas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5470",
+    "description": "Gavetero de 5 Gtas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3871",
+    "description": "Gavetero de Hombre Hayden",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5276",
+    "description": "Gavetero Denver",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5314",
+    "description": "Gavetero Domino",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4673",
+    "description": "Gavetero Madera Preciosa",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5639",
+    "description": "Gavetero Marisol",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5601",
+    "description": "Gavetero Prata-2815",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5287",
+    "description": "Gavetero Puerta Blanco",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5408",
+    "description": "Gavetero Topazio 8Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5602",
+    "description": "Gavetero Topazio-9136",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5487",
+    "description": "Gavetero Zael",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5082",
+    "description": "Gabinete de Televisi�n",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4774",
+    "description": "Gabinete de TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5244",
+    "description": "Greca House KP-900 9 Tazas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "KP-900"
+  },
+  {
+    "sku": "4259",
+    "description": "Horno Drija Oceania60 24-2 Gas Inox",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4260",
+    "description": "Horno Drija Roma76 30 2 Gas Inox",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4595",
+    "description": "Horno El�ctrico Proctor",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5493",
+    "description": "Horno Empotrable Whirlpool",
+    "brand": "Whirlpool",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4169",
+    "description": "Horno Empotrable Whirlpool 24 A Gas",
+    "brand": "Whirlpool",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3329",
+    "description": "Jgo Bistro 2 Butacas",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5345",
+    "description": "Jgo de 2 Mesas Centro y Lateral",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5579",
+    "description": "Jgo de 3 Cuadro Decorativo",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5330",
+    "description": "Jgo de 3 Cuadros Decorativos",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4801",
+    "description": "Jgo de Aposento Alisha de 60 Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5466",
+    "description": "Jgo de Aposento de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5469",
+    "description": "Jgo de Aposento de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4118",
+    "description": "Jgo de Aposento Diamante Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3653",
+    "description": "Jgo de Aposento Domino 6/2 Contemporaneo",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5004",
+    "description": "Jgo de Aposento Dubai 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5020",
+    "description": "Jgo de Aposento Faraon de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5634",
+    "description": "Jgo de Aposento Galaxia de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5284",
+    "description": "Jgo de Aposento Hebreo Con Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4802",
+    "description": "Jgo de Aposento Imperio de 60 Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5456",
+    "description": "Jgo de Aposento Pamela de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5633",
+    "description": "Jgo de Aposento Sol de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5452",
+    "description": "Jgo de Aposento Variados",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4577",
+    "description": "Jgo de Aposento Versalle 80 Pulg",
+    "brand": "LG",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3704",
+    "description": "Jgo de Aposento Yakenia",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5572",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5567",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5565",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5566",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5542",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4882",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5382",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5558",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5559",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5545",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5568",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5546",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5321",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4129",
+    "description": "Jgo de Comedor 4/S Ref CM3717PT",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": "CM3717PT"
+  },
+  {
+    "sku": "4128",
+    "description": "Jgo de Comedor 4/S Ref CM3717T",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": "CM3717T"
+  },
+  {
+    "sku": "5541",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4182",
+    "description": "Jgo de Comedor 4/S Tope Marmol",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4881",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5544",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4858",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4769",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5576",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5326",
+    "description": "Jgo de Comedor de 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4868",
+    "description": "Jgo de Comedor de Terraza Con Sombrilla",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3345",
+    "description": "Jgo de Comedor Ecor�stico 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5338",
+    "description": "Jgo de Comedor Pl�stico",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3965",
+    "description": "Jgo de Comedor Roma 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4804",
+    "description": "Jgo de Comedor Natasha 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4877",
+    "description": "Jgo de Dos Cuadros Abstracto",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5471",
+    "description": "Jgo de Mecedora",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5550",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5553",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5548",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5552",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5549",
+    "description": "Jgo de Mesa Centro de 3",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4883",
+    "description": "Jgo de Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4875",
+    "description": "Jgo de Mesa de Centro Imitaci�n M�rmol",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3182",
+    "description": "Jgo de Mueble Firso 3/1 Tipo Mimbre",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4004",
+    "description": "Jgo de Mueble Toscana",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "5465",
+    "description": "Jgo de Sala 5 Piezas",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5154",
+    "description": "Jgo de Sala Alicante",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3327",
+    "description": "Jgo de Sala Bristol",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4972",
+    "description": "Jgo de Sala Elsie con Ottoman",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3802",
+    "description": "Jgo de Sala Especial 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5392",
+    "description": "Jgo de Sala Light Walnut",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3851",
+    "description": "Jgo de Sala Italia",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4973",
+    "description": "Jgo de Sala Jayden 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5554",
+    "description": "Jgo de Sala L",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5555",
+    "description": "Jgo de Sala L",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5022",
+    "description": "Jgo de Sala Lia c/Ottoman",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5155",
+    "description": "Jgo de Sala Libano",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5478",
+    "description": "Jgo de Sala Manhattan 1-1751 Jgo de Sala Misuri",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5525",
+    "description": "Jgo de Sala Modular Harlen M-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": "M-2"
+  },
+  {
+    "sku": "5530",
+    "description": "Jgo de Sala Modular Lancaster",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5008",
+    "description": "Jgo de Sala Nevada Seccional Reclinable",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5363",
+    "description": "Jgo de Sala Paris 3-2-1",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4570",
+    "description": "Jgo de Sala Puerto Plata",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3344",
+    "description": "Jgo de Sala R�stico 5 Piezas",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2324",
+    "description": "Jgo de Sala Susana Ind. Rattan Del Cibao",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3499",
+    "description": "Jgo de Sala Tucson TGR",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3882",
+    "description": "Jgo de Sala Virgo 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3997",
+    "description": "Jgo de Sala Windsor",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5473",
+    "description": "Jgo de Terraza 3 Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4863",
+    "description": "Jgo de Terraza 3/Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5472",
+    "description": "Jgo de Terraza D-1070-71-360",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "D-1070-71-360"
+  },
+  {
+    "sku": "5385",
+    "description": "Jgo de Terraza de 5 Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5578",
+    "description": "Jgo de Terraza F869-GO",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "F869-GO"
+  },
+  {
+    "sku": "5577",
+    "description": "Jgo de Terraza RTR-2507",
+    "brand": "RTR",
+    "category": "",
+    "additional_info": "RTR-2507"
+  },
+  {
+    "sku": "5081",
+    "description": "Jgo de Terraza Sofia 3 Pcs",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5573",
+    "description": "Jgo Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3817",
+    "description": "Kit Regulador y Manguera/Abrazadera",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5344",
+    "description": "L�mpara de Mesa GYT-2022-12",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "GYT-2022-12"
+  },
+  {
+    "sku": "5343",
+    "description": "L�mpara de Mesa GYT-2022-13",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "GYT-2022-13"
+  },
+  {
+    "sku": "5342",
+    "description": "L�mpara de Techo Bamb�",
+    "brand": "NAN",
+    "category": "L�mparas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4498",
+    "description": "Lavadora Acros 29LB/13KL US",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "13KL"
+  },
+  {
+    "sku": "4649",
+    "description": "Lavadora Acros",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3387",
+    "description": "Lavadora Acros 36LB/16KL",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16KL"
+  },
+  {
+    "sku": "3388",
+    "description": "Lavadora Acros 42LB/19KL",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "19KL"
+  },
+  {
+    "sku": "4663",
+    "description": "Lavadora American 6KG",
+    "brand": "American",
+    "category": "Lavadoras",
+    "additional_info": "6KG"
+  },
+  {
+    "sku": "3677",
+    "description": "Lavadora Aut. 37LB Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": "37LB"
+  },
+  {
+    "sku": "4383",
+    "description": "Lavadora Cetron 13KL",
+    "brand": "Cetron",
+    "category": "Lavadoras",
+    "additional_info": "13KL"
+  },
+  {
+    "sku": "4838",
+    "description": "Lavadora Cetron Aut 22KG Jan-65 Lavadora Daewoo Mod.DW1501",
+    "brand": "Cetron",
+    "category": "Lavadoras",
+    "additional_info": "DW1501"
+  },
+  {
+    "sku": "3764",
+    "description": "Lavadora Daiwa 20LB/9KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "9KG"
+  },
+  {
+    "sku": "3762",
+    "description": "Lavadora Daiwa 12LBS/5KL",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "5KL"
+  },
+  {
+    "sku": "3763",
+    "description": "Lavadora Daiwa 14LB/6KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "6KG"
+  },
+  {
+    "sku": "3765",
+    "description": "Lavadora Daiwa 24LB/11KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "3766",
+    "description": "Lavadora Daiwa 28LB/12KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "12KG"
+  },
+  {
+    "sku": "3768",
+    "description": "Lavadora Daiwa 45LB/20KG",
+    "brand": "Daiwa",
+    "category": "Lavadoras",
+    "additional_info": "20KG"
+  },
+  {
+    "sku": "4402",
+    "description": "Lavadora Danilux 11KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "4405",
+    "description": "Lavadora Danilux 17KG",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "17KG"
+  },
+  {
+    "sku": "2035",
+    "description": "Lavadora Discovery 20 LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4908",
+    "description": "Lavadora Discovery Home 14000B 32LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "32LBS"
+  },
+  {
+    "sku": "4116",
+    "description": "Lavadora Discovery Home 14000W 32LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "32LBS"
+  },
+  {
+    "sku": "4909",
+    "description": "Lavadora Discovery Home 20KG 44LBS",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": "44LBS"
+  },
+  {
+    "sku": "4906",
+    "description": "Lavadora Discovery Home Aut",
+    "brand": "DISCOVERY HOME",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3855",
+    "description": "Lavadora Frigidaire Semiaut. 29 LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5504",
+    "description": "Lavadora Frigidaire Semiaut.",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4142",
+    "description": "Lavadora Jef",
+    "brand": "Jef",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4143",
+    "description": "Lavadora Jef",
+    "brand": "Jef",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3358",
+    "description": "Lavadora LG Semi-Auto 12KL",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "12KL"
+  },
+  {
+    "sku": "3728",
+    "description": "Lavadora LG Semiauto 18KG",
+    "brand": "LG",
+    "category": "Lavadoras",
+    "additional_info": "18KG"
+  },
+  {
+    "sku": "4248",
+    "description": "Lavadora Master Chef 16LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16LBS"
+  },
+  {
+    "sku": "5171",
+    "description": "Lavadora Master Cheff Aut. 26LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "26LB"
+  },
+  {
+    "sku": "2535",
+    "description": "Lavadora Midea",
+    "brand": "Midea",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3840",
+    "description": "Lavadora Premier 14KG 31LBS",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "31LBS"
+  },
+  {
+    "sku": "4096",
+    "description": "Lavadora Premier 7KL",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "7KL"
+  },
+  {
+    "sku": "4978",
+    "description": "Lavadora Premier Aut 11KG",
+    "brand": "Premier",
+    "category": "Lavadoras",
+    "additional_info": "11KG"
+  },
+  {
+    "sku": "4947",
+    "description": "Lavadora Premium 12KG 27LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "27LBS"
+  },
+  {
+    "sku": "4948",
+    "description": "Lavadora Premium 14KG 31LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "31LBS"
+  },
+  {
+    "sku": "4946",
+    "description": "Lavadora Premium 9KG 20LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "20LBS"
+  },
+  {
+    "sku": "5128",
+    "description": "Lavadora Secadora TCL Gris",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4648",
+    "description": "Lavadora Secadora Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3929",
+    "description": "Lavadora Tecnomaster 31 LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3363",
+    "description": "Lavadora Tecnomaster 16LB",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16LB"
+  },
+  {
+    "sku": "4823",
+    "description": "Lavadora Tecnomaster 25LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "25LBS"
+  },
+  {
+    "sku": "4825",
+    "description": "Lavadora Tecnomaster 46 LBS",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5489",
+    "description": "Licuadora 54OZ Plast",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": "54OZ"
+  },
+  {
+    "sku": "4420",
+    "description": "Licuadora Daiwa",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4421",
+    "description": "Licuadora Daiwa",
+    "brand": "Daiwa",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5027",
+    "description": "Licuadora FKK Vaso Pl�stico",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5502",
+    "description": "Licuadora Frigidaire 500W 1-553 Licuadora Makna",
+    "brand": "NAN",
+    "category": "Licuadoras",
+    "additional_info": "500W"
+  },
+  {
+    "sku": "660",
+    "description": "Mecedora con Coj�n de Rattan",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5068",
+    "description": "Mesa Auxiliar Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5592",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5593",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5594",
+    "description": "Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5272",
+    "description": "Mesa Centro JB",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5273",
+    "description": "Mesa Centro Natural",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4568",
+    "description": "Mesa Centro T/C",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1706",
+    "description": "Mesa Cuadrada Rat c/Cristal Irak",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5024",
+    "description": "Mesa de Centro 3/1 Cuad. Cemento 1-911 Mesa de Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5257",
+    "description": "Mesa de Centro Azul 2 Pisos",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5259",
+    "description": "Mesa de Centro Azul 3 Compart.",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5251",
+    "description": "Mesa de Centro Cl�sica 393",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5252",
+    "description": "Mesa de Centro Cl�sica 862",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4994",
+    "description": "Mesa de Centro Beech",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4993",
+    "description": "Mesa de Centro Beech",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4326",
+    "description": "Mesa de Centro Madera",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5411",
+    "description": "Mesa de Centro Madri Roble 1 Gav",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4985",
+    "description": "Mesa de Centro MI-5323 CFF",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MI-5323"
+  },
+  {
+    "sku": "4987",
+    "description": "Mesa de Centro MI-5323 End",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MI-5323"
+  },
+  {
+    "sku": "4020",
+    "description": "Mesa de Centro Ref F51",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "F51"
+  },
+  {
+    "sku": "4244",
+    "description": "Mesa de Centro RTR 150434",
+    "brand": "RTR",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5589",
+    "description": "Mesa de Centro ST-3053A",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "ST-3053A"
+  },
+  {
+    "sku": "5174",
+    "description": "Mesa de Centro TB8070",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "TB8070"
+  },
+  {
+    "sku": "1778",
+    "description": "Mesa de Comedor 959-S RTR",
+    "brand": "RTR",
+    "category": "Mesas",
+    "additional_info": "959-S"
+  },
+  {
+    "sku": "4620",
+    "description": "Mesa de Comedor AD-DT1032-NP",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "AD-DT1032-NP"
+  },
+  {
+    "sku": "5051",
+    "description": "Mesa de Comedor Eucalipto",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2482",
+    "description": "Mesa de Comedor P/6 Sillas en Cinta",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5089",
+    "description": "Mesa de Exterior Cuadrada Christy S",
+    "brand": "Christy S",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4216",
+    "description": "Mesa de Noche 2 Gavetas",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5213",
+    "description": "Mesa de Noche 2/G",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4459",
+    "description": "Mesa de Noche 3/G",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4806",
+    "description": "Mesa de Noche 3/G Pir�mide",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5070",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5209",
+    "description": "Mesa de Noche Brighton",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4223",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4212",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5200",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4362",
+    "description": "Mesa de Noche",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3641",
+    "description": "Mesa de Noche Colonial Contempor�neo",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5136",
+    "description": "Mesa de Noche Contempor�neo",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5131",
+    "description": "Mesa de Noche Denver",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3588",
+    "description": "Mesa de Noche Domino",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5295",
+    "description": "Mesa de Noche Porto",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5600",
+    "description": "Mesa de Noche Prata-2800",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4298",
+    "description": "Mesa de Noche Premium",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5294",
+    "description": "Mesa de Noche Sorrento",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5604",
+    "description": "Mesa de Noche Topazio-9130",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5064",
+    "description": "Mesa de Noche USB",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5468",
+    "description": "Mesa de TV-146",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "TV-146"
+  },
+  {
+    "sku": "4809",
+    "description": "Mesa en Madera 4/S",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5095",
+    "description": "Mesa en Mimbre en Acero",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5410",
+    "description": "Mesa Lateral Madri",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3442",
+    "description": "Mesa Lateral Plateada",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4329",
+    "description": "Mesa Madera MIT3192",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MIT3192"
+  },
+  {
+    "sku": "4331",
+    "description": "Mesa Madera MIT5319",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "MIT5319"
+  },
+  {
+    "sku": "3695",
+    "description": "Mesa P/Sof�",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3901",
+    "description": "Mesa TV con 1 Puerta",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4652",
+    "description": "Microonda Frigidaire 1.1",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4261",
+    "description": "Microonda Frigidaire 0.7 1-1415 Microonda Oster",
+    "brand": "Oster",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1238",
+    "description": "Microonda Samsung",
+    "brand": "Samsung",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3383",
+    "description": "Microonda Whirlpool 0.7 Platinado",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5498",
+    "description": "Microonda Whirlpool 1.1 Acero Inox",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4262",
+    "description": "Microonda Whirlpool Inox 1.7 Ext",
+    "brand": "Whirlpool",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4957",
+    "description": "Microondas Acros 0.7",
+    "brand": "NAN",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4917",
+    "description": "Microondas Discovery Home",
+    "brand": "DISCOVERY HOME",
+    "category": "Microondas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5087",
+    "description": "Mueble de Computador Tipo L",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4320",
+    "description": "Mueble de TV Gabriela Peque�o",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5409",
+    "description": "Mueble de TV Madri Roble 2 Ptas",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5391",
+    "description": "Mueble Firso 3/1",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4510",
+    "description": "Mueble Firso 3/1 T/Cristal Cuadrado",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "5204",
+    "description": "Mueble para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5067",
+    "description": "Mueble para TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5038",
+    "description": "Mueble para TV Panel Londres",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5608",
+    "description": "Mueble TV 2Gav 2Pta",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5611",
+    "description": "Mueble TV Barcelona 2Pta 1Gav",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1673",
+    "description": "Nevera 10 NF Gold Pre",
+    "brand": "Gold Premium",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3623",
+    "description": "Nevera 12 Frigidaire",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2608",
+    "description": "Nevera 14 Top Mount Gris",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3686",
+    "description": "Nevera 15 NF Frigidaire",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2430",
+    "description": "Nevera 16 NF Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2297",
+    "description": "Nevera 16 NF Whirlpool",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2939",
+    "description": "Nevera Acros",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1415",
+    "description": "Nevera Cetron 11 Eco",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4832",
+    "description": "Nevera Cetron 11 Silver",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3305",
+    "description": "Nevera Cetron 11 Negro",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1417",
+    "description": "Nevera Cetron 14 Inox",
+    "brand": "Cetron",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4558",
+    "description": "Nevera Chiq 15.2 S/S Black",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4561",
+    "description": "Nevera Chiq 19.1 Black",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4111",
+    "description": "Nevera Discovery Home 8/P",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4895",
+    "description": "Nevera Discovery Home 8P Black",
+    "brand": "DISCOVERY HOME",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5361",
+    "description": "Nevera Frigidaire 15 Inox",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4853",
+    "description": "Nevera Gold Premium Negra",
+    "brand": "Gold Premium",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4839",
+    "description": "Nevera GRS 5.5 2Pta",
+    "brand": "GRS",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2499",
+    "description": "Nevera Haier 10/P",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5352",
+    "description": "Nevera Jef 10",
+    "brand": "Jef",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4822",
+    "description": "Nevera LG 25FT SXS",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "25FT"
+  },
+  {
+    "sku": "3253",
+    "description": "Nevera LG 9FT 2/P",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "9FT"
+  },
+  {
+    "sku": "4824",
+    "description": "Nevera LG SXS 27FT Inv C/Disp",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "27FT"
+  },
+  {
+    "sku": "3740",
+    "description": "Nevera Master Chef 2/P 9 Pie Silver",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4840",
+    "description": "Nevera Master Chef Silver",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3134",
+    "description": "Nevera Nedoca 10 C/D",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1485",
+    "description": "Nevera Nedoca GR",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4975",
+    "description": "Nevera Premier 5PC",
+    "brand": "Premier",
+    "category": "Neveras",
+    "additional_info": "5PC"
+  },
+  {
+    "sku": "5356",
+    "description": "Nevera Samsung 10 1-1826 Nevera Whirlpool 11 C/Disp",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2957",
+    "description": "Nevera Whirlpool 14 Inox. TM Disp.",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5032",
+    "description": "Olla de Presi�n 11L 28CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "28CM"
+  },
+  {
+    "sku": "5030",
+    "description": "Olla de Presi�n 7L 24CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "24CM"
+  },
+  {
+    "sku": "5031",
+    "description": "Olla de Presi�n 9L 26CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "26CM"
+  },
+  {
+    "sku": "3324",
+    "description": "Otoman Variado",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1774",
+    "description": "Ottoman OT-67 RTR",
+    "brand": "RTR",
+    "category": "",
+    "additional_info": "OT-67"
+  },
+  {
+    "sku": "4778",
+    "description": "Paleta 40 x 48 Reversible Extra Fuerte 27 KG",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5264",
+    "description": "Panel 120 Cissa",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4499",
+    "description": "Panel de Pared",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5488",
+    "description": "Panini Proctor Silex",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5245",
+    "description": "Plancha Daiwa Vapor",
+    "brand": "Daiwa",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4960",
+    "description": "Plancha Frigidaire 1-226 Plataforma La Colonia 39 Pino Natural",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5111",
+    "description": "Protector Acolchado Christy S Full",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5119",
+    "description": "Protector Acolchado Christy S Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5112",
+    "description": "Protector Alcolchado Christy S King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5113",
+    "description": "Protector Alcolchado Christy S Queen 1-1523 Regulador",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5118",
+    "description": "Relleno de Cojin Christy S Pellon",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4874",
+    "description": "Repisa Tope Piedra",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5417",
+    "description": "Safa Cama Click-Clack Con Respaldo",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5028",
+    "description": "Sandwichera Coventry 110V",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "110V"
+  },
+  {
+    "sku": "3557",
+    "description": "Secadora Samsung",
+    "brand": "Samsung",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5052",
+    "description": "Set 2 Sillas Comedor Eucalipto",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5099",
+    "description": "Set de Colcha Christy S King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5098",
+    "description": "Set de Colcha Christy S Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5097",
+    "description": "Set de Colcha Chrsty S Family Full/Queen",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5100",
+    "description": "Set de Edredon Christy S Ultrasonico King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5115",
+    "description": "Set de Maletas Christy S 2/1",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5116",
+    "description": "Set de Maletas Christy S 2/1",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5088",
+    "description": "Set de Ottoman 3 Pcs Christy S",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5104",
+    "description": "Set de Sabana Christy S Microfibra Queen",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5106",
+    "description": "Set de Sabana Christy S Microfibra Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5103",
+    "description": "Set de Sabana Chrsty S Microfibra Full",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5105",
+    "description": "Set de S�bana Christy S Microfibra King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5563",
+    "description": "Set de Sof� Balcony",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5091",
+    "description": "Set de Sof� Cipriani de Exterior 2/P",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5562",
+    "description": "Set de Sof� Coffee",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5561",
+    "description": "Set de Sof� Rocking",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5101",
+    "description": "Set Edred�n Christy S Ultrasonico Full/Queen",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5102",
+    "description": "Set Edred�n Christy S Ultrasonico Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5491",
+    "description": "Set Mesas 2/1 Oak 3D",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4064",
+    "description": "Set x2 Mesa Centro Tope Vidrio",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5383",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5569",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5571",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5570",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5325",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1490",
+    "description": "Silla c/Brazo Markiz Ratt Irak",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4867",
+    "description": "Silla Colgante Blanca",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5224",
+    "description": "Silla Colgante Gris",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5635",
+    "description": "Silla Colgante",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5384",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4862",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1779",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5590",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "267",
+    "description": "Silla de Comedor Ind. Rattan",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4991",
+    "description": "Silla de Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5085",
+    "description": "Silla de Piso Giratoria",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3912",
+    "description": "Silla Desayunador 62cm",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5591",
+    "description": "Silla Desayunador",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3915",
+    "description": "Silla Desayunador/Barra",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5538",
+    "description": "Silla en Madera Jan-03 Silla Eterna c/Brazo",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4379",
+    "description": "Silla Hidr�ulica",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4333",
+    "description": "Silla Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4335",
+    "description": "Silla Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3913",
+    "description": "Silla Metal Desayunador 61cm",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3455",
+    "description": "Silla Negra",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1491",
+    "description": "Silla s/Brazo Deluxe Ratt Irak",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4594",
+    "description": "Silla Samba s/Brazo Blanca",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5090",
+    "description": "Sill�n de Exterior Christy S",
+    "brand": "Christy S",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "3907",
+    "description": "Sill�n de Tela 72X70X77 CMS",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "72X70X77"
+  },
+  {
+    "sku": "5534",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5533",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5532",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "4925",
+    "description": "Sill�n Reclinable Ref. CO602274",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "CO602274"
+  },
+  {
+    "sku": "4637",
+    "description": "Sill�n Reclinable Ref. STA-4376141/43",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "STA-4376141"
+  },
+  {
+    "sku": "4930",
+    "description": "Sill�n Reclinable Ref. STA-4376143",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "STA-4376143"
+  },
+  {
+    "sku": "3583",
+    "description": "Sill�n Reclinable RT A002-DG",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "A002-DG"
+  },
+  {
+    "sku": "5535",
+    "description": "Sill�n Teddy AR1901FK",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "AR1901FK"
+  },
+  {
+    "sku": "5261",
+    "description": "Sill�n Teddy LC028C/D",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "LC028C"
+  },
+  {
+    "sku": "5364",
+    "description": "Sill�n Tela L770",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "L770"
+  },
+  {
+    "sku": "4596",
+    "description": "Sill�n Tub Marr�n Cl. Tela T-LB",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5595",
+    "description": "Sof� 3 Personas S-209A",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "S-209A"
+  },
+  {
+    "sku": "5291",
+    "description": "Sof� Cama c/2 Portavasos",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5575",
+    "description": "Sof� Cama en Tela",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4287",
+    "description": "Sof� Cama Hanna",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5084",
+    "description": "Sof� Cama Individual Extra�ble",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5536",
+    "description": "Sof� Cama L",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5564",
+    "description": "Sof� Cama L",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5531",
+    "description": "Sof� Cama Seccional Der Ravel",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5277",
+    "description": "Sof� Corner",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4337",
+    "description": "Sof� de 1 Madera",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4014",
+    "description": "Sof� de 2/P Liliana",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5157",
+    "description": "Sof� de 3 Ref. LIF-U81723-61BMLCCX",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "LIF-U81723-61BMLCCX"
+  },
+  {
+    "sku": "5078",
+    "description": "Sof� Esquinero Reversible",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4338",
+    "description": "Sof� Madera de 3 Jan-12 Sof� Malvin de 2",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2615",
+    "description": "Sof� Modular Paris",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5596",
+    "description": "Sof� 3 Personas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5340",
+    "description": "Sof� Seccional en Tela Owen-G",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5278",
+    "description": "Sombrilla Firso P/P c/Pedestal",
+    "brand": "Firso",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2594",
+    "description": "Soporte Danilux Movible 14-42",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4645",
+    "description": "Soporte de TV Giratoria 42",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4644",
+    "description": "Soporte de TV Giratoria 42",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5560",
+    "description": "Square Wood Table With 4 Chairs",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3904",
+    "description": "Taburete Hide Asiento Mad.",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "330",
+    "description": "Televisor Westinhouse 32",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3292",
+    "description": "Televisor 32 Smart RCA",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1587",
+    "description": "Televisor 50 4K Smart Gold Premium",
+    "brand": "Gold Premium",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1024",
+    "description": "Televisor American 40SM15",
+    "brand": "American",
+    "category": "Televisores",
+    "additional_info": "40SM15"
+  },
+  {
+    "sku": "1347",
+    "description": "Televisor American AM-32DS US",
+    "brand": "American",
+    "category": "Televisores",
+    "additional_info": "AM-32DS"
+  },
+  {
+    "sku": "3245",
+    "description": "Televisor LED Tecnomaster HD",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1019",
+    "description": "Televisor Makna LED 40MKN US",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "40MKN"
+  },
+  {
+    "sku": "5033",
+    "description": "Televisor Premium 32 HD Smart",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4705",
+    "description": "Televisor Samsung 32 LH",
+    "brand": "Samsung",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4492",
+    "description": "Televisor Samsung Smart 43P TU7000",
+    "brand": "Samsung",
+    "category": "Televisores",
+    "additional_info": "TU7000"
+  },
+  {
+    "sku": "5035",
+    "description": "Televisor TCL 32S250G",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "32S250G"
+  },
+  {
+    "sku": "5461",
+    "description": "Televisor TCL 50P755A",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "50P755A"
+  },
+  {
+    "sku": "5124",
+    "description": "Televisor TCL 55 UHD",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5460",
+    "description": "Televisor TCL 65P755A",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "65P755A"
+  },
+  {
+    "sku": "3926",
+    "description": "Televisor Tecnomaster 43 FHDS",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3928",
+    "description": "Televisor Tecnomaster 32 HDSM",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5401",
+    "description": "Toalla de Cuerpo Luxary 50",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5400",
+    "description": "Toalla de Piscina Luxary 1-622 Tostadora Makna",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5476",
+    "description": "Track Bar 3 GU10SPOT",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "GU10SPOT"
+  },
+  {
+    "sku": "5132",
+    "description": "Trameria Colossalrack",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "699",
+    "description": "TV Premium 43LED",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "43LED"
+  },
+  {
+    "sku": "5147",
+    "description": "Vinera Drija Ross08",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4653",
+    "description": "Vinera Electrolux 12 Botellas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5605",
+    "description": "Zapatera Ouro-2255",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  }
+]

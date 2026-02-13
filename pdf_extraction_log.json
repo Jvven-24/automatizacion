@@ -1,0 +1,1002 @@
+[
+  {
+    "timestamp": "2026-01-31T16:36:25.846884",
+    "pdf": "Archivo PDF.pdf",
+    "page": 1,
+    "sku": "2942",
+    "description": "ABANICO DAIWA WF-W18 PARED DAIWA WF-W18",
+    "match_score": 53.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2942_ABANICO DAIWA WF-W18 PARED DAIWA WF-W18.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2942_from_Archivo PDF.pdf_p1.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:25.868135",
+    "pdf": "Archivo PDF.pdf",
+    "page": 2,
+    "sku": "2943",
+    "description": "ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880",
+    "match_score": 54.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2943_ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2943_from_Archivo PDF.pdf_p2.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.064576",
+    "pdf": "Archivo PDF.pdf",
+    "page": 14,
+    "sku": "826",
+    "description": "ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL",
+    "match_score": 54.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\826_from_Archivo PDF.pdf_p14.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.211460",
+    "pdf": "Archivo PDF.pdf",
+    "page": 23,
+    "sku": "2029",
+    "description": "ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B",
+    "match_score": 52.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2029_from_Archivo PDF.pdf_p23.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.246708",
+    "pdf": "Archivo PDF.pdf",
+    "page": 25,
+    "sku": "2029",
+    "description": "ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B",
+    "match_score": 52.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2029_from_Archivo PDF.pdf_p25.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.417256",
+    "pdf": "Archivo PDF.pdf",
+    "page": 36,
+    "sku": "2034",
+    "description": "BOCINA AMP 6000W USB BB-6432 BB-6432",
+    "match_score": 53.26,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2034_BOCINA AMP 6000W USB BB-6432 BB-6432.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2034_from_Archivo PDF.pdf_p36.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.589060",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 1,
+    "sku": "2942",
+    "description": "ABANICO DAIWA WF-W18 PARED DAIWA WF-W18",
+    "match_score": 53.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2942_ABANICO DAIWA WF-W18 PARED DAIWA WF-W18.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2942_from_Archivo PDF11.pdf_p1.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.610193",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 2,
+    "sku": "2943",
+    "description": "ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880",
+    "match_score": 54.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2943_ABANICO DAIWA LY-1880 PEDESTAL DAIWA LY-1880.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2943_from_Archivo PDF11.pdf_p2.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.810871",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 14,
+    "sku": "826",
+    "description": "ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL",
+    "match_score": 54.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\826_ABANICO UNIVERSAL DE TECHO GRIS UNIVERSAL.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\826_from_Archivo PDF11.pdf_p14.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.947220",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 23,
+    "sku": "2029",
+    "description": "ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B",
+    "match_score": 52.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2029_from_Archivo PDF11.pdf_p23.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:26.988372",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 25,
+    "sku": "2029",
+    "description": "ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B",
+    "match_score": 52.74,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2029_ESTUFA DISCOVERY DE 20 EHDHCA20B-B DISCOVERY HOME EHDHCA20B-B.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2029_from_Archivo PDF11.pdf_p25.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:27.157604",
+    "pdf": "Archivo PDF11.pdf",
+    "page": 36,
+    "sku": "2034",
+    "description": "BOCINA AMP 6000W USB BB-6432 BB-6432",
+    "match_score": 53.26,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\2034_BOCINA AMP 6000W USB BB-6432 BB-6432.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\2034_from_Archivo PDF11.pdf_p36.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:31.248152",
+    "pdf": "CATALOGO ACT   DIC  ver.pdf",
+    "page": 17,
+    "sku": "5006",
+    "description": "ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5006_from_CATALOGO ACT   DIC  ver.pdf_p17.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:31.259890",
+    "pdf": "CATALOGO ACT   DIC  ver.pdf",
+    "page": 17,
+    "sku": "5006",
+    "description": "ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5006_from_CATALOGO ACT   DIC  ver.pdf_p17.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:31.271154",
+    "pdf": "CATALOGO ACT   DIC  ver.pdf",
+    "page": 17,
+    "sku": "5006",
+    "description": "ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5006_from_CATALOGO ACT   DIC  ver.pdf_p17.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:31.282540",
+    "pdf": "CATALOGO ACT   DIC  ver.pdf",
+    "page": 17,
+    "sku": "5006",
+    "description": "ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5006_ESTUFA FRIGIDAIRE 30 FCRL3062AS FRIGIDAIRE FCRL3062AS.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5006_from_CATALOGO ACT   DIC  ver.pdf_p17.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.549500",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.584468",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.611963",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.646309",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.680158",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.714274",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.762045",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.807089",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:41.841471",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 28,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.34,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p28.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.163276",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.185276",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.207477",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.231342",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.252178",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:43.271452",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 40,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.58,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p40.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.566425",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.585261",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.606235",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.630485",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.656471",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.682444",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.709187",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.736164",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.761681",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 50,
+    "sku": "3974",
+    "description": "BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3",
+    "match_score": 32.28,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3974_BOCINA BT RESIST AGUA 1X5W BT- CLIP3 CLIP3.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3974_from_OFERTA JAC-Noviembre-25.pdf.pdf_p50.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.969881",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:44.998776",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.028791",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.061637",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.092347",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.126405",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.159201",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.189581",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.220022",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 52,
+    "sku": "3450",
+    "description": "LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP",
+    "match_score": 50.49,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\3450_LAVADORA LG 14KG SMART INVERTER WT14DSBP LG WT14DSBP.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\3450_from_OFERTA JAC-Noviembre-25.pdf.pdf_p52.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.247472",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.278249",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.309231",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.342850",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.371924",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.405899",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.441317",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.472639",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.501160",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 53,
+    "sku": "464",
+    "description": "ESTUFA TEKA EM/60 4QTR GAS 40260600 TEKA EM/60 4QTR",
+    "match_score": 50.3,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\464_ESTUFA TEKA EM_60 4QTR GAS 40260600 TEKA EM_60 4QTR.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\464_from_OFERTA JAC-Noviembre-25.pdf.pdf_p53.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.534692",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.567752",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.599481",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.632526",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.659657",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.691163",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.719524",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.751055",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.789787",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 54,
+    "sku": "5206",
+    "description": "CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH",
+    "match_score": 36.87,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5206_CAFETERA 12 TAZA HB 49465R JAC RUBIO IMPORT HAMILTON BEACH.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5206_from_OFERTA JAC-Noviembre-25.pdf.pdf_p54.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.820525",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.852690",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.883071",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.911057",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.941357",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:45.980181",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.012709",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.041880",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.068607",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 55,
+    "sku": "5422",
+    "description": "FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G",
+    "match_score": 50.71,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\5422_FREEZER NEDOCA EXHIBIDOR 16P EC450G NEDOCA EC450G.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\5422_from_OFERTA JAC-Noviembre-25.pdf.pdf_p55.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.492430",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.518347",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.551481",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.583110",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.612741",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.646902",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.678951",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.712127",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:46.744240",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 58,
+    "sku": "393",
+    "description": "BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T",
+    "match_score": 50.36,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\393_BEBEDERO GOLD PREM GPWC216T GOLD PREMIUM GPWC216T.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\393_from_OFERTA JAC-Noviembre-25.pdf.pdf_p58.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.581749",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.606082",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.632136",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.656989",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.680816",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.709651",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 63,
+    "sku": "4226",
+    "description": "EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO",
+    "match_score": 50.79,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4226_EXTRACTOR DE GRASA CETRON DE 30 NEGRO CETRON GRASA 30 NEGRO.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4226_from_OFERTA JAC-Noviembre-25.pdf.pdf_p63.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.740024",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.761773",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.783435",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.805116",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.823746",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.840238",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.859538",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.879455",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  },
+  {
+    "timestamp": "2026-01-31T16:36:47.901593",
+    "pdf": "OFERTA JAC-Noviembre-25.pdf.pdf",
+    "page": 64,
+    "sku": "4696",
+    "description": "ESTUFA PREMIER 1/H PREMIER 1/H",
+    "match_score": 50.59,
+    "image_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\banco_imagenes\\4696_ESTUFA PREMIER 1_H PREMIER 1_H.jpg",
+    "extracted_path": "C:\\Users\\jeven\\Downloads\\automatizacion\\automatizacion\\pdf_extracted\\4696_from_OFERTA JAC-Noviembre-25.pdf.pdf_p64.jpg"
+  }
+]

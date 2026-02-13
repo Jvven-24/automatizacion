@@ -1,0 +1,975 @@
+[
+  {
+    "sku": "4843",
+    "description": "Estufa Whirlpool 30",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4427",
+    "description": "Estufa Whirlpool de 30 1-377 Exhibidor American",
+    "brand": "Whirlpool",
+    "category": "Estufas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3130",
+    "description": "Exhibidor American",
+    "brand": "American",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "885",
+    "description": "Exhibidor Gold Pre 2/P",
+    "brand": "Gold Premium",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4241",
+    "description": "Exhibidor GRS GLS 700FF",
+    "brand": "GRS",
+    "category": "",
+    "additional_info": "700FF"
+  },
+  {
+    "sku": "4891",
+    "description": "Exhibidor Tipo Freezer Jan-42 Extractor American EX-50 AC",
+    "brand": "American",
+    "category": "Freezers",
+    "additional_info": "EX-50"
+  },
+  {
+    "sku": "4656",
+    "description": "Extractor de Grasa Drija 36 Galaxy 90",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5141",
+    "description": "Extractor Drija Compacta60 Empotrable",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5495",
+    "description": "Extractor Drija Quadrato Isla 90",
+    "brand": "NAN",
+    "category": "Extractores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5117",
+    "description": "Forro para Cojines Decorativos",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "621",
+    "description": "Freezer American 1-1865 Freezer American",
+    "brand": "American",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4310",
+    "description": "Freezer Discovery Home 16/P",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "3222",
+    "description": "Freezer Discovery Home 8 Pies",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4911",
+    "description": "Freezer Exhibidor Discovery Home",
+    "brand": "DISCOVERY HOME",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "5289",
+    "description": "Freezer Frigidaire",
+    "brand": "NAN",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4963",
+    "description": "Freezer Jef Horizontal 7",
+    "brand": "Jef",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4964",
+    "description": "Freezer Jef Horizontal 9 1-389 Freezer Nedoca",
+    "brand": "Nedoca",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "4788",
+    "description": "Freezer Premier 5",
+    "brand": "Premier",
+    "category": "Freezers",
+    "additional_info": ""
+  },
+  {
+    "sku": "5187",
+    "description": "Gavetero 8 Gavetas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4067",
+    "description": "Gavetero Camila",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4478",
+    "description": "Gavetero Contemporaneo de 60",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5066",
+    "description": "Gavetero de 3 Gavetas + Tope",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5467",
+    "description": "Gavetero de 5 Gtas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5470",
+    "description": "Gavetero de 5 Gtas",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "3871",
+    "description": "Gavetero de Hombre Hayden",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5276",
+    "description": "Gavetero Denver",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5314",
+    "description": "Gavetero Domino",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4673",
+    "description": "Gavetero Madera Preciosa",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5639",
+    "description": "Gavetero Marisol",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5601",
+    "description": "Gavetero Prata-2815",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5287",
+    "description": "Gavetero Puerta Blanco",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5408",
+    "description": "Gavetero Topazio 8Gav",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5602",
+    "description": "Gavetero Topazio-9136",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5487",
+    "description": "Gavetero Zael",
+    "brand": "NAN",
+    "category": "Gaveteros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5082",
+    "description": "Gabinete de Televisi�n",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4774",
+    "description": "Gabinete de TV",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5244",
+    "description": "Greca House KP-900 9 Tazas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "KP-900"
+  },
+  {
+    "sku": "4259",
+    "description": "Horno Drija Oceania60 24-2 Gas Inox",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4260",
+    "description": "Horno Drija Roma76 30 2 Gas Inox",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4595",
+    "description": "Horno El�ctrico Proctor",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5493",
+    "description": "Horno Empotrable Whirlpool",
+    "brand": "Whirlpool",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4169",
+    "description": "Horno Empotrable Whirlpool 24 A Gas",
+    "brand": "Whirlpool",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3329",
+    "description": "Jgo Bistro 2 Butacas",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5345",
+    "description": "Jgo de 2 Mesas Centro y Lateral",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5579",
+    "description": "Jgo de 3 Cuadro Decorativo",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5330",
+    "description": "Jgo de 3 Cuadros Decorativos",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "4801",
+    "description": "Jgo de Aposento Alisha de 60 Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5466",
+    "description": "Jgo de Aposento de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5469",
+    "description": "Jgo de Aposento de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4118",
+    "description": "Jgo de Aposento Diamante Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3653",
+    "description": "Jgo de Aposento Domino 6/2 Contemporaneo",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5004",
+    "description": "Jgo de Aposento Dubai 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5020",
+    "description": "Jgo de Aposento Faraon de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5634",
+    "description": "Jgo de Aposento Galaxia de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5284",
+    "description": "Jgo de Aposento Hebreo Con Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4802",
+    "description": "Jgo de Aposento Imperio de 60 Sin Gavetero",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5456",
+    "description": "Jgo de Aposento Pamela de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5633",
+    "description": "Jgo de Aposento Sol de 60",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5452",
+    "description": "Jgo de Aposento Variados",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "4577",
+    "description": "Jgo de Aposento Versalle 80 Pulg",
+    "brand": "LG",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "3704",
+    "description": "Jgo de Aposento Yakenia",
+    "brand": "NAN",
+    "category": "Aposentos",
+    "additional_info": ""
+  },
+  {
+    "sku": "5572",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5567",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5565",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5566",
+    "description": "Jgo de Butaca",
+    "brand": "NAN",
+    "category": "Butacas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5542",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4882",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5382",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5558",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5559",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5545",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5568",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5546",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5321",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4129",
+    "description": "Jgo de Comedor 4/S Ref CM3717PT",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": "CM3717PT"
+  },
+  {
+    "sku": "4128",
+    "description": "Jgo de Comedor 4/S Ref CM3717T",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": "CM3717T"
+  },
+  {
+    "sku": "5541",
+    "description": "Jgo de Comedor 4/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4182",
+    "description": "Jgo de Comedor 4/S Tope Marmol",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4881",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5544",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4858",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4769",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5576",
+    "description": "Jgo de Comedor 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5326",
+    "description": "Jgo de Comedor de 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4868",
+    "description": "Jgo de Comedor de Terraza Con Sombrilla",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3345",
+    "description": "Jgo de Comedor Ecor�stico 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5338",
+    "description": "Jgo de Comedor Pl�stico",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3965",
+    "description": "Jgo de Comedor Roma 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4804",
+    "description": "Jgo de Comedor Natasha 6/S",
+    "brand": "NAN",
+    "category": "Comedores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4877",
+    "description": "Jgo de Dos Cuadros Abstracto",
+    "brand": "NAN",
+    "category": "Cuadros",
+    "additional_info": ""
+  },
+  {
+    "sku": "5471",
+    "description": "Jgo de Mecedora",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5550",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5553",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5548",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5552",
+    "description": "Jgo de Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5549",
+    "description": "Jgo de Mesa Centro de 3",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4883",
+    "description": "Jgo de Mesa Centro",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4875",
+    "description": "Jgo de Mesa de Centro Imitaci�n M�rmol",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3182",
+    "description": "Jgo de Mueble Firso 3/1 Tipo Mimbre",
+    "brand": "Firso",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "4004",
+    "description": "Jgo de Mueble Toscana",
+    "brand": "NAN",
+    "category": "Muebles",
+    "additional_info": ""
+  },
+  {
+    "sku": "5465",
+    "description": "Jgo de Sala 5 Piezas",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5154",
+    "description": "Jgo de Sala Alicante",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3327",
+    "description": "Jgo de Sala Bristol",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4972",
+    "description": "Jgo de Sala Elsie con Ottoman",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3802",
+    "description": "Jgo de Sala Especial 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5392",
+    "description": "Jgo de Sala Light Walnut",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3851",
+    "description": "Jgo de Sala Italia",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4973",
+    "description": "Jgo de Sala Jayden 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5554",
+    "description": "Jgo de Sala L",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5555",
+    "description": "Jgo de Sala L",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5022",
+    "description": "Jgo de Sala Lia c/Ottoman",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5155",
+    "description": "Jgo de Sala Libano",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5478",
+    "description": "Jgo de Sala Manhattan 1-1751 Jgo de Sala Misuri",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5525",
+    "description": "Jgo de Sala Modular Harlen M-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": "M-2"
+  },
+  {
+    "sku": "5530",
+    "description": "Jgo de Sala Modular Lancaster",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5008",
+    "description": "Jgo de Sala Nevada Seccional Reclinable",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5363",
+    "description": "Jgo de Sala Paris 3-2-1",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4570",
+    "description": "Jgo de Sala Puerto Plata",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3344",
+    "description": "Jgo de Sala R�stico 5 Piezas",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "2324",
+    "description": "Jgo de Sala Susana Ind. Rattan Del Cibao",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3499",
+    "description": "Jgo de Sala Tucson TGR",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3882",
+    "description": "Jgo de Sala Virgo 3-2",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3997",
+    "description": "Jgo de Sala Windsor",
+    "brand": "NAN",
+    "category": "Salas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5473",
+    "description": "Jgo de Terraza 3 Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4863",
+    "description": "Jgo de Terraza 3/Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5472",
+    "description": "Jgo de Terraza D-1070-71-360",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "D-1070-71-360"
+  },
+  {
+    "sku": "5385",
+    "description": "Jgo de Terraza de 5 Piezas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5578",
+    "description": "Jgo de Terraza F869-GO",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "F869-GO"
+  },
+  {
+    "sku": "5577",
+    "description": "Jgo de Terraza RTR-2507",
+    "brand": "RTR",
+    "category": "",
+    "additional_info": "RTR-2507"
+  },
+  {
+    "sku": "5081",
+    "description": "Jgo de Terraza Sofia 3 Pcs",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5573",
+    "description": "Jgo Mesa Centro de 2",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3817",
+    "description": "Kit Regulador y Manguera/Abrazadera",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5344",
+    "description": "L�mpara de Mesa GYT-2022-12",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "GYT-2022-12"
+  },
+  {
+    "sku": "5343",
+    "description": "L�mpara de Mesa GYT-2022-13",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": "GYT-2022-13"
+  },
+  {
+    "sku": "5342",
+    "description": "L�mpara de Techo Bamb�",
+    "brand": "NAN",
+    "category": "L�mparas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4498",
+    "description": "Lavadora Acros 29LB/13KL US",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "13KL"
+  },
+  {
+    "sku": "4649",
+    "description": "Lavadora Acros",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3387",
+    "description": "Lavadora Acros 36LB/16KL",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "16KL"
+  },
+  {
+    "sku": "3388",
+    "description": "Lavadora Acros 42LB/19KL",
+    "brand": "NAN",
+    "category": "Lavadoras",
+    "additional_info": "19KL"
+  }
+]

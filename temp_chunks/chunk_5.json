@@ -1,0 +1,961 @@
+[
+  {
+    "sku": "4822",
+    "description": "Nevera LG 25FT SXS",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "25FT"
+  },
+  {
+    "sku": "3253",
+    "description": "Nevera LG 9FT 2/P",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "9FT"
+  },
+  {
+    "sku": "4824",
+    "description": "Nevera LG SXS 27FT Inv C/Disp",
+    "brand": "LG",
+    "category": "Neveras",
+    "additional_info": "27FT"
+  },
+  {
+    "sku": "3740",
+    "description": "Nevera Master Chef 2/P 9 Pie Silver",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4840",
+    "description": "Nevera Master Chef Silver",
+    "brand": "NAN",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "3134",
+    "description": "Nevera Nedoca 10 C/D",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "1485",
+    "description": "Nevera Nedoca GR",
+    "brand": "Nedoca",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "4975",
+    "description": "Nevera Premier 5PC",
+    "brand": "Premier",
+    "category": "Neveras",
+    "additional_info": "5PC"
+  },
+  {
+    "sku": "5356",
+    "description": "Nevera Samsung 10 1-1826 Nevera Whirlpool 11 C/Disp",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "2957",
+    "description": "Nevera Whirlpool 14 Inox. TM Disp.",
+    "brand": "Whirlpool",
+    "category": "Neveras",
+    "additional_info": ""
+  },
+  {
+    "sku": "5032",
+    "description": "Olla de Presi�n 11L 28CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "28CM"
+  },
+  {
+    "sku": "5030",
+    "description": "Olla de Presi�n 7L 24CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "24CM"
+  },
+  {
+    "sku": "5031",
+    "description": "Olla de Presi�n 9L 26CM",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "26CM"
+  },
+  {
+    "sku": "3324",
+    "description": "Otoman Variado",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "1774",
+    "description": "Ottoman OT-67 RTR",
+    "brand": "RTR",
+    "category": "",
+    "additional_info": "OT-67"
+  },
+  {
+    "sku": "4778",
+    "description": "Paleta 40 x 48 Reversible Extra Fuerte 27 KG",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5264",
+    "description": "Panel 120 Cissa",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4499",
+    "description": "Panel de Pared",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5488",
+    "description": "Panini Proctor Silex",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5245",
+    "description": "Plancha Daiwa Vapor",
+    "brand": "Daiwa",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4960",
+    "description": "Plancha Frigidaire 1-226 Plataforma La Colonia 39 Pino Natural",
+    "brand": "NAN",
+    "category": "Planchas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5111",
+    "description": "Protector Acolchado Christy S Full",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5119",
+    "description": "Protector Acolchado Christy S Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5112",
+    "description": "Protector Alcolchado Christy S King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5113",
+    "description": "Protector Alcolchado Christy S Queen 1-1523 Regulador",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5118",
+    "description": "Relleno de Cojin Christy S Pellon",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4874",
+    "description": "Repisa Tope Piedra",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5417",
+    "description": "Safa Cama Click-Clack Con Respaldo",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5028",
+    "description": "Sandwichera Coventry 110V",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "110V"
+  },
+  {
+    "sku": "3557",
+    "description": "Secadora Samsung",
+    "brand": "Samsung",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5052",
+    "description": "Set 2 Sillas Comedor Eucalipto",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5099",
+    "description": "Set de Colcha Christy S King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5098",
+    "description": "Set de Colcha Christy S Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5097",
+    "description": "Set de Colcha Chrsty S Family Full/Queen",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5100",
+    "description": "Set de Edredon Christy S Ultrasonico King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5115",
+    "description": "Set de Maletas Christy S 2/1",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5116",
+    "description": "Set de Maletas Christy S 2/1",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5088",
+    "description": "Set de Ottoman 3 Pcs Christy S",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5104",
+    "description": "Set de Sabana Christy S Microfibra Queen",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5106",
+    "description": "Set de Sabana Christy S Microfibra Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5103",
+    "description": "Set de Sabana Chrsty S Microfibra Full",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5105",
+    "description": "Set de S�bana Christy S Microfibra King",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5563",
+    "description": "Set de Sof� Balcony",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5091",
+    "description": "Set de Sof� Cipriani de Exterior 2/P",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5562",
+    "description": "Set de Sof� Coffee",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5561",
+    "description": "Set de Sof� Rocking",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5101",
+    "description": "Set Edred�n Christy S Ultrasonico Full/Queen",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5102",
+    "description": "Set Edred�n Christy S Ultrasonico Twin",
+    "brand": "Christy S",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5491",
+    "description": "Set Mesas 2/1 Oak 3D",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4064",
+    "description": "Set x2 Mesa Centro Tope Vidrio",
+    "brand": "NAN",
+    "category": "Mesas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5383",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5569",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5571",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5570",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5325",
+    "description": "Silla Bar en Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1490",
+    "description": "Silla c/Brazo Markiz Ratt Irak",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4867",
+    "description": "Silla Colgante Blanca",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5224",
+    "description": "Silla Colgante Gris",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5635",
+    "description": "Silla Colgante",
+    "brand": "LG",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5384",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4862",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1779",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5590",
+    "description": "Silla de Comedor",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "267",
+    "description": "Silla de Comedor Ind. Rattan",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4991",
+    "description": "Silla de Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5085",
+    "description": "Silla de Piso Giratoria",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3912",
+    "description": "Silla Desayunador 62cm",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5591",
+    "description": "Silla Desayunador",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3915",
+    "description": "Silla Desayunador/Barra",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5538",
+    "description": "Silla en Madera Jan-03 Silla Eterna c/Brazo",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4379",
+    "description": "Silla Hidr�ulica",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4333",
+    "description": "Silla Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4335",
+    "description": "Silla Madera",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3913",
+    "description": "Silla Metal Desayunador 61cm",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "3455",
+    "description": "Silla Negra",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "1491",
+    "description": "Silla s/Brazo Deluxe Ratt Irak",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4594",
+    "description": "Silla Samba s/Brazo Blanca",
+    "brand": "NAN",
+    "category": "Sillas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5090",
+    "description": "Sill�n de Exterior Christy S",
+    "brand": "Christy S",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "3907",
+    "description": "Sill�n de Tela 72X70X77 CMS",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "72X70X77"
+  },
+  {
+    "sku": "5534",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5533",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5532",
+    "description": "Sill�n Reclinable",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "4925",
+    "description": "Sill�n Reclinable Ref. CO602274",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "CO602274"
+  },
+  {
+    "sku": "4637",
+    "description": "Sill�n Reclinable Ref. STA-4376141/43",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "STA-4376141"
+  },
+  {
+    "sku": "4930",
+    "description": "Sill�n Reclinable Ref. STA-4376143",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "STA-4376143"
+  },
+  {
+    "sku": "3583",
+    "description": "Sill�n Reclinable RT A002-DG",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "A002-DG"
+  },
+  {
+    "sku": "5535",
+    "description": "Sill�n Teddy AR1901FK",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "AR1901FK"
+  },
+  {
+    "sku": "5261",
+    "description": "Sill�n Teddy LC028C/D",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "LC028C"
+  },
+  {
+    "sku": "5364",
+    "description": "Sill�n Tela L770",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": "L770"
+  },
+  {
+    "sku": "4596",
+    "description": "Sill�n Tub Marr�n Cl. Tela T-LB",
+    "brand": "NAN",
+    "category": "Sof�s",
+    "additional_info": ""
+  },
+  {
+    "sku": "5595",
+    "description": "Sof� 3 Personas S-209A",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "S-209A"
+  },
+  {
+    "sku": "5291",
+    "description": "Sof� Cama c/2 Portavasos",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5575",
+    "description": "Sof� Cama en Tela",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "4287",
+    "description": "Sof� Cama Hanna",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5084",
+    "description": "Sof� Cama Individual Extra�ble",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5536",
+    "description": "Sof� Cama L",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5564",
+    "description": "Sof� Cama L",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5531",
+    "description": "Sof� Cama Seccional Der Ravel",
+    "brand": "NAN",
+    "category": "Camas",
+    "additional_info": ""
+  },
+  {
+    "sku": "5277",
+    "description": "Sof� Corner",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4337",
+    "description": "Sof� de 1 Madera",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4014",
+    "description": "Sof� de 2/P Liliana",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5157",
+    "description": "Sof� de 3 Ref. LIF-U81723-61BMLCCX",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "LIF-U81723-61BMLCCX"
+  },
+  {
+    "sku": "5078",
+    "description": "Sof� Esquinero Reversible",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4338",
+    "description": "Sof� Madera de 3 Jan-12 Sof� Malvin de 2",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2615",
+    "description": "Sof� Modular Paris",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5596",
+    "description": "Sof� 3 Personas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5340",
+    "description": "Sof� Seccional en Tela Owen-G",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5278",
+    "description": "Sombrilla Firso P/P c/Pedestal",
+    "brand": "Firso",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "2594",
+    "description": "Soporte Danilux Movible 14-42",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4645",
+    "description": "Soporte de TV Giratoria 42",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4644",
+    "description": "Soporte de TV Giratoria 42",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5560",
+    "description": "Square Wood Table With 4 Chairs",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "3904",
+    "description": "Taburete Hide Asiento Mad.",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "330",
+    "description": "Televisor Westinhouse 32",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3292",
+    "description": "Televisor 32 Smart RCA",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1587",
+    "description": "Televisor 50 4K Smart Gold Premium",
+    "brand": "Gold Premium",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1024",
+    "description": "Televisor American 40SM15",
+    "brand": "American",
+    "category": "Televisores",
+    "additional_info": "40SM15"
+  },
+  {
+    "sku": "1347",
+    "description": "Televisor American AM-32DS US",
+    "brand": "American",
+    "category": "Televisores",
+    "additional_info": "AM-32DS"
+  },
+  {
+    "sku": "3245",
+    "description": "Televisor LED Tecnomaster HD",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "1019",
+    "description": "Televisor Makna LED 40MKN US",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "40MKN"
+  },
+  {
+    "sku": "5033",
+    "description": "Televisor Premium 32 HD Smart",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4705",
+    "description": "Televisor Samsung 32 LH",
+    "brand": "Samsung",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "4492",
+    "description": "Televisor Samsung Smart 43P TU7000",
+    "brand": "Samsung",
+    "category": "Televisores",
+    "additional_info": "TU7000"
+  },
+  {
+    "sku": "5035",
+    "description": "Televisor TCL 32S250G",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "32S250G"
+  },
+  {
+    "sku": "5461",
+    "description": "Televisor TCL 50P755A",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "50P755A"
+  },
+  {
+    "sku": "5124",
+    "description": "Televisor TCL 55 UHD",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5460",
+    "description": "Televisor TCL 65P755A",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "65P755A"
+  },
+  {
+    "sku": "3926",
+    "description": "Televisor Tecnomaster 43 FHDS",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "3928",
+    "description": "Televisor Tecnomaster 32 HDSM",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": ""
+  },
+  {
+    "sku": "5401",
+    "description": "Toalla de Cuerpo Luxary 50",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5400",
+    "description": "Toalla de Piscina Luxary 1-622 Tostadora Makna",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5476",
+    "description": "Track Bar 3 GU10SPOT",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": "GU10SPOT"
+  },
+  {
+    "sku": "5132",
+    "description": "Trameria Colossalrack",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "699",
+    "description": "TV Premium 43LED",
+    "brand": "NAN",
+    "category": "Televisores",
+    "additional_info": "43LED"
+  },
+  {
+    "sku": "5147",
+    "description": "Vinera Drija Ross08",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "4653",
+    "description": "Vinera Electrolux 12 Botellas",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  },
+  {
+    "sku": "5605",
+    "description": "Zapatera Ouro-2255",
+    "brand": "NAN",
+    "category": "",
+    "additional_info": ""
+  }
+]
